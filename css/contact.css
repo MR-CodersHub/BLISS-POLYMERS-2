@@ -43,7 +43,7 @@
 .contact-placeholder-note {
   font-size: var(--bp-text-xs);
   line-height: 1.5;
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
 }
 
 .contact-copy-btn {
@@ -180,7 +180,7 @@
 .contact-map-caption {
   font-size: var(--bp-text-xs);
   line-height: 1.5;
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
 }
 
 .contact-map-link {
@@ -191,7 +191,8 @@
 }
 
 .contact-map-link:hover {
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
+  text-decoration: underline;
 }
 
 /* Preparation Tabs Panel */

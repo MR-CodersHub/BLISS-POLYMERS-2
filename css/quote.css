@@ -98,7 +98,7 @@
   background-color: var(--bp-bg);
   font-size: var(--bp-text-xs);
   line-height: 1.55;
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
 }
 
 .quote-form-notice strong {
@@ -171,7 +171,7 @@
 .quote-live-key {
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
   flex-shrink: 0;
 }
 
@@ -232,7 +232,7 @@
 
 .quote-copy-status {
   font-size: var(--bp-text-xs);
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
 }
 
 /* Pricing Factors Editorial Band */

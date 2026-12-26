@@ -944,6 +944,198 @@
   border-bottom: 1px solid var(--bp-border-subtle);
 }
 
+/* ==========================================================================
+   SYSTEMATIC WCAG AA/AAA CONTRAST LAYER (EXACT PALETTE ONLY)
+   ==========================================================================
+   Uses #303030 (mandated dark grey) for small/body text on light, sage, and
+   studio-grey surfaces (8.17:1 to 13.12:1), keeps #777777 strictly for large
+   two-tone display headings (>=24px) on #F5F5F2 / #FFFFFF, and uses #FFFFFF /
+   #CFCFCF / #D0D3C3 strictly on dark (#303030 / #171717) surfaces.
+   ========================================================================== */
+
+/* Header, Brand & Navigation */
+.bp-brand-accent-char {
+  color: var(--bp-dark-grey);
+}
+
+.bp-brand-secondary {
+  color: var(--bp-text);
+}
+
+.bp-nav-link {
+  color: var(--bp-dark-grey);
+}
+
+.bp-nav-link:hover,
+.bp-nav-link.is-active,
+.bp-nav-link[aria-current="page"] {
+  color: var(--bp-text);
+}
+
+/* Global Light-Surface Small/Body Text -> #303030 (WCAG AAA on #F5F5F2 & #FFFFFF) */
+.bp-eyebrow,
+.bp-index,
+.bp-micro,
+.bp-lead,
+.bp-body,
+.bp-helper,
+.bp-table th,
+.bp-footer-desc,
+.bp-footer-link,
+.bp-footer-contact-item,
+.bp-footer-bottom,
+.bp-ed-ribbon-item,
+.bp-ed-float-meta,
+.bp-ed-tab,
+.bp-ed-flink,
+.bp-ed-flink-arrow,
+.bp-accordion-panel,
+.factory-points li,
+.factory-gallery-num,
+.contact-placeholder-note,
+.contact-map-caption,
+.quote-live-key,
+.quote-form-notice,
+.quote-copy-status {
+  color: var(--bp-dark-grey);
+}
+
+/* Keep crisp subtle opacity distinction via weight, never low-contrast grey */
+.bp-ed-flink-arrow {
+  color: var(--bp-dark-grey);
+}
+
+/* Nested Sage Cards — Always Crisp Dark Ink Regardless of Parent Band */
+.bp-card-sage .bp-eyebrow,
+.bp-card-sage .bp-index,
+.bp-card-sage .bp-micro,
+.bp-card-sage .bp-body,
+.bp-card-sage .bp-lead,
+.bp-card-sage .bp-muted,
+.bp-ed-fcontact .bp-index,
+.bp-ed-fcontact .bp-micro,
+.bp-ed-fcontact .bp-body,
+.factory-faq-help .bp-micro,
+.factory-faq-help .bp-body,
+.factory-faq-help .bp-eyebrow,
+.about-why-row-sage .bp-body,
+.about-why-row-sage .bp-index,
+.bp-ed-band-dark .factory-commitment-box .bp-eyebrow,
+.bp-ed-band-dark .factory-commitment-box .bp-index,
+.bp-ed-band-dark .factory-commitment-box .bp-micro,
+.bp-ed-band-dark .factory-commitment-box .bp-body,
+.bp-ed-band-dark .factory-commitment-box .bp-muted,
+.bp-ed-band-dark .factory-commitment-box .bp-lead {
+  color: var(--bp-dark-grey);
+}
+
+.bp-ed-band-dark .factory-commitment-box .bp-h2,
+.bp-ed-band-dark .factory-commitment-box .bp-h3,
+.bp-ed-band-dark .factory-commitment-box .bp-h4 {
+  color: var(--bp-text);
+}
+
+.bp-ed-band-dark .factory-commitment-box .bp-eyebrow::before {
+  background-color: var(--bp-text);
+}
+
+/* Nested Dark Cards (#303030 / #171717) — Always Crisp Light Ink Regardless of Parent Band */
+.bp-eyebrow.bp-eyebrow-dark,
+.factory-monograph-rail .bp-eyebrow-dark,
+.bp-ed-band-sage .about-cta-band .bp-eyebrow-dark,
+.bp-ed-band-sage .contact-cta-strip .bp-eyebrow-dark {
+  color: var(--bp-light-grey);
+}
+
+.bp-eyebrow.bp-eyebrow-dark::before,
+.factory-monograph-rail .bp-eyebrow-dark::before {
+  background-color: var(--bp-sage);
+}
+
+.bp-ed-band-sage .about-cta-band .bp-body,
+.bp-ed-band-sage .contact-cta-strip .bp-body,
+.bp-ed-band-sage .about-cta-band .bp-index,
+.bp-ed-band-sage .contact-cta-strip .bp-index,
+.about-collage-card .bp-index,
+.about-collage-card .bp-muted-on-dark,
+.bp-card-dark .bp-index,
+.bp-card-dark .bp-micro,
+.bp-card-dark .bp-body,
+.bp-card-dark .bp-muted,
+.quote-info-dark .bp-micro,
+.quote-info-dark .bp-body,
+.quote-info-dark .bp-index {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-sage .about-cta-band .bp-h2,
+.bp-ed-band-sage .contact-cta-strip .bp-h2,
+.bp-ed-band-sage .about-cta-band .bp-h3,
+.bp-ed-band-sage .contact-cta-strip .bp-h3,
+.bp-card-dark .bp-h3,
+.bp-card-dark .bp-h4,
+.quote-info-dark .bp-h4 {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-sage .about-cta-band .bp-eyebrow::before,
+.bp-ed-band-sage .contact-cta-strip .bp-eyebrow::before {
+  background-color: var(--bp-sage);
+}
+
+/* White Cards Sitting Inside Dark Bands Reset Cleanly to Dark Ink */
+.bp-ed-band-dark .about-buyer-grid .bp-micro,
+.bp-ed-band-dark .about-buyer-grid .bp-eyebrow,
+.bp-ed-band-dark .about-buyer-grid .bp-index,
+.bp-ed-band-dark .about-buyer-grid .bp-body,
+.bp-ed-band-dark .about-buyer-grid li,
+.bp-ed-band-dark .contact-prep-box .bp-micro,
+.bp-ed-band-dark .contact-prep-box .bp-index,
+.bp-ed-band-dark .contact-prep-box .bp-body {
+  color: var(--bp-dark-grey);
+}
+
+/* Keep large editorial secondary headings clearly readable & differentiated */
+.bp-display .bp-muted,
+.bp-h2 .bp-muted {
+  color: var(--bp-text-secondary);
+}
+
+.bp-ed-band-sage .bp-h2 .bp-muted,
+.bp-ed-band-grey .bp-h2 .bp-muted {
+  color: var(--bp-dark-grey);
+}
+
+.bp-ed-band-dark .bp-h2 .bp-muted,
+.bp-ed-band-dark .bp-h2 .bp-muted-on-dark {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-dark .factory-commitment-box .bp-h2 .bp-muted {
+  color: var(--bp-dark-grey);
+}
+
+/* Active tabs & dark-band controls keep crisp contrast */
+.bp-ed-band-dark .bp-ed-tab[aria-selected="true"],
+.bp-ed-band-dark .bp-ed-pill-btn.is-active,
+.bp-ed-band-dark .bp-ed-pill-btn[aria-pressed="true"] {
+  background-color: var(--bp-sage);
+  border-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.bp-ed-tab[aria-selected="true"] {
+  background-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+/* Keep quote input placeholder readable & strong borders */
+.bp-input::placeholder,
+.bp-textarea::placeholder {
+  color: var(--bp-dark-grey);
+  opacity: 0.72;
+}
+
 /* Responsive Handling */
 @media (max-width: 1080px) {
   .bp-ed-capsule-pair {

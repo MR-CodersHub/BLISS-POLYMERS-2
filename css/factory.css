@@ -28,6 +28,14 @@
   border-bottom: 1px solid var(--bp-border-on-dark);
 }
 
+.factory-monograph-rail .bp-eyebrow-dark {
+  color: var(--bp-light-grey);
+}
+
+.factory-monograph-rail .bp-eyebrow-dark::before {
+  background-color: var(--bp-sage);
+}
+
 .factory-monograph-rail .bp-micro {
   color: var(--bp-light-grey);
 }
@@ -179,7 +187,7 @@
   align-items: flex-start;
   gap: 10px;
   font-size: var(--bp-text-sm);
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
   line-height: 1.55;
 }
 
@@ -303,7 +311,7 @@
 }
 
 .factory-gallery-num {
-  color: var(--bp-text-secondary);
+  color: var(--bp-dark-grey);
   font-variant-numeric: tabular-nums;
 }
 
