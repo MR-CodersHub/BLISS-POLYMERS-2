@@ -3,23 +3,33 @@
    ========================================================================== */
 
 .contact-hero {
-  padding-top: clamp(2.5rem, 6vw, 4.5rem);
-  padding-bottom: clamp(2rem, 4vw, 3rem);
+  padding-top: clamp(2rem, 5vw, 4rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
 .contact-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  align-items: end;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
 }
 
+.contact-support-img {
+  object-position: center 12%;
+}
+
+.contact-hero-float {
+  padding: 16px 20px;
+  gap: 8px;
+}
+
+/* Contact Channel Bento Cards */
 .contact-detail-card {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: var(--bp-space-5);
-  min-height: 210px;
+  min-height: 220px;
 }
 
 .contact-detail-value {
@@ -36,10 +46,39 @@
   color: var(--bp-text-secondary);
 }
 
-/* Enquiry & Map Grid */
+.contact-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-text);
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-copy-btn:hover,
+.contact-copy-btn.is-copied {
+  background-color: var(--bp-text);
+  border-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+/* Enquiry Routing Cards */
+.contact-route-card {
+  justify-content: space-between;
+  min-height: 230px;
+}
+
+/* Enquiry & Map Split */
 .contact-main-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
   gap: clamp(1.5rem, 3.5vw, 2.75rem);
   align-items: stretch;
 }
@@ -48,16 +87,30 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: var(--bp-space-6);
-  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  gap: var(--bp-space-5);
+  padding: clamp(1.75rem, 3.5vw, 2.5rem);
   border-radius: var(--bp-radius-xl);
   background-color: var(--bp-sage);
+}
+
+.contact-dispatch-thumb {
+  border-radius: var(--bp-radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background-color: var(--bp-ref-grey);
+}
+
+.contact-dispatch-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .contact-enquiry-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
 }
 
 .contact-enquiry-list li {
@@ -84,7 +137,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  min-height: 390px;
+  min-height: 440px;
   border-radius: var(--bp-radius-xl);
   border: 1px solid var(--bp-light-grey);
   background-color: var(--bp-white);
@@ -93,7 +146,7 @@
 .contact-map-frame {
   position: relative;
   flex: 1 1 auto;
-  min-height: 330px;
+  min-height: 370px;
   width: 100%;
   background-color: var(--bp-ref-grey);
 }
@@ -102,7 +155,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  min-height: 330px;
+  min-height: 370px;
   border: 0;
   filter: grayscale(100%) contrast(0.95);
   transition: filter var(--bp-duration) var(--bp-ease);
@@ -135,11 +188,18 @@
   font-weight: var(--bp-weight-medium);
   color: var(--bp-text);
   white-space: nowrap;
-  transition: color var(--bp-duration-fast) var(--bp-ease);
 }
 
 .contact-map-link:hover {
   color: var(--bp-text-secondary);
+}
+
+/* Preparation Tabs Panel */
+.contact-prep-box {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-bg);
 }
 
 /* Bottom Direct CTA */
@@ -155,13 +215,8 @@
   color: var(--bp-white);
 }
 
-.contact-cta-strip .bp-h2 {
-  color: var(--bp-white);
-}
-
-.contact-cta-strip .bp-body {
-  color: var(--bp-light-grey);
-}
+.contact-cta-strip .bp-h2 { color: var(--bp-white); }
+.contact-cta-strip .bp-body { color: var(--bp-light-grey); }
 
 @media (max-width: 960px) {
   .contact-hero-grid,
@@ -172,12 +227,13 @@
 
 @media (max-width: 680px) {
   .contact-detail-card,
+  .contact-route-card,
   .contact-map-card {
     min-height: auto;
   }
 
   .contact-map-frame,
   .contact-map-iframe {
-    min-height: 280px;
+    min-height: 290px;
   }
 }

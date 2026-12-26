@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .about-hero {
-  padding-top: clamp(2.5rem, 6vw, 4.75rem);
+  padding-top: clamp(2rem, 5vw, 4rem);
   padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
@@ -12,7 +12,7 @@
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: end;
-  margin-bottom: clamp(2rem, 4vw, 3rem);
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 
 .about-hero-aside {
@@ -22,107 +22,145 @@
   align-items: flex-start;
 }
 
-.about-hero-media {
+.about-hero-wrap {
   margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
-  border-radius: var(--bp-radius-xl);
 }
 
-.about-hero-media img {
-  transition: transform var(--bp-duration-slow) var(--bp-ease);
-}
-
-.about-hero-media:hover img {
-  transform: scale(1.02);
-}
-
-/* Mission & Vision Paired Editorial Cards */
-.about-mv-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: var(--bp-space-6);
-  min-height: 260px;
-  padding: clamp(1.75rem, 3.5vw, 2.75rem);
-  border-radius: var(--bp-radius-xl);
-}
-
-.about-mv-light {
-  background-color: var(--bp-bg);
-  border: 1px solid var(--bp-border-subtle);
-}
-
-.about-mv-sage {
-  background-color: var(--bp-sage);
-}
-
-/* Philosophy Asymmetric Band */
-.about-philosophy-grid {
+/* Company Narrative Split */
+.about-story-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: center;
+  align-items: start;
 }
 
-.about-pillar-list {
+.about-story-points {
   display: flex;
   flex-direction: column;
   border-top: 1px solid var(--bp-light-grey);
   margin-top: var(--bp-space-4);
 }
 
-.about-pillar-item {
+.about-story-row {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr);
-  gap: var(--bp-space-4);
-  padding-block: var(--bp-space-5);
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: var(--bp-space-3);
+  padding-block: 18px;
   border-bottom: 1px solid var(--bp-light-grey);
   align-items: start;
 }
 
-.about-pillar-text {
+/* Mission & Vision Paired Editorial Statements */
+.about-mv-card {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-
-/* Why Choose Bliss Polymers Cards */
-.about-reason-card {
   justify-content: space-between;
-  min-height: 220px;
+  gap: var(--bp-space-6);
+  min-height: 270px;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-radius: var(--bp-radius-xl);
 }
 
-.about-reason-num {
-  display: inline-flex;
+.about-mv-light {
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-light-grey);
+}
+
+.about-mv-sage {
+  background-color: var(--bp-sage);
+}
+
+/* Buyer Desk Interactive Tab Panel */
+.about-buyer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(1.75rem, 4vw, 3.5rem);
   align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: var(--bp-radius-pill);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: var(--bp-radius-xl);
   border: 1px solid var(--bp-light-grey);
   background-color: var(--bp-bg);
+}
+
+.about-buyer-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-buyer-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: var(--bp-text-sm);
+  color: var(--bp-dark-grey);
+  line-height: 1.55;
+}
+
+.about-buyer-checklist li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-text);
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+/* Polymer Material Reference Cards */
+.about-resin-card {
+  justify-content: space-between;
+  min-height: 225px;
+}
+
+.about-resin-code {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-light-grey);
   font-size: var(--bp-text-xs);
   font-weight: var(--bp-weight-semibold);
-  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
   color: var(--bp-text);
 }
 
-/* Business Values Hairline Grid */
-.about-values-list {
+/* Why Choose Bento Tiles */
+.about-bento-photo {
+  padding: 0;
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.about-bento-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-bento-copy {
+  justify-content: space-between;
+  min-height: 240px;
+}
+
+/* Business Values Typographic Index */
+.about-values-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: clamp(2rem, 5vw, 4rem);
+  column-gap: clamp(2rem, 5vw, 4.5rem);
   border-top: 1px solid var(--bp-light-grey);
 }
 
-.about-value-row {
+.about-value-item {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding-block: clamp(1.5rem, 2.5vw, 2rem);
+  padding-block: clamp(1.5rem, 2.5vw, 2.1rem);
   border-bottom: 1px solid var(--bp-light-grey);
 }
 
-/* Dual CTA Band */
+/* Dark CTA Band */
 .about-cta-band {
   display: flex;
   flex-wrap: wrap;
@@ -142,28 +180,25 @@
   max-width: 580px;
 }
 
-.about-cta-copy .bp-h2 {
-  color: var(--bp-white);
-}
-
-.about-cta-copy .bp-body {
-  color: var(--bp-light-grey);
-}
+.about-cta-copy .bp-h2 { color: var(--bp-white); }
+.about-cta-copy .bp-body { color: var(--bp-light-grey); }
 
 @media (max-width: 960px) {
   .about-hero-top,
-  .about-philosophy-grid {
+  .about-story-grid,
+  .about-buyer-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 680px) {
-  .about-values-list {
+  .about-values-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .about-mv-card,
-  .about-reason-card {
+  .about-bento-copy,
+  .about-resin-card {
     min-height: auto;
   }
 }

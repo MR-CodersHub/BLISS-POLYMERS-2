@@ -1,26 +1,27 @@
 /* ==========================================================================
    BULK ORDER QUOTE PAGE SCRIPT (quote.js)
    ==========================================================================
-   Frontend-only wholesale quotation workflow:
+   Frontend-only wholesale quotation workspace:
    1. Pre-fills "Product Required" from URL query param (?product=product-name).
-   2. Validates all required fields, phone number, and email address.
-   3. Generates a formatted enquiry summary and builds working WhatsApp
-      (wa.me/91XXXXXXXXXX placeholder) and mailto: links — does NOT store data
-      in a database. Replace placeholders with live Bliss Polymers contacts.
+   2. Supports quick Order Type selector chips & sample product demo links.
+   3. Updates the Live Enquiry Brief sidebar & readiness meter in real time.
+   4. Validates required fields, phone number, and email address.
+   5. Generates prefilled WhatsApp (wa.me/919824066368) and mailto:
+      (blisspolymers@yahoo.co.in) actions — does NOT save submissions to a
+      database.
    ========================================================================== */
 
 (function () {
   "use strict";
 
-  const WHATSAPP_NUMBER = "91XXXXXXXXXX"; // PLACEHOLDER — replace with real WhatsApp number (digits only, with country code)
-  const QUOTE_EMAIL = "sales@blisspolymers.example"; // PLACEHOLDER — replace with real Bliss Polymers sales email
+  const WHATSAPP_NUMBER = "919824066368";
+  const QUOTE_EMAIL = "blisspolymers@yahoo.co.in";
 
   function formatProductParam(rawValue) {
     const cleaned = rawValue.replace(/\+/g, " ").trim();
     if (!cleaned) return "";
 
     const acronyms = new Set(["hdpe", "ldpe", "pp", "pvc", "pet", "abs", "pe"]);
-    // Convert slug forms like "hdpe-storage-crate" -> "HDPE Storage Crate"
     if (/^[a-z0-9-_]+$/i.test(cleaned) && (cleaned.includes("-") || cleaned.includes("_"))) {
       return cleaned
         .split(/[-_]+/)
@@ -72,7 +73,19 @@
     const copyStatus = document.getElementById("quote-copy-status");
     const editBtn = document.getElementById("quote-edit-btn");
 
+    // Live brief sidebar refs
+    const meterFill = document.getElementById("quote-meter-fill");
+    const meterLabel = document.getElementById("quote-meter-label");
+    const liveType = document.getElementById("live-order-type");
+    const liveName = document.getElementById("live-name");
+    const liveCompany = document.getElementById("live-company");
+    const liveProduct = document.getElementById("live-product");
+    const liveQty = document.getElementById("live-qty");
+    const liveLocation = document.getElementById("live-location");
+
     if (!form) return;
+
+    let selectedOrderType = "Bulk Stock";
 
     const fields = {
       fullName: {
@@ -141,7 +154,67 @@
       },
     };
 
-    // 1. Pre-populate Product Required from ?product= URL parameter
+    const requiredFields = [
+      fields.fullName,
+      fields.companyName,
+      fields.phone,
+      fields.email,
+      fields.product,
+      fields.quantity,
+      fields.location,
+    ];
+
+    function updateLiveBrief() {
+      const validCount = requiredFields.filter(
+        (f) => f.input && f.validate(f.input.value) === ""
+      ).length;
+      const pct = Math.round((validCount / requiredFields.length) * 100);
+
+      if (meterFill) meterFill.style.width = `${pct}%`;
+      if (meterLabel) meterLabel.textContent = `${validCount} / ${requiredFields.length} required ready`;
+      if (liveType) liveType.textContent = selectedOrderType;
+      if (liveName) liveName.textContent = fields.fullName.input.value.trim() || "—";
+      if (liveCompany) liveCompany.textContent = fields.companyName.input.value.trim() || "—";
+      if (liveProduct) liveProduct.textContent = fields.product.input.value.trim() || "—";
+      if (liveQty) liveQty.textContent = fields.quantity.input.value.trim() || "—";
+      if (liveLocation) liveLocation.textContent = fields.location.input.value.trim() || "—";
+    }
+
+    // Order type pill buttons
+    const typeButtons = Array.from(document.querySelectorAll("[data-quote-type]"));
+    typeButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedOrderType = btn.getAttribute("data-quote-type") || "Bulk Stock";
+        typeButtons.forEach((other) => {
+          const active = other === btn;
+          other.classList.toggle("is-active", active);
+          other.setAttribute("aria-pressed", String(active));
+        });
+        updateLiveBrief();
+      });
+    });
+
+    // Quick-fill sample product chips (smoothly demonstrates ?product= workflow)
+    document.querySelectorAll("[data-quote-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const raw = btn.getAttribute("data-quote-preset") || "";
+        const formatted = formatProductParam(raw);
+        if (fields.product.input && formatted) {
+          fields.product.input.value = formatted;
+          setFieldError(fields.product.wrap, fields.product.error, "");
+          if (prefillNote) {
+            prefillNote.hidden = false;
+            prefillNote.textContent = `Product selected: "${formatted}". You can edit this before submitting.`;
+          }
+          updateLiveBrief();
+          form.hidden = false;
+          if (successPanel) successPanel.hidden = true;
+          fields.product.input.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    });
+
+    // Pre-populate Product Required from ?product= URL parameter
     const params = new URLSearchParams(window.location.search);
     const productParam = params.get("product");
     if (productParam && fields.product.input) {
@@ -155,32 +228,36 @@
       }
     }
 
-    // 2. Live clear/validate on blur and input
+    // Live updates & inline error clearing
     Object.values(fields).forEach((field) => {
-      if (!field.input || !field.wrap) return;
-      field.input.addEventListener("blur", () => {
-        if (field.input.value.trim()) {
-          setFieldError(field.wrap, field.error, field.validate(field.input.value));
-        }
-      });
+      if (!field.input) return;
       field.input.addEventListener("input", () => {
-        if (field.wrap.classList.contains("quote-field-invalid")) {
+        if (field.wrap && field.wrap.classList.contains("quote-field-invalid")) {
           setFieldError(field.wrap, field.error, field.validate(field.input.value));
         }
+        updateLiveBrief();
       });
+      if (field.wrap) {
+        field.input.addEventListener("blur", () => {
+          if (field.input.value.trim()) {
+            setFieldError(field.wrap, field.error, field.validate(field.input.value));
+          }
+        });
+      }
     });
+
+    updateLiveBrief();
 
     let lastMessage = "";
 
-    // 3. Submit handler (frontend-only dispatch via WhatsApp or Email)
+    // Submit handler (frontend-only dispatch via WhatsApp or Email)
     form.addEventListener("submit", (event) => {
       event.preventDefault();
 
       let firstInvalid = null;
       let errorCount = 0;
 
-      Object.values(fields).forEach((field) => {
-        if (!field.input || !field.wrap) return;
+      requiredFields.forEach((field) => {
         const errMsg = field.validate(field.input.value);
         setFieldError(field.wrap, field.error, errMsg);
         if (errMsg) {
@@ -216,6 +293,7 @@
         "Hello Bliss Polymers,",
         "I would like to request a bulk wholesale quotation.",
         "",
+        `Order Type: ${selectedOrderType}`,
         `Full Name: ${fullName}`,
         `Company / Shop: ${companyName}`,
         `Phone: ${phone}`,
@@ -244,7 +322,6 @@
       }
     });
 
-    // 4. Copy enquiry summary helper
     if (copyBtn && copyStatus) {
       copyBtn.addEventListener("click", async () => {
         if (!lastMessage) return;
@@ -268,7 +345,6 @@
       });
     }
 
-    // 5. Return to edit form
     if (editBtn) {
       editBtn.addEventListener("click", () => {
         if (successPanel) successPanel.hidden = true;
@@ -277,15 +353,13 @@
       });
     }
 
-    // 6. Reset clears inline error states cleanly
     form.addEventListener("reset", () => {
-      Object.values(fields).forEach((field) => {
-        if (field.wrap) setFieldError(field.wrap, field.error, "");
-      });
+      requiredFields.forEach((field) => setFieldError(field.wrap, field.error, ""));
       if (summaryError) {
         summaryError.hidden = true;
         summaryError.textContent = "";
       }
+      window.setTimeout(updateLiveBrief, 0);
     });
   });
 })();

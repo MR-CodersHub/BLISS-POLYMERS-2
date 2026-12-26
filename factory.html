@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Factory &amp; Quality — Bliss Polymers</title>
-  <meta name="description" content="Explore Bliss Polymers' manufacturing workflow, raw material checks, product inspection, packaging, and wholesale dispatch practices.">
+  <meta name="description" content="Explore Bliss Polymers' production workflow, quality checkpoints, interactive gallery, and bulk packaging discipline.">
 
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +13,7 @@
 
   <!-- Shared Master Design System -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/enhancements.css">
   <link rel="stylesheet" href="css/whatsapp.css">
   <!-- Page-Specific Stylesheet -->
   <link rel="stylesheet" href="css/factory.css">
@@ -140,309 +141,499 @@
 
   <!-- MAIN CONTENT -->
   <main id="main-content">
-    <!-- Hero -->
+    <!-- Hero with Right-Aligned Floating Review Card -->
     <section class="factory-hero">
       <div class="bp-container">
         <div class="factory-hero-grid">
           <div class="bp-stack">
             <span class="bp-eyebrow">Factory &amp; Quality</span>
             <h1 class="bp-display">
-              Disciplined process,
-              <span class="bp-muted">consistent finish.</span>
+              Disciplined floor,
+              <span class="bp-muted">verified by sight.</span>
             </h1>
           </div>
 
           <div class="factory-hero-aside">
             <p class="bp-lead">
-              A look inside how Bliss Polymers approaches material care, plastic product manufacturing, inspection, and wholesale dispatch.
+              A structured look at our manufacturing workflow — from dry raw-material staging through tooling observation, visual inspection, and palletized dispatch.
             </p>
             <div class="bp-cluster">
-              <a class="bp-btn bp-btn-primary" href="quote.html">
-                <span>Request Bulk Quote</span>
+              <a class="bp-btn bp-btn-primary" href="#explorer">
+                <span>Inspect Workflow</span>
                 <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </a>
-              <a class="bp-btn bp-btn-secondary" href="#gallery">View Gallery</a>
+              <a class="bp-btn bp-btn-secondary" href="#gallery">Photo Gallery</a>
             </div>
           </div>
         </div>
 
-        <figure class="bp-media bp-media-16x10 factory-hero-media">
-          <img src="assets/images/factory-hero.jpg" alt="Interior of a clean modern plastic manufacturing floor with neutral grey and charcoal machinery along a sunlit concrete aisle" loading="eager">
-        </figure>
+        <div class="bp-ed-hero-stage bp-ed-hero-stage-tall">
+          <img src="assets/images/factory-hero.jpg" alt="Modern plastic manufacturing facility interior with light grey and charcoal equipment along a sunlit aisle" loading="eager">
 
-        <div class="bp-meta-rail">
-          <span class="bp-micro">Manufacturing &amp; Quality Care</span>
-          <span class="bp-micro">( Visual Workflow )</span>
-          <span class="bp-micro">Illustrative factory imagery</span>
+          <div class="bp-ed-float-card bp-ed-float-card-right">
+            <div class="bp-ed-float-head">
+              <span class="bp-ed-status-dot">Internal Review</span>
+              <span class="bp-index">4 Gates</span>
+            </div>
+            <p class="bp-ed-float-title">Batch Inspection Focus</p>
+            <p class="bp-ed-float-meta">
+              Every production batch moves through four visual checks prior to wholesale release — no external certification claims assumed.
+            </p>
+            <div class="factory-check-list">
+              <span class="factory-check-pill">Input Care</span>
+              <span class="factory-check-pill">Edge Trim</span>
+              <span class="factory-check-pill">Surface Finish</span>
+              <span class="factory-check-pill">Carton Count</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Factory Introduction & Process Overview -->
-    <section class="bp-section bp-section-white">
+    <!-- Connected 4-Stage Step Strip (clickable jump to explorer tabs!) -->
+    <section class="bp-section-compact bp-section-white">
       <div class="bp-container">
         <div class="bp-section-head">
-          <span class="bp-eyebrow">Manufacturing Process</span>
+          <span class="bp-eyebrow">Workflow Overview</span>
           <span class="bp-index">01</span>
+        </div>
+
+        <div class="bp-ed-steps" data-bp-reveal>
+          <a class="bp-ed-step" href="#explorer" data-factory-jump-tab="0">
+            <span class="bp-ed-step-num">01</span>
+            <h2 class="bp-h4">Material Prep</h2>
+            <p class="bp-body">Dry storage, visual cleanliness check, and orderly batch staging before runs start.</p>
+          </a>
+
+          <a class="bp-ed-step" href="#explorer" data-factory-jump-tab="1">
+            <span class="bp-ed-step-num">02</span>
+            <h2 class="bp-h4">Moulding &amp; Tooling</h2>
+            <p class="bp-body">Attentive production cycles prioritizing clean shapes, smooth release, and trimmed edges.</p>
+          </a>
+
+          <a class="bp-ed-step" href="#explorer" data-factory-jump-tab="2">
+            <span class="bp-ed-step-num">03</span>
+            <h2 class="bp-h4">Product Inspection</h2>
+            <p class="bp-body">Visual review of surface consistency, structural stability, and fit before packing.</p>
+          </a>
+
+          <a class="bp-ed-step bp-ed-step-sage" href="#explorer" data-factory-jump-tab="3">
+            <span class="bp-ed-step-num">04</span>
+            <h2 class="bp-h4">Packing &amp; Dispatch</h2>
+            <p class="bp-body bp-body-dark">Counted bundles, protective wrap, and structured pallet loading for transit.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Stage Deep-Dive Explorer -->
+    <section id="explorer" class="bp-section" data-bp-tabs>
+      <div class="bp-container">
+        <div class="bp-section-head">
+          <span class="bp-eyebrow">Stage-by-Stage Explorer</span>
+          <span class="bp-index">02</span>
         </div>
 
         <div class="bp-section-intro">
           <h2 class="bp-h2">
-            Four clear stages
-            <span class="bp-muted">from resin to dispatch.</span>
+            Inspect each stage,
+            <span class="bp-muted">up close.</span>
           </h2>
-          <p class="bp-lead">
-            Every wholesale run follows a structured sequence designed to keep output clean, well-inspected, and packed securely for bulk transport.
-          </p>
+
+          <div class="bp-ed-tabs" role="tablist" aria-label="Manufacturing stages">
+            <button id="f-tab-0" class="bp-ed-tab" type="button" role="tab" aria-selected="true" aria-controls="f-panel-0">01 Material</button>
+            <button id="f-tab-1" class="bp-ed-tab" type="button" role="tab" aria-selected="false" aria-controls="f-panel-1" tabindex="-1">02 Moulding</button>
+            <button id="f-tab-2" class="bp-ed-tab" type="button" role="tab" aria-selected="false" aria-controls="f-panel-2" tabindex="-1">03 Inspection</button>
+            <button id="f-tab-3" class="bp-ed-tab" type="button" role="tab" aria-selected="false" aria-controls="f-panel-3" tabindex="-1">04 Dispatch</button>
+          </div>
         </div>
 
-        <div class="bp-grid bp-grid-4" data-bp-reveal>
-          <article class="bp-card factory-process-card bp-card-bg">
-            <div class="bp-between">
-              <span class="factory-step-badge">Stage 01</span>
+        <div id="f-panel-0" class="bp-ed-tab-panel" role="tabpanel" aria-labelledby="f-tab-0">
+          <div class="factory-explorer-panel">
+            <div class="factory-explorer-media bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-floor.jpg" alt="Wide industrial production hall interior showing structured material zones" loading="lazy">
             </div>
             <div class="bp-stack">
-              <h3 class="bp-h4">Raw Material Inspection</h3>
-              <p class="bp-body">Incoming polymer inputs are visually checked for cleanliness and suitability before entering production.</p>
+              <span class="bp-eyebrow">Stage 01 · Raw Material Inspection</span>
+              <h3 class="bp-h3">Protected inputs before production begins.</h3>
+              <p class="bp-body">
+                Dust, moisture, or mixed input batches lead directly to visual defects. Raw materials are kept separated, covered, and checked by sight before loading into active production lines.
+              </p>
+              <ul class="factory-points">
+                <li>Dry indoor storage away from floor dampness</li>
+                <li>Visual inspection for foreign debris or discolouration</li>
+                <li>Clear grouping by colour tone and intended product batch</li>
+              </ul>
             </div>
-          </article>
+          </div>
+        </div>
 
-          <article class="bp-card factory-process-card bp-card-bg">
-            <div class="bp-between">
-              <span class="factory-step-badge">Stage 02</span>
+        <div id="f-panel-1" class="bp-ed-tab-panel" role="tabpanel" aria-labelledby="f-tab-1" hidden>
+          <div class="factory-explorer-panel">
+            <div class="factory-explorer-media bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-moulding.jpg" alt="Close-up view of precision steel milling and tooling head in production" loading="lazy">
             </div>
             <div class="bp-stack">
-              <h3 class="bp-h4">Production &amp; Moulding</h3>
-              <p class="bp-body">Controlled shaping and trimming steps focused on clean edges and dependable product form.</p>
+              <span class="bp-eyebrow">Stage 02 · Production &amp; Tooling</span>
+              <h3 class="bp-h3">Steady cycles and clean edge finishing.</h3>
+              <p class="bp-body">
+                Consistent shaping depends on clean tooling, calm handling after ejection, and timely attention if any visual mark or edge flash appears during an active batch run.
+              </p>
+              <ul class="factory-points">
+                <li>Clean mould handling to help maintain uniform surfaces</li>
+                <li>Routine spot checks of freshly formed pieces mid-run</li>
+                <li>Neat trimming and safe cooling prior to stacking</li>
+              </ul>
             </div>
-          </article>
+          </div>
+        </div>
 
-          <article class="bp-card factory-process-card bp-card-bg">
-            <div class="bp-between">
-              <span class="factory-step-badge">Stage 03</span>
+        <div id="f-panel-2" class="bp-ed-tab-panel" role="tabpanel" aria-labelledby="f-tab-2" hidden>
+          <div class="factory-explorer-panel">
+            <div class="factory-explorer-media bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-precision.jpg" alt="Precision machined steel manufacturing equipment running during quality review" loading="lazy">
             </div>
             <div class="bp-stack">
-              <h3 class="bp-h4">Product Inspection</h3>
-              <p class="bp-body">Finished pieces are checked for surface quality, visual defects, and general usability.</p>
+              <span class="bp-eyebrow">Stage 03 · Product Inspection</span>
+              <h3 class="bp-h3">Separating passable stock from defects early.</h3>
+              <p class="bp-body">
+                Before any carton is sealed, pieces undergo hands-on visual checks covering overall appearance, smooth handles or rims, stacking balance, and absence of cracks or warping.
+              </p>
+              <ul class="factory-points">
+                <li>Checking rims, handles, and seams for smooth everyday handling</li>
+                <li>Spot-checking stack alignment on stackable items</li>
+                <li>Setting aside chipped, warped, or blemished pieces before packing</li>
+              </ul>
             </div>
-          </article>
+          </div>
+        </div>
 
-          <article class="bp-card factory-process-card bp-card-sage">
-            <div class="bp-between">
-              <span class="bp-tag">Stage 04</span>
+        <div id="f-panel-3" class="bp-ed-tab-panel" role="tabpanel" aria-labelledby="f-tab-3" hidden>
+          <div class="factory-explorer-panel">
+            <div class="factory-explorer-media bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="Neatly stacked shipping cartons arranged cleanly inside a delivery van for bulk dispatch" loading="lazy">
             </div>
             <div class="bp-stack">
-              <h3 class="bp-h4">Packaging &amp; Dispatch</h3>
-              <p class="bp-body bp-body-dark">Orders are grouped, wrapped, and arranged for straightforward bulk loading and delivery.</p>
+              <span class="bp-eyebrow">Stage 04 · Packaging &amp; Dispatch</span>
+              <h3 class="bp-h3">Packed cleanly to arrive trade-ready.</h3>
+              <p class="bp-body">
+                Approved goods are counted, bundled neatly, and protected against rubbing during loading and road movement — making receiving faster and simpler for wholesale teams.
+              </p>
+              <ul class="factory-points">
+                <li>Ordered carton stacking matched to product shape</li>
+                <li>Count verification ahead of vehicle loading</li>
+                <li>Clear grouping by SKU or batch where orders mix items</li>
+              </ul>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Quality Control Stages (Detailed Editorial Rows) -->
-    <section class="bp-section">
+    <!-- Asymmetric Bento Factory Photo Gallery (6 unique photos + enhanced lightbox) -->
+    <section id="gallery" class="bp-section bp-section-white">
       <div class="bp-container">
         <div class="bp-section-head">
-          <span class="bp-eyebrow">Quality Control</span>
-          <span class="bp-index">02</span>
-        </div>
-
-        <div class="factory-stage-grid" data-bp-reveal>
-          <figure class="bp-media bp-media-4x3 factory-stage-media">
-            <img src="assets/images/about-materials.jpg" alt="Sorted trays of raw polymer granules in neutral off-white, sage, and charcoal tones" loading="lazy">
-          </figure>
-          <div class="factory-stage-copy">
-            <span class="bp-micro">Stage 01 · Material Check</span>
-            <h2 class="bp-h3">Raw Material Inspection</h2>
-            <p class="bp-body">
-              Consistent plastic products start with clean, properly stored raw materials. Before production begins, inputs are reviewed visually and kept free from moisture or external dust to support smooth moulding and uniform colour tone.
-            </p>
-            <ul class="factory-stage-points">
-              <li>Visual check for cleanliness and obvious contamination</li>
-              <li>Organized storage kept dry and separated by colour or material batch</li>
-              <li>Orderly staging ahead of production scheduling</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bp-section bp-section-white">
-      <div class="bp-container">
-        <div class="factory-stage-grid factory-stage-reverse" data-bp-reveal>
-          <figure class="bp-media bp-media-4x3 factory-stage-media">
-            <img src="assets/images/factory-moulding.svg" alt="Illustrative diagram of a brushed steel mould cavity shaping a neutral polymer component" loading="lazy">
-          </figure>
-          <div class="factory-stage-copy">
-            <span class="bp-micro">Stage 02 · Production Floor</span>
-            <h2 class="bp-h3">Production Process</h2>
-            <p class="bp-body">
-              During production, attention stays on smooth cycles, clean release from moulds, and neat finishing of edges. Routine visual observation during active runs helps address minor irregularities promptly before large quantities accumulate.
-            </p>
-            <ul class="factory-stage-points">
-              <li>Clean workflow organization across active moulding zones</li>
-              <li>Visual monitoring of part appearance throughout the run</li>
-              <li>Careful trimming and handling of freshly moulded items</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bp-section">
-      <div class="bp-container">
-        <div class="factory-stage-grid" data-bp-reveal>
-          <figure class="bp-media bp-media-4x3 factory-stage-media">
-            <img src="assets/images/factory-inspection.svg" alt="Illustrative diagram of product inspection checking a moulded container with calipers" loading="lazy">
-          </figure>
-          <div class="factory-stage-copy">
-            <span class="bp-micro">Stage 03 · Review</span>
-            <h2 class="bp-h3">Product Inspection</h2>
-            <p class="bp-body">
-              Finished goods are reviewed for surface smoothness, visible cracks or warping, and consistent overall appearance. Only items passing our internal visual check proceed to bulk packing.
-            </p>
-            <ul class="factory-stage-points">
-              <li>Checking for rough edges, surface blemishes, or incomplete shaping</li>
-              <li>Reviewing fit and stability for everyday handling</li>
-              <li>Separating defective pieces prior to packing</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bp-section bp-section-white">
-      <div class="bp-container">
-        <div class="factory-stage-grid factory-stage-reverse" data-bp-reveal>
-          <figure class="bp-media bp-media-4x3 factory-stage-media">
-            <img src="assets/images/factory-dispatch.svg" alt="Illustrative diagram of bulk packaging pallets and wrapped cartons staged for dispatch" loading="lazy">
-          </figure>
-          <div class="factory-stage-copy">
-            <span class="bp-micro">Stage 04 · Fulfilment</span>
-            <h2 class="bp-h3">Packaging &amp; Dispatch</h2>
-            <p class="bp-body">
-              Approved items are counted, stacked cleanly, and wrapped or boxed to withstand loading and road transit. Clear batch separation helps distributors and shop owners verify received stock quickly on arrival.
-            </p>
-            <ul class="factory-stage-points">
-              <li>Orderly stacking and protective wrapping for bulk movement</li>
-              <li>Quantity verification before vehicle loading</li>
-              <li>Structured staging for smoother pickup and dispatch</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Factory Image Gallery -->
-    <section id="gallery" class="bp-section">
-      <div class="bp-container">
-        <div class="bp-section-head">
-          <span class="bp-eyebrow">Factory Gallery</span>
+          <span class="bp-eyebrow">Industrial Photo Gallery</span>
           <span class="bp-index">03</span>
         </div>
 
         <div class="bp-section-intro">
           <h2 class="bp-h2">
-            Inside the workflow,
-            <span class="bp-muted">frame by frame.</span>
+            Craft &amp; environment,
+            <span class="bp-muted">captured cleanly.</span>
           </h2>
           <p class="bp-lead">
-            Select any visual below to inspect it at full size. Replace illustrative workflow visuals with real Bliss Polymers site photography when available.
+            Click any frame to open the lightbox viewer with Next / Previous navigation. Note: swap representative industrial shots with Bliss Polymers site photos whenever available.
           </p>
         </div>
 
-        <div class="factory-gallery-grid" data-bp-reveal>
+        <div class="bp-ed-bento" data-bp-reveal>
           <button
-            class="factory-gallery-item"
+            class="factory-gallery-item bp-ed-span-8"
             type="button"
             data-factory-lightbox
             data-src="assets/images/factory-hero.jpg"
-            data-alt="Clean manufacturing floor with neutral industrial machinery"
-            data-caption="Production Floor Overview — Clean aisle layout and orderly staging"
+            data-alt="Modern plastic manufacturing hall with light grey and charcoal machinery"
+            data-caption="Main Production Hall — Clean aisle organization and daylight clarity"
           >
-            <span class="factory-gallery-frame">
-              <img src="assets/images/factory-hero.jpg" alt="Clean manufacturing floor with neutral industrial machinery" loading="lazy">
+            <span class="factory-gallery-frame factory-gallery-frame-tall">
+              <img src="assets/images/factory-hero.jpg" alt="Modern plastic manufacturing hall with light grey and charcoal machinery" loading="lazy">
             </span>
             <span class="factory-gallery-meta">
-              <span class="factory-gallery-caption">Production Floor Overview</span>
+              <span class="factory-gallery-caption">Main Production Hall</span>
               <span class="bp-index">01 ↗</span>
             </span>
           </button>
 
           <button
-            class="factory-gallery-item"
+            class="factory-gallery-item bp-ed-span-4"
             type="button"
             data-factory-lightbox
-            data-src="assets/images/factory-moulding.svg"
-            data-alt="Illustrative diagram of mould tooling and part shaping"
-            data-caption="Moulding & Tooling — Focus on clean shapes and smooth edges (illustrative graphic)"
+            data-src="assets/images/factory-tooling.jpg"
+            data-alt="Macro view of brushed steel machining spindle and tooling"
+            data-caption="Steel Tooling Focus — Clean cavity maintenance supports consistent output"
           >
-            <span class="factory-gallery-frame">
-              <img src="assets/images/factory-moulding.svg" alt="Illustrative diagram of mould tooling and part shaping" loading="lazy">
+            <span class="factory-gallery-frame factory-gallery-frame-tall bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-tooling.jpg" alt="Macro view of brushed steel machining spindle and tooling" loading="lazy">
             </span>
             <span class="factory-gallery-meta">
-              <span class="factory-gallery-caption">Moulding &amp; Tooling</span>
+              <span class="factory-gallery-caption">Tooling Detail</span>
               <span class="bp-index">02 ↗</span>
             </span>
           </button>
 
           <button
-            class="factory-gallery-item"
+            class="factory-gallery-item bp-ed-span-4"
             type="button"
             data-factory-lightbox
-            data-src="assets/images/factory-inspection.svg"
-            data-alt="Illustrative diagram of product inspection checking a moulded container"
-            data-caption="Product Inspection — Reviewing finish and usability prior to packing (illustrative graphic)"
+            data-src="assets/images/factory-moulding.jpg"
+            data-alt="Close-up industrial machine head preparing metal tooling"
+            data-caption="Machining & Setup — Careful preparation ahead of production runs"
           >
-            <span class="factory-gallery-frame">
-              <img src="assets/images/factory-inspection.svg" alt="Illustrative diagram of product inspection checking a moulded container" loading="lazy">
+            <span class="factory-gallery-frame bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-moulding.jpg" alt="Close-up industrial machine head preparing metal tooling" loading="lazy">
             </span>
             <span class="factory-gallery-meta">
-              <span class="factory-gallery-caption">Product Inspection</span>
+              <span class="factory-gallery-caption">Precision Setup</span>
               <span class="bp-index">03 ↗</span>
             </span>
           </button>
 
           <button
-            class="factory-gallery-item"
+            class="factory-gallery-item bp-ed-span-4"
             type="button"
             data-factory-lightbox
-            data-src="assets/images/factory-dispatch.svg"
-            data-alt="Illustrative diagram of bulk packaging pallets staged for dispatch"
-            data-caption="Packaging & Dispatch — Organized bulk pallets prepared for shipment (illustrative graphic)"
+            data-src="assets/images/factory-precision.jpg"
+            data-alt="Precision machining operation with close-up steel details"
+            data-caption="Active Processing — Ongoing observation during production cycles"
           >
-            <span class="factory-gallery-frame">
-              <img src="assets/images/factory-dispatch.svg" alt="Illustrative diagram of bulk packaging pallets staged for dispatch" loading="lazy">
+            <span class="factory-gallery-frame bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-precision.jpg" alt="Precision machining operation with close-up steel details" loading="lazy">
             </span>
             <span class="factory-gallery-meta">
-              <span class="factory-gallery-caption">Packaging &amp; Dispatch</span>
+              <span class="factory-gallery-caption">Active Processing</span>
               <span class="bp-index">04 ↗</span>
+            </span>
+          </button>
+
+          <button
+            class="factory-gallery-item bp-ed-span-4"
+            type="button"
+            data-factory-lightbox
+            data-src="assets/images/factory-dispatch.jpg"
+            data-alt="Stacked wholesale shipping cartons arranged inside a delivery vehicle"
+            data-caption="Dispatch Loading — Orderly carton stacking for safer bulk transport"
+          >
+            <span class="factory-gallery-frame bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="Stacked wholesale shipping cartons arranged inside a delivery vehicle" loading="lazy">
+            </span>
+            <span class="factory-gallery-meta">
+              <span class="factory-gallery-caption">Dispatch Loading</span>
+              <span class="bp-index">05 ↗</span>
+            </span>
+          </button>
+
+          <button
+            class="factory-gallery-item bp-ed-span-12"
+            type="button"
+            data-factory-lightbox
+            data-src="assets/images/factory-floor.jpg"
+            data-alt="Wide interior view of an industrial manufacturing plant floor"
+            data-caption="Industrial Environment — Organized staging connecting production and logistics"
+          >
+            <span class="factory-gallery-frame bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-floor.jpg" alt="Wide interior view of an industrial manufacturing plant floor" loading="lazy">
+            </span>
+            <span class="factory-gallery-meta">
+              <span class="factory-gallery-caption">Facility Floor &amp; Staging</span>
+              <span class="bp-index">06 ↗</span>
             </span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Quality Commitment & Bulk Supply Capabilities -->
-    <section class="bp-section bp-section-white">
+    <!-- Quality Checkpoint Matrix -->
+    <section class="bp-section">
       <div class="bp-container">
         <div class="bp-section-head">
-          <span class="bp-eyebrow">Quality Commitment &amp; Supply</span>
+          <span class="bp-eyebrow">Quality Checkpoint Matrix</span>
           <span class="bp-index">04</span>
         </div>
 
+        <div class="bp-section-intro">
+          <h2 class="bp-h2">
+            What gets checked,
+            <span class="bp-muted">and when.</span>
+          </h2>
+          <p class="bp-lead">
+            A plain-language summary of routine internal visual checks conducted across the workflow — without referencing unverified lab certifications.
+          </p>
+        </div>
+
+        <div class="bp-table-wrap" data-bp-reveal>
+          <table class="bp-table">
+            <thead>
+              <tr>
+                <th scope="col">Stage</th>
+                <th scope="col">Inspection Focus</th>
+                <th scope="col">Review Method</th>
+                <th scope="col">If Flagged</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>01 · Input Staging</strong></td>
+                <td>Dryness, cleanliness, and colour separation</td>
+                <td>Pre-run visual check at storage area</td>
+                <td>Held aside before loading</td>
+              </tr>
+              <tr>
+                <td><strong>02 · Active Run</strong></td>
+                <td>Part shape, clean release, and edge flash</td>
+                <td>Periodic visual observation of moulded pieces</td>
+                <td>Run adjusted before continuing</td>
+              </tr>
+              <tr>
+                <td><strong>03 · Finished Review</strong></td>
+                <td>Surface finish, cracks, warping, and stability</td>
+                <td>Hands-on visual inspection before packing</td>
+                <td>Removed from dispatch lot</td>
+              </tr>
+              <tr>
+                <td><strong>04 · Packing</strong></td>
+                <td>Stack neatness, protective wrap, and count</td>
+                <td>Manual tally and bundling check</td>
+                <td>Repacked prior to loading</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packing & Load Readiness Band -->
+    <section class="bp-section bp-section-white">
+      <div class="bp-container">
+        <div class="bp-section-head">
+          <span class="bp-eyebrow">Packing &amp; Load Readiness</span>
+          <span class="bp-index">05</span>
+        </div>
+
+        <div class="factory-packing-grid" data-bp-reveal>
+          <div class="factory-packing-photos">
+            <figure class="factory-packing-photo bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-machining.jpg" alt="Industrial machining workstation inside workshop" loading="lazy">
+            </figure>
+            <figure class="factory-packing-photo bp-ed-photo-wrap">
+              <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="Stacked bulk cartons packed neatly inside a transport van" loading="lazy">
+            </figure>
+          </div>
+
+          <div class="bp-stack">
+            <h2 class="bp-h2">
+              Prepared properly
+              <span class="bp-muted">for road movement.</span>
+            </h2>
+            <p class="bp-body">
+              Wholesale plastic goods take up volume and travel through multiple loading hands. Thoughtful stacking, basic edge protection, and clean batch grouping help orders arrive looking the way they left the floor.
+            </p>
+            <ul class="factory-points">
+              <li>Heavier items placed at the base to keep stacks balanced</li>
+              <li>Mixed orders grouped clearly so receiving checks stay fast</li>
+              <li>Space planned carefully to prevent crushing during transit</li>
+              <li>Dispatch pickup coordinated directly through our enquiry desk</li>
+            </ul>
+            <div>
+              <a class="bp-btn bp-btn-outline" href="quote.html">
+                <span>Discuss Packing Preferences</span>
+                <svg class="bp-btn-arrow bp-btn-arrow-right" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Factory & Quality FAQ -->
+    <section class="bp-section">
+      <div class="bp-container">
+        <div class="bp-section-head">
+          <span class="bp-eyebrow">Common Questions</span>
+          <span class="bp-index">06</span>
+        </div>
+
+        <div class="bp-grid bp-grid-asymmetric" data-bp-reveal>
+          <div class="bp-stack">
+            <h2 class="bp-h2">
+              Quality &amp; process
+              <span class="bp-muted">questions answered.</span>
+            </h2>
+            <p class="bp-body">Still have a specific requirement around inspection or packaging? Mention it inside your quotation brief.</p>
+          </div>
+
+          <div class="bp-accordion" data-bp-accordion>
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="true" aria-controls="fq-1">
+                <span>Are specific certifications listed on this page?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="fq-1" class="bp-accordion-panel">
+                No certifications are displayed until verified documentation is provided by Bliss Polymers. This page focuses strictly on our general workflow and visual review practices.
+              </div>
+            </div>
+
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="false" aria-controls="fq-2">
+                <span>Can buyers request special packing notes for bulk orders?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="fq-2" class="bp-accordion-panel" hidden>
+                Yes — include any stacking, wrapping, or bundle-size preferences in the Additional Requirements field on the Bulk Quote page so availability can be confirmed upfront.
+              </div>
+            </div>
+
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="false" aria-controls="fq-3">
+                <span>How are defective pieces handled before dispatch?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="fq-3" class="bp-accordion-panel" hidden>
+                Items showing visible cracks, rough un-trimmed edges, warping, or noticeable surface blemishes during inspection are separated out before cartons are packed.
+              </div>
+            </div>
+
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="false" aria-controls="fq-4">
+                <span>Can I ask for current machine or product specifications?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="fq-4" class="bp-accordion-panel" hidden>
+                Yes — reach out via the Contact or Quote page with the exact product you need so verified details can be shared directly by the team.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality Commitment CTA -->
+    <section class="bp-section bp-section-white">
+      <div class="bp-container">
         <div class="factory-commitment-box" data-bp-reveal>
           <div class="factory-commitment-copy">
-            <span class="bp-eyebrow">Our Commitment</span>
+            <span class="bp-eyebrow">Quality Commitment</span>
             <h2 class="bp-h2">
-              Consistent standards,
-              <span class="bp-muted">honest execution.</span>
+              Honest checks,
+              <span class="bp-muted">dependable dispatch.</span>
             </h2>
             <p class="bp-body bp-body-dark">
-              We commit to attentive internal checks on material handling, moulding finish, visual inspection, and protective packaging — giving bulk buyers, distributors, and retail shops reliable goods without overstated claims.
+              Ready to enquire about wholesale quantities or discuss your required product finish? Send your requirement straight through our bulk quotation page.
             </p>
           </div>
 
@@ -456,39 +647,24 @@
             <a class="bp-btn bp-btn-secondary bp-btn-lg" href="products.html">View Products</a>
           </div>
         </div>
-
-        <div class="bp-section-compact">
-          <div class="bp-grid bp-grid-3" data-bp-reveal>
-            <article class="bp-card bp-card-bg">
-              <span class="bp-index">01</span>
-              <h3 class="bp-h4">Bulk Order Readiness</h3>
-              <p class="bp-body">Workflows arranged to handle recurring wholesale quantities with clear order coordination.</p>
-            </article>
-
-            <article class="bp-card bp-card-bg">
-              <span class="bp-index">02</span>
-              <h3 class="bp-h4">Distributor Support</h3>
-              <p class="bp-body">Consistent packing formats that simplify counting, storage, and onward distribution.</p>
-            </article>
-
-            <article class="bp-card bp-card-bg">
-              <span class="bp-index">03</span>
-              <h3 class="bp-h4">Retail Shop Supply</h3>
-              <p class="bp-body">Practical everyday products checked for neat presentation before leaving the facility.</p>
-            </article>
-          </div>
-        </div>
       </div>
     </section>
   </main>
 
-  <!-- Accessible Lightbox Viewer -->
+  <!-- Enhanced Accessible Lightbox Viewer with Prev / Next & Counter -->
   <div id="factory-lightbox" class="factory-lightbox" role="dialog" aria-modal="true" aria-labelledby="factory-lightbox-caption" hidden>
     <div class="factory-lightbox-dialog">
       <img id="factory-lightbox-img" class="factory-lightbox-img" src="" alt="">
       <div class="factory-lightbox-bar">
-        <p id="factory-lightbox-caption" class="bp-body bp-muted-on-dark"></p>
-        <button id="factory-lightbox-close" class="bp-btn bp-btn-light bp-btn-sm" type="button">Close ✕</button>
+        <div class="bp-stack">
+          <span id="factory-lightbox-count" class="bp-micro bp-muted-on-dark">1 / 6</span>
+          <p id="factory-lightbox-caption" class="bp-body bp-muted-on-dark"></p>
+        </div>
+        <div class="bp-cluster">
+          <button id="factory-lightbox-prev" class="bp-btn bp-btn-outline-light bp-btn-sm" type="button" aria-label="Previous image">← Prev</button>
+          <button id="factory-lightbox-next" class="bp-btn bp-btn-outline-light bp-btn-sm" type="button" aria-label="Next image">Next →</button>
+          <button id="factory-lightbox-close" class="bp-btn bp-btn-light bp-btn-sm" type="button">Close ✕</button>
+        </div>
       </div>
     </div>
   </div>
@@ -575,12 +751,12 @@
         </div>
 
         <div>
-          <h3 class="bp-footer-heading">Contact (Placeholder)</h3>
+          <h3 class="bp-footer-heading">Contact</h3>
           <ul class="bp-footer-links">
-            <li class="bp-footer-contact-item">[Street / Plot No., Industrial Area]<br>[City, State, PIN Code]</li>
-            <li><a class="bp-footer-link" href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></li>
-            <li><a class="bp-footer-link" href="mailto:info@blisspolymers.example">info@blisspolymers.example</a></li>
-            <li class="bp-footer-contact-item">[Business Hours Placeholder]</li>
+            <li class="bp-footer-contact-item">11, Deep Industrial Estate, Near Check Post<br>Silvassa – 396230, DNH, India</li>
+            <li><a class="bp-footer-link" href="tel:+919824066368">+91 98240 66368</a></li>
+            <li><a class="bp-footer-link" href="mailto:blisspolymers@yahoo.co.in">blisspolymers@yahoo.co.in</a></li>
+            <li class="bp-footer-contact-item">Mon–Sat · 09:30 AM – 06:30 PM IST</li>
           </ul>
         </div>
       </div>
@@ -601,13 +777,13 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button (PLACEHOLDER: replace 91XXXXXXXXXX with real WhatsApp number) -->
+  <!-- Floating WhatsApp Button -->
   <a
     class="bp-wa-float"
-    href="https://wa.me/91XXXXXXXXXX?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20to%20enquire%20about%20your%20wholesale%20plastic%20products."
+    href="https://wa.me/919824066368?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20to%20enquire%20about%20your%20wholesale%20plastic%20products."
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Chat with Bliss Polymers on WhatsApp (replace placeholder number 91XXXXXXXXXX)"
+    aria-label="Chat with Bliss Polymers on WhatsApp"
   >
     <svg class="bp-wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.37z"/>

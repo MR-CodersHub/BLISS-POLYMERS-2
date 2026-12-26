@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .factory-hero {
-  padding-top: clamp(2.5rem, 6vw, 4.75rem);
+  padding-top: clamp(2rem, 5vw, 4rem);
   padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
@@ -12,7 +12,7 @@
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
   gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: end;
-  margin-bottom: clamp(2rem, 4vw, 3rem);
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 
 .factory-hero-aside {
@@ -22,41 +22,66 @@
   align-items: flex-start;
 }
 
-.factory-hero-media {
-  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
-  border-radius: var(--bp-radius-xl);
-}
-
-/* Editorial Stage Feature Rows (Raw Material, Production, Inspection, Dispatch) */
-.factory-stage-grid {
+/* Float Checklist Inside Hero Overlay */
+.factory-check-list {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.factory-check-pill {
+  display: inline-flex;
   align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-border-subtle);
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-text);
 }
 
-.factory-stage-reverse .factory-stage-media {
-  order: 2;
+.factory-check-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-text);
 }
 
-.factory-stage-reverse .factory-stage-copy {
-  order: 1;
+/* Interactive Stage Explorer Panel */
+.factory-explorer-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
 }
 
-.factory-stage-copy {
-  display: flex;
-  flex-direction: column;
-  gap: var(--bp-space-4);
+.factory-explorer-media {
+  border-radius: var(--bp-radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background-color: var(--bp-ref-grey);
 }
 
-.factory-stage-points {
+.factory-explorer-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.factory-points {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding-top: var(--bp-space-2);
 }
 
-.factory-stage-points li {
+.factory-points li {
   display: flex;
   align-items: flex-start;
   gap: 10px;
@@ -65,7 +90,7 @@
   line-height: 1.55;
 }
 
-.factory-stage-points li::before {
+.factory-points li::before {
   content: "";
   width: 6px;
   height: 6px;
@@ -75,56 +100,36 @@
   flex-shrink: 0;
 }
 
-/* 4-Step Horizontal Process Strip */
-.factory-process-card {
-  gap: var(--bp-space-4);
-  justify-content: space-between;
-  min-height: 215px;
-}
-
-.factory-step-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 6px 12px;
-  border-radius: var(--bp-radius-pill);
-  background-color: var(--bp-sage);
-  font-size: var(--bp-text-xs);
-  font-weight: var(--bp-weight-semibold);
-  font-variant-numeric: tabular-nums;
-  color: var(--bp-text);
-}
-
-/* Interactive Factory Gallery Grid */
-.factory-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1rem, 2.2vw, 1.75rem);
-}
-
+/* Bento Factory Gallery (6 unique industrial photographs) */
 .factory-gallery-item {
   display: flex;
   flex-direction: column;
-  gap: var(--bp-space-3);
-  text-align: left;
+  gap: 10px;
   width: 100%;
+  height: 100%;
+  text-align: left;
   cursor: pointer;
 }
 
 .factory-gallery-frame {
   position: relative;
   overflow: hidden;
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
   border-radius: var(--bp-radius-lg);
   background-color: var(--bp-ref-grey);
-  aspect-ratio: 4 / 3;
   border: 1px solid var(--bp-border-subtle);
+}
+
+.factory-gallery-frame-tall {
+  min-height: 360px;
 }
 
 .factory-gallery-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform var(--bp-duration-slow) var(--bp-ease);
 }
 
 .factory-gallery-item:hover .factory-gallery-frame img,
@@ -145,7 +150,34 @@
   color: var(--bp-text);
 }
 
-/* Lightbox Modal */
+/* Packing & Load Readiness Band */
+.factory-packing-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: stretch;
+}
+
+.factory-packing-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--bp-space-4);
+}
+
+.factory-packing-photo {
+  border-radius: var(--bp-radius-lg);
+  overflow: hidden;
+  background-color: var(--bp-ref-grey);
+  aspect-ratio: 4 / 5;
+}
+
+.factory-packing-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Lightbox Modal with Prev / Next Controls */
 .factory-lightbox {
   position: fixed;
   inset: 0;
@@ -153,8 +185,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 24px;
-  background-color: rgba(23, 23, 23, 0.86);
+  padding: 20px;
+  background-color: rgba(23, 23, 23, 0.88);
 }
 
 .factory-lightbox[hidden] {
@@ -162,7 +194,7 @@
 }
 
 .factory-lightbox-dialog {
-  width: min(980px, 94vw);
+  width: min(1000px, 94vw);
   display: flex;
   flex-direction: column;
   gap: var(--bp-space-4);
@@ -178,6 +210,7 @@
 
 .factory-lightbox-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--bp-space-4);
@@ -205,22 +238,22 @@
 
 @media (max-width: 960px) {
   .factory-hero-grid,
-  .factory-stage-grid {
+  .factory-explorer-panel,
+  .factory-packing-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .factory-stage-reverse .factory-stage-media,
-  .factory-stage-reverse .factory-stage-copy {
-    order: initial;
+  .factory-gallery-frame-tall {
+    min-height: 260px;
   }
 }
 
 @media (max-width: 680px) {
-  .factory-gallery-grid {
+  .factory-packing-photos {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .factory-process-card {
-    min-height: auto;
+  .factory-packing-photo {
+    aspect-ratio: 4 / 3;
   }
 }

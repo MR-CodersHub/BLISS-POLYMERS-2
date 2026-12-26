@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bulk Order Quote — Bliss Polymers</title>
-  <meta name="description" content="Request a wholesale bulk quotation from Bliss Polymers. Submit product, quantity, and delivery details via WhatsApp or email.">
+  <meta name="description" content="Prepare and send a structured wholesale bulk quotation enquiry to Bliss Polymers via WhatsApp or email.">
 
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +13,7 @@
 
   <!-- Shared Master Design System -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/enhancements.css">
   <link rel="stylesheet" href="css/whatsapp.css">
   <!-- Page-Specific Stylesheet -->
   <link rel="stylesheet" href="css/quote.css">
@@ -140,30 +141,84 @@
 
   <!-- MAIN CONTENT -->
   <main id="main-content">
-    <!-- Hero -->
+    <!-- Asymmetric Visual Hero -->
     <section class="quote-hero">
       <div class="bp-container">
-        <div class="bp-section-head">
-          <span class="bp-eyebrow">Bulk Order Quotation</span>
-          <span class="bp-index">01</span>
-        </div>
+        <div class="quote-hero-grid">
+          <div class="bp-stack">
+            <span class="bp-eyebrow">Bulk Order Quotation Desk</span>
+            <h1 class="bp-display">
+              Build your brief,
+              <span class="bp-muted">send it cleanly.</span>
+            </h1>
+            <p class="bp-lead">
+              Fill out the wholesale enquiry builder below. A live summary updates beside the form so you can review every detail before sending via WhatsApp or email.
+            </p>
 
-        <div class="bp-section-intro">
-          <h1 class="bp-display">
-            Request a bulk quote,
-            <span class="bp-muted">built around your order.</span>
-          </h1>
-          <p class="bp-lead">
-            Share your product requirement, quantity, and delivery city below to generate a ready-to-send wholesale enquiry for WhatsApp or email.
-          </p>
+            <div class="quote-type-block">
+              <span class="bp-micro">Select Enquiry Type</span>
+              <div class="bp-ed-selector-row" role="group" aria-label="Order type">
+                <button class="bp-ed-pill-btn is-active" type="button" aria-pressed="true" data-quote-type="Bulk Stock">Bulk Stock</button>
+                <button class="bp-ed-pill-btn" type="button" aria-pressed="false" data-quote-type="Distributor Restock">Distributor Restock</button>
+                <button class="bp-ed-pill-btn" type="button" aria-pressed="false" data-quote-type="Retail Carton">Retail Carton</button>
+                <button class="bp-ed-pill-btn" type="button" aria-pressed="false" data-quote-type="Custom Enquiry">Custom Enquiry</button>
+              </div>
+            </div>
+          </div>
+
+          <figure class="quote-hero-media bp-ed-photo-wrap">
+            <img class="bp-ed-photo" src="assets/images/quote-warehouse.jpg" alt="High wrapped pallets and forklift lined up inside a tall wholesale storage aisle" loading="eager">
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Form & Info Sidebar -->
-    <section class="bp-section bp-section-white">
+    <!-- 3-Step Flow Strip -->
+    <section class="bp-section-compact bp-section-white">
       <div class="bp-container">
+        <div class="bp-ed-steps bp-ed-steps-3">
+          <div class="bp-ed-step">
+            <span class="bp-ed-step-num">01</span>
+            <h2 class="bp-h4">Enter Requirement</h2>
+            <p class="bp-body">Add contact info, product name, estimated volume, and delivery city.</p>
+          </div>
+          <div class="bp-ed-step">
+            <span class="bp-ed-step-num">02</span>
+            <h2 class="bp-h4">Review Live Brief</h2>
+            <p class="bp-body">Verify your summary live in the right-hand panel before generating the message.</p>
+          </div>
+          <div class="bp-ed-step bp-ed-step-sage">
+            <span class="bp-ed-step-num">03</span>
+            <h2 class="bp-h4">Send via WhatsApp or Email</h2>
+            <p class="bp-body bp-body-dark">Open your prefilled enquiry straight inside WhatsApp or your mail client.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Workspace: Form + Live Brief Preview -->
+    <section class="bp-section">
+      <div class="bp-container">
+        <div class="bp-section-head">
+          <span class="bp-eyebrow">Quotation Builder</span>
+          <span class="bp-index">01</span>
+        </div>
+
+        <div class="quote-demo-strip">
+          <div class="bp-stack">
+            <span class="bp-micro">Quick Product Pre-fill</span>
+            <p class="bp-helper">Try clicking a sample category below — or open <code>quote.html?product=product-name</code> directly.</p>
+          </div>
+          <div class="bp-ed-selector-row">
+            <button class="bp-ed-pill-btn" type="button" data-quote-preset="hdpe-storage-crate">HDPE Storage Crate</button>
+            <button class="bp-ed-pill-btn" type="button" data-quote-preset="pp-utility-bucket">PP Utility Bucket</button>
+            <button class="bp-ed-pill-btn" type="button" data-quote-preset="retail-storage-bin">Retail Storage Bin</button>
+            <button class="bp-ed-pill-btn" type="button" data-quote-preset="custom-moulded-item">Custom Moulded Item</button>
+          </div>
+        </div>
+
         <div class="quote-layout">
+          <!-- Left: Form Card -->
           <div class="quote-card">
             <p id="quote-prefill-note" class="quote-prefill-note" role="status" hidden></p>
 
@@ -212,7 +267,7 @@
 
               <div class="bp-field bp-field-full">
                 <label class="bp-label" for="quote-notes">Additional Requirements</label>
-                <textarea id="quote-notes" name="notes" class="bp-textarea" placeholder="Preferred colours, packing preferences, expected delivery schedule, or other order notes (optional)..."></textarea>
+                <textarea id="quote-notes" name="notes" class="bp-textarea" placeholder="Preferred colours, packing preferences, expected delivery schedule, or any specific order notes (optional)..."></textarea>
               </div>
 
               <div class="bp-field bp-field-full">
@@ -221,7 +276,7 @@
 
               <div class="bp-field bp-field-full">
                 <div class="quote-form-notice">
-                  <strong>Frontend-only submission:</strong> This website runs with HTML, CSS, and Vanilla JavaScript only. Enquiries are not saved to a database — submitting validates your details and prepares a prefilled WhatsApp or email message to send directly. Backend integration is required for permanent enquiry storage.
+                  <strong>Frontend-only submission:</strong> Built with HTML, CSS, and Vanilla JavaScript only. Enquiries are not stored in a database — submitting validates your inputs and prepares a prefilled WhatsApp or email message. Backend integration is required for permanent enquiry storage.
                 </div>
               </div>
 
@@ -238,74 +293,209 @@
               </div>
             </form>
 
-            <!-- Success Feedback & Frontend Dispatch Options -->
+            <!-- Success & Dispatch Panel -->
             <div id="quote-success-panel" class="quote-success-panel" role="status" aria-live="polite" hidden>
               <div class="quote-success-head">
                 <span class="bp-eyebrow">Enquiry Prepared</span>
                 <h2 class="bp-h3">Your quote message is ready to send.</h2>
                 <p class="bp-body bp-body-dark">
-                  Note: this enquiry is <strong>not</strong> stored in a database (backend integration is required for permanent storage). Choose WhatsApp or Email below to send your prefilled request directly.
+                  Note: this enquiry is <strong>not</strong> stored in a database (backend integration is required for permanent storage). Select WhatsApp or Email below to send it directly.
                 </p>
               </div>
 
               <div id="quote-summary-box" class="quote-summary-box"></div>
 
               <div class="bp-cluster">
-                <a id="quote-whatsapp-link" class="bp-btn bp-btn-primary" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer">
+                <a id="quote-whatsapp-link" class="bp-btn bp-btn-primary" href="https://wa.me/919824066368" target="_blank" rel="noopener noreferrer">
                   <span>Send via WhatsApp</span>
                   <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                     <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                 </a>
-                <a id="quote-email-link" class="bp-btn bp-btn-secondary" href="mailto:sales@blisspolymers.example">Send via Email</a>
+                <a id="quote-email-link" class="bp-btn bp-btn-secondary" href="mailto:blisspolymers@yahoo.co.in">Send via Email</a>
                 <button id="quote-copy-btn" class="bp-btn bp-btn-outline" type="button">Copy Summary</button>
                 <button id="quote-edit-btn" class="bp-btn bp-btn-outline bp-btn-sm" type="button">Edit Enquiry</button>
               </div>
 
               <p class="bp-helper">
-                Placeholder destinations active: replace <code>91XXXXXXXXXX</code> (WhatsApp) and <code>sales@blisspolymers.example</code> (email) in <code>js/quote.js</code> with real Bliss Polymers contact details before launch.
+                Opens directly in WhatsApp (<code>+91 98240 66368</code>) or your email app (<code>blisspolymers@yahoo.co.in</code>) with your full enquiry prefilled.
               </p>
               <p id="quote-copy-status" class="quote-copy-status" aria-live="polite"></p>
             </div>
           </div>
 
-          <!-- Helpful Sidebar -->
-          <aside class="quote-sidebar" aria-label="Quotation guidance">
-            <div class="quote-info-card">
-              <span class="bp-micro">For Faster Quotes</span>
-              <h2 class="bp-h4">Helpful details to include</h2>
-              <ul class="quote-checklist">
-                <li>Exact product name or category needed</li>
-                <li>Approximate quantity in units, dozens, or cartons</li>
-                <li>Delivery city or unloading area</li>
-                <li>Any preferred colour or packing notes</li>
-              </ul>
+          <!-- Right: Live Brief Preview Card -->
+          <aside class="quote-sidebar" aria-label="Live enquiry brief preview">
+            <div class="quote-live-card">
+              <div class="bp-between">
+                <span class="bp-ed-status-dot">Live Brief</span>
+                <span id="quote-meter-label" class="bp-index">0 / 7 required ready</span>
+              </div>
+
+              <div class="quote-meter-track" aria-hidden="true">
+                <div id="quote-meter-fill" class="quote-meter-fill"></div>
+              </div>
+
+              <div class="quote-live-rows">
+                <div class="quote-live-row">
+                  <span class="quote-live-key">Order Type</span>
+                  <span id="live-order-type" class="quote-live-val">Bulk Stock</span>
+                </div>
+                <div class="quote-live-row">
+                  <span class="quote-live-key">Contact</span>
+                  <span id="live-name" class="quote-live-val">—</span>
+                </div>
+                <div class="quote-live-row">
+                  <span class="quote-live-key">Company</span>
+                  <span id="live-company" class="quote-live-val">—</span>
+                </div>
+                <div class="quote-live-row">
+                  <span class="quote-live-key">Product</span>
+                  <span id="live-product" class="quote-live-val">—</span>
+                </div>
+                <div class="quote-live-row">
+                  <span class="quote-live-key">Quantity</span>
+                  <span id="live-qty" class="quote-live-val">—</span>
+                </div>
+                <div class="quote-live-row">
+                  <span class="quote-live-key">Delivery</span>
+                  <span id="live-location" class="quote-live-val">—</span>
+                </div>
+              </div>
+
+              <p class="bp-helper">Updates automatically as you type. Ready messages open cleanly in WhatsApp or email.</p>
             </div>
 
-            <div class="quote-info-card">
-              <span class="bp-micro">URL Pre-fill Support</span>
-              <h3 class="bp-h4">Linking from products</h3>
-              <p class="bp-body">
-                Pass a product name in the link query string — for example <code>quote.html?product=product-name</code> — to automatically populate the Product Required field.
-              </p>
-            </div>
-
-            <div class="quote-info-card quote-info-dark">
+            <div class="quote-info-dark">
               <span class="bp-micro">Direct Option</span>
-              <h3 class="bp-h4">Prefer a quick chat?</h3>
+              <h3 class="bp-h4">Want to message directly?</h3>
               <p class="bp-body">
-                Start a WhatsApp conversation directly using the placeholder link below. Replace <code>91XXXXXXXXXX</code> with the live Bliss Polymers number.
+                Start a WhatsApp chat straight with our Silvassa sales desk at <strong>+91 98240 66368</strong> for fast order discussions.
               </p>
               <div>
-                <a class="bp-btn bp-btn-light bp-btn-sm" href="https://wa.me/91XXXXXXXXXX?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20a%20bulk%20wholesale%20quotation." target="_blank" rel="noopener noreferrer">
-                  <span>Open WhatsApp</span>
-                  <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
+                <a class="bp-btn bp-btn-light bp-btn-sm" href="https://wa.me/919824066368?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20a%20bulk%20wholesale%20quotation." target="_blank" rel="noopener noreferrer">
+                  <span>Open WhatsApp ↗</span>
                 </a>
               </div>
             </div>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Affects Wholesale Pricing (unique visual band!) -->
+    <section class="bp-section bp-section-white">
+      <div class="bp-container">
+        <div class="bp-section-head">
+          <span class="bp-eyebrow">Quotation Guide</span>
+          <span class="bp-index">02</span>
+        </div>
+
+        <div class="quote-factors-grid" data-bp-reveal>
+          <figure class="quote-factors-media bp-ed-photo-wrap">
+            <img class="bp-ed-photo" src="assets/images/quote-packing.jpg" alt="Hands operating a pallet jack beside stacked wholesale cardboard cartons" loading="lazy">
+          </figure>
+
+          <div class="bp-stack">
+            <h2 class="bp-h2">
+              What shapes
+              <span class="bp-muted">a wholesale quote.</span>
+            </h2>
+            <p class="bp-body">
+              Wholesale quotations are prepared individually rather than using fixed retail pricing. Sharing accurate details upfront helps avoid back-and-forth.
+            </p>
+
+            <div class="bp-table-wrap">
+              <table class="bp-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Factor</th>
+                    <th scope="col">Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Order Volume</strong></td>
+                    <td>Determines batch grouping and wholesale carton planning</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Material Grade</strong></td>
+                    <td>Influences suitability, finish, and unit cost</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Colour &amp; Packing</strong></td>
+                    <td>Notes whether standard or grouped bundles are needed</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Delivery City</strong></td>
+                    <td>Helps plan transport mode or pickup readiness</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quotation FAQ -->
+    <section class="bp-section">
+      <div class="bp-container">
+        <div class="bp-section-head">
+          <span class="bp-eyebrow">Quote FAQs</span>
+          <span class="bp-index">03</span>
+        </div>
+
+        <div class="bp-grid bp-grid-asymmetric" data-bp-reveal>
+          <div class="bp-stack">
+            <h2 class="bp-h2">
+              Before you
+              <span class="bp-muted">send your brief.</span>
+            </h2>
+            <p class="bp-body">Quick clarity on how our frontend-only enquiry workflow handles product links, data privacy, and follow-up.</p>
+          </div>
+
+          <div class="bp-accordion" data-bp-accordion>
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="true" aria-controls="qq-1">
+                <span>Is my enquiry stored in an online database?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="qq-1" class="bp-accordion-panel">
+                No. Because this site uses HTML, CSS, and Vanilla JavaScript only, nothing is written to a server or database. You send the prepared message yourself via WhatsApp or email.
+              </div>
+            </div>
+
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="false" aria-controls="qq-2">
+                <span>How does the automatic product link feature work?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="qq-2" class="bp-accordion-panel" hidden>
+                Opening <code>quote.html?product=hdpe-storage-crate</code> automatically populates the Product Required field as <strong>HDPE Storage Crate</strong>, keeping links from product pages effortless.
+              </div>
+            </div>
+
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="false" aria-controls="qq-3">
+                <span>Can I edit details after preparing the message?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="qq-3" class="bp-accordion-panel" hidden>
+                Yes — click <strong>Edit Enquiry</strong> inside the confirmation panel to return to your form with all values preserved.
+              </div>
+            </div>
+
+            <div class="bp-accordion-item">
+              <button class="bp-accordion-trigger" type="button" aria-expanded="false" aria-controls="qq-4">
+                <span>What quantity formats can I enter?</span>
+                <span class="bp-accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div id="qq-4" class="bp-accordion-panel" hidden>
+                You can type practical units such as <em>500 pieces</em>, <em>20 cartons</em>, or <em>40 dozens</em> — just include at least one number so validation confirms your estimate.
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -393,12 +583,12 @@
         </div>
 
         <div>
-          <h3 class="bp-footer-heading">Contact (Placeholder)</h3>
+          <h3 class="bp-footer-heading">Contact</h3>
           <ul class="bp-footer-links">
-            <li class="bp-footer-contact-item">[Street / Plot No., Industrial Area]<br>[City, State, PIN Code]</li>
-            <li><a class="bp-footer-link" href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></li>
-            <li><a class="bp-footer-link" href="mailto:info@blisspolymers.example">info@blisspolymers.example</a></li>
-            <li class="bp-footer-contact-item">[Business Hours Placeholder]</li>
+            <li class="bp-footer-contact-item">11, Deep Industrial Estate, Near Check Post<br>Silvassa – 396230, DNH, India</li>
+            <li><a class="bp-footer-link" href="tel:+919824066368">+91 98240 66368</a></li>
+            <li><a class="bp-footer-link" href="mailto:blisspolymers@yahoo.co.in">blisspolymers@yahoo.co.in</a></li>
+            <li class="bp-footer-contact-item">Mon–Sat · 09:30 AM – 06:30 PM IST</li>
           </ul>
         </div>
       </div>
@@ -419,13 +609,13 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button (PLACEHOLDER: replace 91XXXXXXXXXX with real WhatsApp number) -->
+  <!-- Floating WhatsApp Button -->
   <a
     class="bp-wa-float"
-    href="https://wa.me/91XXXXXXXXXX?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20to%20enquire%20about%20a%20bulk%20wholesale%20quotation."
+    href="https://wa.me/919824066368?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20to%20enquire%20about%20a%20bulk%20wholesale%20quotation."
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Chat with Bliss Polymers on WhatsApp (replace placeholder number 91XXXXXXXXXX)"
+    aria-label="Chat with Bliss Polymers on WhatsApp"
   >
     <svg class="bp-wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.37z"/>

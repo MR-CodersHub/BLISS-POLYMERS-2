@@ -2,8 +2,8 @@
    REUSABLE FLOATING WHATSAPP BUTTON (bp-wa- prefix)
    ==========================================================================
    Shared across all Member 2 pages (about.html, factory.html, quote.html,
-   contact.html). Replace 91XXXXXXXXXX in each page's href with the real
-   Bliss Polymers WhatsApp Business number before going live.
+   contact.html). Currently linked to Bliss Polymers' public directory
+   contact number (919824066368). Update if using a different line.
    ========================================================================== */
 
 .bp-wa-float {
