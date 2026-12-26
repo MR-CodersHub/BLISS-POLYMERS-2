@@ -2,108 +2,311 @@
    CONTACT PAGE STYLES — UNIQUE PREFIX: contact-
    ========================================================================== */
 
-/* Minimal Swiss Gallery Contact Hero — Vertical Grey Slab + Overlapping Subject + Inset Crop */
+/* 50/50 Split Contact Hero Card (Dark Rail + White Half + Sage Half) */
 .contact-hero {
-  padding-top: 0;
-  padding-bottom: 0;
+  padding-top: clamp(1.25rem, 2.6vw, 2rem);
+  padding-bottom: clamp(1.75rem, 3.2vw, 2.5rem);
+  background-color: var(--bp-bg);
+}
+
+.contact-split-card {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr);
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+  min-height: clamp(460px, 41vw, 535px);
+}
+
+/* Zone 1: Narrow Dark Vertical Utility Rail */
+.contact-split-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 8px;
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.contact-split-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+}
+
+.contact-split-mark img {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.contact-split-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-split-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--bp-radius-pill);
+  color: var(--bp-white);
+  font-size: 0.64rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.04em;
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-split-icon:hover {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.contact-split-line {
+  width: 1px;
+  height: 54px;
+  background-color: rgba(255, 255, 255, 0.28);
+}
+
+.contact-split-dots {
+  display: grid;
+  grid-template-columns: repeat(3, 5px);
+  gap: 4px;
+  padding: 6px;
+}
+
+.contact-split-dots span {
+  width: 5px;
+  height: 5px;
+  border-radius: var(--bp-radius-pill);
   background-color: var(--bp-white);
 }
 
-.contact-hero-stage {
-  position: relative;
-  padding-block: clamp(1.75rem, 3vw, 2.5rem);
-  overflow: hidden;
+.contact-split-dots:hover span {
+  background-color: var(--bp-sage);
 }
 
-/* Signature Tall Vertical Grey Architectural Slab Behind Subject */
-.contact-hero-slab {
-  position: absolute;
-  top: clamp(1.25rem, 2.5vw, 2rem);
-  bottom: clamp(1.25rem, 2.5vw, 2rem);
-  left: 24%;
-  width: 25%;
-  background-color: var(--bp-ref-grey);
-  pointer-events: none;
-  z-index: 0;
-}
-
-.contact-hero-grid {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: minmax(190px, 0.72fr) minmax(0, 1.15fr) minmax(0, 1.18fr);
-  gap: clamp(1.5rem, 3vw, 2.75rem);
-  align-items: stretch;
-  min-height: clamp(440px, 39vw, 520px);
-}
-
-/* Column 1: Minimal Brand Dot + Bottom-Left Stacked Channel Links */
-.contact-hero-rail {
+/* Zone 2: White Editorial Half */
+.contact-split-left {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: var(--bp-space-6);
-  padding-block: 6px;
+  gap: var(--bp-space-5);
+  padding: clamp(1.75rem, 3vw, 2.5rem) clamp(1.75rem, 3.2vw, 3rem);
+  background-color: var(--bp-white);
 }
 
-.contact-hero-dotlabel {
-  display: inline-flex;
+.contact-split-top {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
   gap: 10px;
-  font-size: var(--bp-text-xs);
-  font-weight: var(--bp-weight-semibold);
-  letter-spacing: 0.04em;
+}
+
+.contact-split-word {
+  font-size: 1.15rem;
+  font-weight: var(--bp-weight-bold);
+  letter-spacing: -0.02em;
   color: var(--bp-text);
 }
 
-.contact-hero-dotlabel::before {
-  content: "";
-  width: 11px;
-  height: 11px;
+.contact-split-hours {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
   border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-light-grey);
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  color: var(--bp-dark-grey);
+}
+
+.contact-split-body {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.95rem, 1.8vw, 1.35rem);
+}
+
+.contact-split-title {
+  font-size: clamp(2.35rem, 4vw, 3.5rem);
+  font-weight: var(--bp-weight-bold);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: var(--bp-text);
+}
+
+.contact-split-title span {
+  display: block;
+  color: var(--bp-dark-grey);
+}
+
+.contact-split-lead {
+  font-size: var(--bp-text-sm);
+  line-height: 1.65;
+  color: var(--bp-dark-grey);
+  max-width: 40ch;
+}
+
+.contact-split-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 20px;
+  padding-top: 4px;
+}
+
+.contact-split-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 24px;
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-semibold);
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-split-cta:hover {
   background-color: var(--bp-text);
-  flex-shrink: 0;
+  color: var(--bp-white);
 }
 
-.contact-hero-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.contact-hero-link {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+.contact-split-more {
   font-size: var(--bp-text-sm);
   font-weight: var(--bp-weight-semibold);
   color: var(--bp-text);
-  transition: color var(--bp-duration-fast) var(--bp-ease), transform var(--bp-duration-fast) var(--bp-ease);
+  white-space: nowrap;
 }
 
-.contact-hero-link-sub {
+.contact-split-more:hover {
+  text-decoration: underline;
+}
+
+.contact-split-rule {
+  flex: 1 1 60px;
+  height: 1px;
+  background-color: var(--bp-dark-grey);
+  min-width: 32px;
+}
+
+.contact-split-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.contact-split-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.contact-split-counter .is-now {
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-semibold);
+  color: var(--bp-dark-grey);
+}
+
+.contact-split-track {
+  width: 68px;
+  height: 1px;
+  background-color: var(--bp-light-grey);
+}
+
+.contact-split-counter .is-total {
+  font-size: 1.05rem;
+  font-weight: var(--bp-weight-bold);
+  color: var(--bp-text);
+}
+
+.contact-split-phone {
   font-size: var(--bp-text-xs);
-  font-weight: var(--bp-weight-regular);
+  font-weight: var(--bp-weight-semibold);
   color: var(--bp-dark-grey);
-  overflow-wrap: anywhere;
 }
 
-.contact-hero-link:hover {
-  color: var(--bp-dark-grey);
-  transform: translateX(3px);
+.contact-split-phone:hover {
+  color: var(--bp-text);
+  text-decoration: underline;
 }
 
-/* Column 2: Clean Focal Portrait Straddling Left Edge of Grey Slab */
-.contact-hero-portrait {
-  align-self: center;
-  width: 100%;
-  height: clamp(340px, 34vw, 440px);
+/* Zone 3: Matte Sage Visual Half */
+.contact-split-right {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  padding: clamp(1.5rem, 2.8vw, 2.25rem) clamp(1.5rem, 2.8vw, 2.5rem) 0;
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.contact-split-addrbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-dark-grey);
+}
+
+.contact-split-copy {
+  padding: 5px 12px;
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid var(--bp-dark-grey);
+  background-color: transparent;
+  color: var(--bp-text);
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  cursor: pointer;
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-split-copy:hover,
+.contact-split-copy.is-copied {
+  background-color: var(--bp-text);
+  border-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+.contact-split-collage {
+  position: relative;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 28px 20px 0;
+}
+
+.contact-split-photo {
+  width: min(360px, 92%);
+  height: clamp(265px, 26vw, 340px);
+  border-radius: 24px;
   overflow: hidden;
+  border: 5px solid var(--bp-white);
   background-color: var(--bp-bg);
-  box-shadow: 0 22px 48px rgba(23, 23, 23, 0.14);
+  box-shadow: 0 22px 44px rgba(23, 23, 23, 0.16);
 }
 
-.contact-hero-portrait img {
+.contact-split-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -111,82 +314,20 @@
   display: block;
 }
 
-/* Column 3: Right Editorial Stack + Bottom-Right Inset Crop Card */
-.contact-hero-copy {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: clamp(1.25rem, 2.5vw, 2rem);
-  padding-block: 10px 6px;
-}
-
-.contact-hero-heading-wrap {
-  margin-left: 0;
-  padding-left: clamp(0rem, 1.8vw, 1.5rem);
-  position: relative;
-  z-index: 2;
-}
-
-.contact-hero-headline {
-  display: flex;
-  flex-direction: column;
-  font-size: clamp(2rem, 3.2vw, 2.85rem);
-  font-weight: var(--bp-weight-regular);
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  color: var(--bp-text);
-}
-
-.contact-hero-headline strong {
-  font-weight: var(--bp-weight-bold);
-}
-
-.contact-hero-meta {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  padding-left: clamp(0rem, 1.8vw, 1.5rem);
-}
-
-.contact-hero-lead {
-  font-size: var(--bp-text-sm);
-  line-height: 1.62;
-  color: var(--bp-dark-grey);
-  max-width: 38ch;
-}
-
-.contact-hero-hours {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 12px;
-  border-radius: var(--bp-radius-pill);
-  background-color: var(--bp-sage);
-  font-size: 0.72rem;
-  font-weight: var(--bp-weight-semibold);
-  color: var(--bp-text);
-}
-
-/* Bottom-Right Inset Detail Crop + Address Block */
-.contact-hero-inset {
-  display: grid;
-  grid-template-columns: 150px minmax(0, 1fr);
-  gap: 16px;
-  align-items: center;
-  padding: 12px;
-  background-color: var(--bp-bg);
-  border: 1px solid var(--bp-light-grey);
-  margin-left: clamp(0rem, 1.8vw, 1.5rem);
-}
-
-.contact-hero-thumb {
-  width: 100%;
-  height: 112px;
+.contact-split-thumb {
+  position: absolute;
+  right: 0;
+  bottom: 12px;
+  width: clamp(118px, 11vw, 152px);
+  height: clamp(92px, 8.5vw, 116px);
+  border-radius: 16px;
   overflow: hidden;
+  border: 4px solid var(--bp-white);
   background-color: var(--bp-ref-grey);
+  box-shadow: 0 14px 30px rgba(23, 23, 23, 0.18);
 }
 
-.contact-hero-thumb img {
+.contact-split-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -194,26 +335,37 @@
   display: block;
 }
 
-.contact-hero-addr {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
-  min-width: 0;
+.contact-split-arrows {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-left: calc(-1 * clamp(1.5rem, 2.8vw, 2.5rem) - 38px);
+  position: relative;
+  z-index: 2;
 }
 
-.contact-hero-city {
-  font-size: 0.98rem;
+.contact-split-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  font-size: 0.95rem;
   font-weight: var(--bp-weight-semibold);
   color: var(--bp-text);
-  line-height: 1.2;
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
 
-.contact-hero-street {
-  font-size: var(--bp-text-xs);
-  line-height: 1.45;
-  color: var(--bp-dark-grey);
-  margin-bottom: 4px;
+.contact-split-arrow-w {
+  background-color: var(--bp-sage);
+}
+
+.contact-split-arrow-s {
+  background-color: var(--bp-white);
+}
+
+.contact-split-arrow:hover {
+  background-color: var(--bp-text);
+  color: var(--bp-white);
 }
 
 /* Contact Channel Bento Cards */
@@ -878,40 +1030,43 @@
 .contact-cta-strip .bp-body { color: var(--bp-light-grey); }
 
 @media (max-width: 1080px) {
-  .contact-hero-grid {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    min-height: auto;
+  .contact-split-card {
+    grid-template-columns: 56px minmax(0, 1fr) minmax(0, 0.92fr);
   }
 
-  .contact-hero-rail {
-    grid-column: span 2;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--bp-light-grey);
-  }
-
-  .contact-hero-nav {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 16px 24px;
-  }
-
-  .contact-hero-heading-wrap,
-  .contact-hero-meta,
-  .contact-hero-inset {
-    margin-left: 0;
-    padding-left: 0;
-  }
-
-  .contact-hero-slab {
-    left: 20%;
-    width: 30%;
+  .contact-split-rule {
+    display: none;
   }
 }
 
 @media (max-width: 960px) {
+  .contact-split-card {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: auto;
+  }
+
+  .contact-split-rail {
+    flex-direction: row;
+    padding: 12px 18px;
+  }
+
+  .contact-split-icons {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .contact-split-line {
+    display: none;
+  }
+
+  .contact-split-right {
+    padding: 1.5rem;
+  }
+
+  .contact-split-arrows {
+    margin-left: 0;
+  }
+
   .contact-main-grid,
   .contact-pill-trio {
     grid-template-columns: minmax(0, 1fr);
@@ -929,33 +1084,21 @@
 }
 
 @media (max-width: 680px) {
-  .contact-hero-slab {
-    display: none;
-  }
-
-  .contact-hero-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.5rem;
-  }
-
-  .contact-hero-rail {
-    grid-column: span 1;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
-
-  .contact-hero-portrait {
-    height: 280px;
+  .contact-split-photo {
+    height: 240px;
+    border-width: 4px;
     box-shadow: none;
   }
 
-  .contact-hero-inset {
-    grid-template-columns: minmax(0, 1fr);
+  .contact-split-collage {
+    padding: 0 0 18px;
   }
 
-  .contact-hero-thumb {
-    height: 150px;
+  .contact-split-thumb {
+    width: 104px;
+    height: 80px;
+    bottom: 0;
+    border-width: 3px;
   }
 
   .contact-detail-card,
