@@ -668,6 +668,282 @@
   text-decoration: underline;
 }
 
+/* ==========================================================================
+   ALTERNATING FULL-BLEED SECTION BANDS (EXACT PALETTE CONTRAST SYSTEM)
+   ========================================================================== */
+.bp-ed-band-sage {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+  border-top: 1px solid rgba(23, 23, 23, 0.08);
+  border-bottom: 1px solid rgba(23, 23, 23, 0.08);
+}
+
+.bp-ed-band-sage .bp-section-head {
+  border-bottom-color: rgba(23, 23, 23, 0.16);
+}
+
+.bp-ed-band-sage .bp-eyebrow,
+.bp-ed-band-sage .bp-index,
+.bp-ed-band-sage .bp-lead,
+.bp-ed-band-sage .bp-body,
+.bp-ed-band-sage .bp-muted {
+  color: var(--bp-dark-grey);
+}
+
+.bp-ed-band-sage .bp-ed-progress {
+  background-color: rgba(23, 23, 23, 0.18);
+}
+
+.bp-ed-band-sage .bp-ed-orbit-controls {
+  border-top-color: rgba(23, 23, 23, 0.16);
+}
+
+.bp-ed-band-sage .bp-card {
+  background-color: var(--bp-white);
+  border-color: transparent;
+}
+
+.bp-ed-band-sage .bp-ed-step {
+  background-color: var(--bp-white);
+  border-color: transparent;
+}
+
+.bp-ed-band-sage .bp-ed-step-sage {
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.bp-ed-band-sage .bp-ed-step-sage .bp-h4 {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-sage .bp-ed-step-sage .bp-body,
+.bp-ed-band-sage .bp-ed-step-sage .bp-body-dark {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-sage .bp-ed-step-sage .bp-ed-step-num {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+/* Studio Cool Grey Band (Reference Image 2: #CCCCCC) */
+.bp-ed-band-grey {
+  background-color: var(--bp-ref-grey);
+  color: var(--bp-text);
+  border-top: 1px solid rgba(23, 23, 23, 0.08);
+  border-bottom: 1px solid rgba(23, 23, 23, 0.08);
+}
+
+.bp-ed-band-grey .bp-section-head {
+  border-bottom-color: rgba(23, 23, 23, 0.16);
+}
+
+.bp-ed-band-grey .bp-eyebrow,
+.bp-ed-band-grey .bp-index,
+.bp-ed-band-grey .bp-lead,
+.bp-ed-band-grey .bp-body,
+.bp-ed-band-grey .bp-muted,
+.bp-ed-band-grey .bp-helper {
+  color: var(--bp-dark-grey);
+}
+
+.bp-ed-band-grey .bp-card {
+  background-color: var(--bp-white);
+  border-color: transparent;
+}
+
+.bp-ed-band-grey .bp-card-sage {
+  background-color: var(--bp-sage);
+}
+
+.bp-ed-band-grey .bp-card-dark {
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.bp-ed-band-grey .bp-card-dark .bp-h3,
+.bp-ed-band-grey .bp-card-dark .bp-h4 {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-grey .bp-card-dark .bp-body,
+.bp-ed-band-grey .bp-card-dark .bp-micro {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-grey .bp-ed-disc {
+  background-color: var(--bp-dark-grey);
+  border-color: transparent;
+  color: var(--bp-white);
+}
+
+.bp-ed-band-grey .bp-ed-disc .bp-micro,
+.bp-ed-band-grey .bp-ed-disc .bp-body,
+.bp-ed-band-grey .bp-ed-disc .bp-body-dark {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-grey .bp-ed-disc .bp-h3 {
+  color: var(--bp-sage);
+}
+
+.bp-ed-band-grey .quote-live-card,
+.bp-ed-band-grey .quote-demo-strip {
+  background-color: var(--bp-white);
+  border-color: transparent;
+}
+
+/* Deep Charcoal Band (#303030) */
+.bp-ed-band-dark {
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.bp-ed-band-dark .bp-section-head {
+  border-bottom-color: var(--bp-border-on-dark);
+}
+
+.bp-ed-band-dark .bp-h2,
+.bp-ed-band-dark .bp-h3,
+.bp-ed-band-dark .bp-h4 {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-dark .bp-muted {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-dark .bp-eyebrow {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-dark .bp-eyebrow::before {
+  background-color: var(--bp-sage);
+}
+
+.bp-ed-band-dark .bp-index,
+.bp-ed-band-dark .bp-lead,
+.bp-ed-band-dark .bp-body {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-dark .bp-ed-tabs {
+  background-color: rgba(23, 23, 23, 0.55);
+  border-color: var(--bp-border-on-dark);
+}
+
+.bp-ed-band-dark .bp-ed-tab {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-dark .bp-ed-tab:hover {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-dark .bp-ed-tab[aria-selected="true"] {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.bp-ed-band-dark .bp-ed-pill-btn {
+  background-color: transparent;
+  border-color: var(--bp-border-on-dark);
+  color: var(--bp-white);
+}
+
+.bp-ed-band-dark .bp-ed-pill-btn:hover {
+  border-color: var(--bp-sage);
+  color: var(--bp-sage);
+}
+
+.bp-ed-band-dark .bp-ed-pill-btn.is-active,
+.bp-ed-band-dark .bp-ed-pill-btn[aria-pressed="true"] {
+  background-color: var(--bp-sage);
+  border-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.bp-ed-band-dark .about-buyer-grid,
+.bp-ed-band-dark .contact-prep-box {
+  background-color: var(--bp-white);
+  border-color: transparent;
+  color: var(--bp-text);
+}
+
+.bp-ed-band-dark .about-buyer-grid .bp-h3,
+.bp-ed-band-dark .contact-prep-box .bp-h4 {
+  color: var(--bp-text);
+}
+
+.bp-ed-band-dark .about-buyer-grid .bp-body,
+.bp-ed-band-dark .contact-prep-box .bp-body,
+.bp-ed-band-dark .about-buyer-grid .bp-index,
+.bp-ed-band-dark .contact-prep-box .bp-index {
+  color: var(--bp-text-secondary);
+}
+
+.bp-ed-band-dark .bp-accordion {
+  border-top-color: var(--bp-border-on-dark);
+}
+
+.bp-ed-band-dark .bp-accordion-item {
+  border-bottom-color: var(--bp-border-on-dark);
+}
+
+.bp-ed-band-dark .bp-accordion-trigger {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-dark .bp-accordion-trigger:hover {
+  color: var(--bp-sage);
+}
+
+.bp-ed-band-dark .bp-accordion-icon::before,
+.bp-ed-band-dark .bp-accordion-icon::after {
+  background-color: var(--bp-sage);
+}
+
+.bp-ed-band-dark .bp-accordion-panel {
+  color: var(--bp-light-grey);
+}
+
+.bp-ed-band-dark .bp-accordion-panel code {
+  color: var(--bp-white);
+}
+
+.bp-ed-band-dark .factory-gallery-item {
+  border-color: var(--bp-border-on-dark);
+}
+
+/* Keep card inside sage/dark band crisply readable */
+.bp-ed-band-sage .about-mv-dark,
+.bp-ed-band-grey .about-mv-dark,
+.about-mv-dark {
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.about-mv-dark .bp-eyebrow,
+.about-mv-dark .bp-index,
+.about-mv-dark .bp-body {
+  color: var(--bp-light-grey);
+}
+
+.about-mv-dark .bp-eyebrow::before {
+  background-color: var(--bp-sage);
+}
+
+.about-mv-dark .bp-h3 {
+  color: var(--bp-white);
+}
+
+/* Fix subtle borders inside white-on-white sections */
+.bp-section-white {
+  border-top: 1px solid var(--bp-border-subtle);
+  border-bottom: 1px solid var(--bp-border-subtle);
+}
+
 /* Responsive Handling */
 @media (max-width: 1080px) {
   .bp-ed-capsule-pair {
