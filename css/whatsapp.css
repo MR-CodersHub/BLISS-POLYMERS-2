@@ -55,12 +55,27 @@
   padding-bottom: 88px;
 }
 
+@media (max-width: 1080px) {
+  .bp-wa-float {
+    right: 18px;
+    bottom: 18px;
+    gap: 8px;
+    padding: 11px 16px 11px 13px;
+    font-size: 0.8125rem;
+  }
+
+  .bp-wa-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
 @media (max-width: 680px) {
   .bp-wa-float {
-    right: 16px;
-    bottom: 16px;
-    width: 54px;
-    height: 54px;
+    right: 14px;
+    bottom: 14px;
+    width: 50px;
+    height: 50px;
     padding: 0;
     justify-content: center;
   }
@@ -75,11 +90,25 @@
   }
 
   .bp-wa-icon {
-    width: 24px;
-    height: 24px;
+    width: 23px;
+    height: 23px;
   }
 
   .bp-footer {
-    padding-bottom: 92px;
+    padding-bottom: 88px;
+  }
+}
+
+@media (max-width: 359px) {
+  .bp-wa-float {
+    right: 12px;
+    bottom: 12px;
+    width: 46px;
+    height: 46px;
+  }
+
+  .bp-wa-icon {
+    width: 21px;
+    height: 21px;
   }
 }

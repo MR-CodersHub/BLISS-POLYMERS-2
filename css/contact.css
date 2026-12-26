@@ -60,7 +60,7 @@
   height: 36px;
   border-radius: var(--bp-radius-pill);
   color: var(--bp-white);
-  font-size: 0.64rem;
+  font-size: 0.7rem;
   font-weight: var(--bp-weight-semibold);
   letter-spacing: 0.04em;
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
@@ -139,7 +139,7 @@
 }
 
 .contact-split-title {
-  font-size: clamp(2.35rem, 4vw, 3.5rem);
+  font-size: clamp(1.95rem, 3.85vw, 3.45rem);
   font-weight: var(--bp-weight-bold);
   line-height: 1.02;
   letter-spacing: -0.04em;
@@ -170,10 +170,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 13px 24px;
+  padding: clamp(10px, 0.4vw + 8.5px, 14px) clamp(18px, 0.9vw + 13px, 26px);
   background-color: var(--bp-sage);
   color: var(--bp-text);
-  font-size: var(--bp-text-sm);
+  font-size: clamp(0.8rem, 0.12vw + 0.73rem, 0.88rem);
   font-weight: var(--bp-weight-semibold);
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
@@ -866,7 +866,7 @@
 }
 
 .contact-mono-word {
-  font-size: clamp(2.8rem, 5.2vw, 4.75rem);
+  font-size: clamp(2.1rem, 4.8vw, 4.4rem);
   font-weight: var(--bp-weight-bold);
   line-height: 0.94;
   letter-spacing: -0.04em;
@@ -1078,7 +1078,7 @@
 }
 
 .contact-faq-num {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: var(--bp-weight-semibold);
   letter-spacing: 0.14em;
   text-transform: uppercase;

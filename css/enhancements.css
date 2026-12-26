@@ -8,6 +8,155 @@
    Does NOT alter css/style.css or introduce any new colours or fonts.
    ========================================================================== */
 
+/* Fluid Viewport Typography Scale — Additive :root Override (360px → 1440px)
+   Ensures smooth scaling, strict h1 > h2 > h3 > lead > body hierarchy on
+   every viewport, and zero sub-11px micro copy. */
+:root {
+  --bp-text-xs: clamp(0.72rem, 0.08vw + 0.7rem, 0.75rem);
+  --bp-text-sm: clamp(0.82rem, 0.14vw + 0.78rem, 0.875rem);
+  --bp-text-base: clamp(0.9375rem, 0.16vw + 0.88rem, 1rem);
+  --bp-text-lg: clamp(0.95rem, 0.35vw + 0.85rem, 1.125rem);
+  --bp-text-xl: clamp(1.125rem, 0.55vw + 0.96rem, 1.375rem);
+  --bp-text-h3: clamp(1.25rem, 1.9vw, 1.75rem);
+  --bp-text-h2: clamp(1.65rem, 3.1vw, 2.8rem);
+  --bp-text-h1: clamp(2.05rem, 4.4vw, 3.85rem);
+}
+
+/* Fluid CTA & Button Scale Across Viewports (320px → 1440px+)
+   Keeps comfortable touch targets (≥36–40px) on phones while scaling
+   proportionally across tablet, laptop, and desktop. */
+.bp-btn {
+  gap: clamp(7px, 0.4vw + 5px, 10px);
+  padding: clamp(10px, 0.45vw + 7.5px, 13.5px) clamp(17px, 1vw + 12px, 26px);
+  min-height: clamp(40px, 0.6vw + 37px, 46px);
+  font-size: clamp(0.8rem, 0.14vw + 0.72rem, 0.9rem);
+}
+
+.bp-btn-sm {
+  gap: clamp(6px, 0.3vw + 4.5px, 8px);
+  padding: clamp(8px, 0.3vw + 6px, 10.5px) clamp(14px, 0.8vw + 10px, 20px);
+  min-height: clamp(36px, 0.45vw + 34px, 40px);
+  font-size: clamp(0.75rem, 0.11vw + 0.69rem, 0.83rem);
+}
+
+.bp-btn-lg {
+  gap: clamp(8px, 0.45vw + 6px, 12px);
+  padding: clamp(11px, 0.55vw + 8.5px, 16px) clamp(20px, 1.3vw + 14px, 32px);
+  min-height: clamp(42px, 0.85vw + 38px, 52px);
+  font-size: clamp(0.84rem, 0.16vw + 0.75rem, 0.96rem);
+}
+
+.bp-btn-arrow {
+  width: clamp(13px, 0.25vw + 12px, 16px);
+  height: clamp(13px, 0.25vw + 12px, 16px);
+}
+
+.bp-ed-pill-btn {
+  padding: clamp(7px, 0.3vw + 5.5px, 9.5px) clamp(12px, 0.6vw + 9px, 17px);
+  font-size: clamp(0.72rem, 0.08vw + 0.69rem, 0.78rem);
+}
+
+.bp-ed-chamfer-pill {
+  padding: clamp(9px, 0.3vw + 7.5px, 11px) clamp(14px, 0.6vw + 11px, 18px);
+  font-size: clamp(0.78rem, 0.12vw + 0.72rem, 0.875rem);
+}
+
+.bp-ed-glass-pill-out,
+.bp-ed-glass-pill-solid {
+  padding: clamp(8px, 0.3vw + 6.5px, 10px) clamp(14px, 0.65vw + 11px, 20px);
+  font-size: clamp(0.78rem, 0.12vw + 0.72rem, 0.875rem);
+}
+
+.bp-ed-oval-action {
+  padding: clamp(10px, 0.35vw + 8.5px, 13px) clamp(14px, 0.55vw + 11px, 19px);
+  font-size: clamp(0.78rem, 0.12vw + 0.72rem, 0.875rem);
+}
+
+.bp-ed-swiss-btn {
+  padding: clamp(9px, 0.3vw + 7.5px, 11px) clamp(15px, 0.7vw + 12px, 22px);
+  font-size: clamp(0.7rem, 0.08vw + 0.67rem, 0.76rem);
+}
+
+.bp-ed-split-cta {
+  gap: clamp(10px, 0.5vw + 8px, 14px);
+  padding: 4px 4px 4px clamp(14px, 0.6vw + 11px, 18px);
+  font-size: clamp(0.78rem, 0.12vw + 0.72rem, 0.875rem);
+}
+
+.bp-ed-split-cta-disc {
+  width: clamp(30px, 0.6vw + 27px, 36px);
+  height: clamp(30px, 0.6vw + 27px, 36px);
+  font-size: clamp(0.85rem, 0.15vw + 0.78rem, 0.96rem);
+}
+
+/* Fluid Header & Navigation Sizing Across Viewports (320px → 1440px+)
+   Scales brand mark, links, gaps, CTA pill, and hamburger button cleanly
+   without wrapping or crowding at tight breakpoints (320px, 961px). */
+.bp-header-inner {
+  height: clamp(64px, 4vw + 36px, 80px);
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.bp-header .bp-brand {
+  font-size: clamp(0.74rem, 0.25vw + 0.68rem, 0.9rem);
+  gap: clamp(7px, 0.7vw, 11px);
+  letter-spacing: clamp(0.08em, 0.08vw + 0.05em, 0.12em);
+}
+
+.bp-header .bp-brand-mark {
+  width: clamp(23px, 1.4vw + 16px, 31px);
+  height: clamp(27px, 1.6vw + 19px, 36px);
+}
+
+.bp-header .bp-brand-badge {
+  padding: clamp(4px, 0.35vw + 2px, 6px) clamp(7px, 0.5vw + 4px, 11px);
+}
+
+.bp-nav {
+  gap: clamp(1rem, 2.2vw, 2.35rem);
+}
+
+.bp-nav-link {
+  font-size: clamp(0.8125rem, 0.18vw + 0.72rem, 0.91rem);
+  padding-block: clamp(5px, 0.4vw, 7px);
+}
+
+.bp-header-actions .bp-btn {
+  font-size: clamp(0.78rem, 0.16vw + 0.69rem, 0.875rem);
+  padding: clamp(9px, 0.6vw + 4px, 11px) clamp(15px, 1.2vw + 6px, 22px);
+}
+
+.bp-menu-toggle {
+  width: clamp(38px, 1.2vw + 34px, 44px);
+  height: clamp(38px, 1.2vw + 34px, 44px);
+}
+
+@media (max-width: 359px) {
+  .bp-header-inner {
+    height: 60px;
+  }
+
+  .bp-header .bp-brand {
+    font-size: 0.72rem;
+    gap: 6px;
+    letter-spacing: 0.07em;
+  }
+
+  .bp-header .bp-brand-mark {
+    width: 22px;
+    height: 26px;
+  }
+
+  .bp-header .bp-brand-badge {
+    padding: 4px 7px;
+  }
+
+  .bp-menu-toggle {
+    width: 36px;
+    height: 36px;
+  }
+}
+
 /* Unified Photo Grading — harmonizes real industrial photography with palette */
 .bp-ed-photo {
   filter: saturate(0.32) contrast(1.05) brightness(1.01);
@@ -1604,9 +1753,9 @@
 .bp-ed-chamfer-stack {
   display: flex;
   flex-direction: column;
-  font-size: clamp(2.35rem, 4.4vw, 3.75rem);
+  font-size: clamp(1.85rem, 4.1vw, 3.45rem);
   font-weight: var(--bp-weight-semibold);
-  line-height: 1.02;
+  line-height: 1.03;
   letter-spacing: -0.04em;
 }
 
@@ -1821,9 +1970,9 @@
 .bp-ed-glass-title {
   align-self: flex-end;
   text-align: right;
-  font-size: clamp(2.1rem, 3.8vw, 3.25rem);
+  font-size: clamp(1.8rem, 3.6vw, 3.1rem);
   font-weight: var(--bp-weight-semibold);
-  line-height: 1.02;
+  line-height: 1.03;
   letter-spacing: -0.04em;
   color: var(--bp-white);
 }
@@ -2019,7 +2168,7 @@
 }
 
 .bp-ed-poster-mark-sub {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: var(--bp-weight-medium);
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2261,7 +2410,7 @@
 }
 
 .bp-ed-oval-sub {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: var(--bp-weight-medium);
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -2543,7 +2692,7 @@ a.bp-ed-swiss-tile:hover .bp-ed-swiss-text {
 }
 
 .bp-ed-split-word {
-  font-size: clamp(2.8rem, 5.2vw, 4.6rem);
+  font-size: clamp(2.1rem, 4.8vw, 4.25rem);
   font-weight: var(--bp-weight-bold);
   line-height: 0.94;
   letter-spacing: -0.045em;
@@ -2771,9 +2920,9 @@ body.bp-nav-open .bp-mobile-drawer {
 }
 
 .bp-mobile-drawer {
-  width: min(390px, 92vw);
-  padding: 18px 20px 24px;
-  gap: 18px;
+  width: min(410px, 90vw);
+  padding: clamp(14px, 2.2vh, 22px) clamp(14px, 4.5vw, 24px) clamp(16px, 2.6vh, 28px);
+  gap: clamp(12px, 1.8vh, 20px);
   background-color: var(--bp-bg);
   border-left: 1px solid var(--bp-dark-grey);
 }
@@ -2781,17 +2930,27 @@ body.bp-nav-open .bp-mobile-drawer {
 .bp-drawer-top {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: clamp(10px, 1.4vh, 15px);
 }
 
 .bp-mobile-drawer-head {
-  padding-bottom: 14px;
+  padding-bottom: clamp(10px, 1.4vh, 14px);
   border-bottom: 1px solid var(--bp-light-grey);
 }
 
+.bp-mobile-drawer-head .bp-brand {
+  font-size: clamp(0.74rem, 0.25vw + 0.66rem, 0.88rem);
+  gap: clamp(6px, 1.4vw, 10px);
+}
+
+.bp-mobile-drawer-head .bp-brand-mark {
+  width: clamp(22px, 2vw + 16px, 30px);
+  height: clamp(26px, 2.2vw + 19px, 35px);
+}
+
 .bp-mobile-drawer-head .bp-icon-btn {
-  width: 38px;
-  height: 38px;
+  width: clamp(34px, 1.2vw + 30px, 40px);
+  height: clamp(34px, 1.2vw + 30px, 40px);
   background-color: var(--bp-white);
   border: 1px solid var(--bp-dark-grey);
   color: var(--bp-text);
@@ -2807,14 +2966,14 @@ body.bp-nav-open .bp-mobile-drawer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 8px 12px;
+  gap: 8px;
+  padding: clamp(6px, 1vh, 9px) clamp(10px, 2.5vw, 14px);
   border-radius: var(--bp-radius-pill);
   background-color: var(--bp-white);
   border: 1px solid var(--bp-light-grey);
-  font-size: 0.68rem;
+  font-size: clamp(0.7rem, 0.08vw + 0.67rem, 0.74rem);
   font-weight: var(--bp-weight-semibold);
-  letter-spacing: 0.1em;
+  letter-spacing: clamp(0.06em, 0.06vw + 0.04em, 0.1em);
   text-transform: uppercase;
   color: var(--bp-dark-grey);
 }
@@ -2836,22 +2995,22 @@ body.bp-nav-open .bp-mobile-drawer {
 .bp-mobile-nav {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: clamp(4px, 0.7vh, 7px);
   margin-block: 0;
 }
 
 .bp-mobile-nav-link {
   display: grid;
-  grid-template-columns: 30px minmax(0, 1fr) 30px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 12px;
-  padding: 11px 12px;
-  border-radius: 16px;
+  gap: clamp(9px, 2.2vw, 14px);
+  padding: clamp(8px, 1.3vh, 13px) clamp(9px, 2.4vw, 14px);
+  border-radius: clamp(12px, 1.8vw, 16px);
   border: 1px solid transparent;
   border-bottom: 1px solid transparent;
   background-color: transparent;
   color: var(--bp-text);
-  font-size: 1rem;
+  font-size: clamp(0.92rem, 0.35vw + 0.82rem, 1.08rem);
   font-weight: var(--bp-weight-medium);
   letter-spacing: -0.015em;
   transition:
@@ -2877,12 +3036,12 @@ body.bp-nav-open .bp-mobile-drawer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: clamp(26px, 1vw + 23px, 32px);
+  height: clamp(26px, 1vw + 23px, 32px);
   border-radius: var(--bp-radius-pill);
   background-color: var(--bp-white);
   border: 1px solid var(--bp-light-grey);
-  font-size: 0.68rem;
+  font-size: clamp(0.7rem, 0.08vw + 0.67rem, 0.74rem);
   font-weight: var(--bp-weight-semibold);
   font-variant-numeric: tabular-nums;
   color: var(--bp-dark-grey);
@@ -2903,14 +3062,14 @@ body.bp-nav-open .bp-mobile-drawer {
 }
 
 .bp-drawer-title {
-  font-size: 1.02rem;
+  font-size: clamp(0.92rem, 0.35vw + 0.82rem, 1.08rem);
   font-weight: var(--bp-weight-semibold);
   line-height: 1.2;
   color: var(--bp-text);
 }
 
 .bp-drawer-sub {
-  font-size: 0.72rem;
+  font-size: clamp(0.7rem, 0.1vw + 0.67rem, 0.76rem);
   font-weight: var(--bp-weight-regular);
   line-height: 1.3;
   letter-spacing: 0;
@@ -2921,12 +3080,12 @@ body.bp-nav-open .bp-mobile-drawer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
+  width: clamp(26px, 1vw + 23px, 32px);
+  height: clamp(26px, 1vw + 23px, 32px);
   border-radius: var(--bp-radius-pill);
   background-color: var(--bp-white);
   border: 1px solid var(--bp-light-grey);
-  font-size: 0.85rem;
+  font-size: clamp(0.78rem, 0.2vw + 0.72rem, 0.9rem);
   color: var(--bp-text);
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
@@ -2942,41 +3101,43 @@ body.bp-nav-open .bp-mobile-drawer {
 .bp-mobile-drawer-foot {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding-top: 14px;
+  gap: clamp(8px, 1.2vh, 11px);
+  padding-top: clamp(10px, 1.5vh, 15px);
   border-top: 1px solid var(--bp-light-grey);
 }
 
 .bp-drawer-cta {
   width: 100%;
   justify-content: space-between;
-  padding: 13px 20px;
+  font-size: clamp(0.82rem, 0.2vw + 0.75rem, 0.92rem);
+  padding: clamp(10px, 1.4vh, 13px) clamp(16px, 4vw, 22px);
 }
 
 .bp-drawer-quick-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
+  gap: clamp(6px, 1.8vw, 10px);
 }
 
 .bp-drawer-quick-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 10px 12px;
+  gap: 6px;
+  padding: clamp(8px, 1.2vh, 11px) clamp(8px, 2vw, 14px);
   border-radius: var(--bp-radius-pill);
   border: 1px solid var(--bp-dark-grey);
   background-color: var(--bp-white);
   color: var(--bp-text);
-  font-size: 0.78rem;
+  font-size: clamp(0.73rem, 0.16vw + 0.68rem, 0.82rem);
   font-weight: var(--bp-weight-semibold);
+  white-space: nowrap;
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
 
 .bp-drawer-quick-btn svg {
-  width: 15px;
-  height: 15px;
+  width: clamp(13px, 0.3vw + 12px, 16px);
+  height: clamp(13px, 0.3vw + 12px, 16px);
   flex-shrink: 0;
 }
 
@@ -2993,26 +3154,27 @@ body.bp-nav-open .bp-mobile-drawer {
 .bp-drawer-desk {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 14px 16px;
-  border-radius: 16px;
+  gap: clamp(4px, 0.7vh, 6px);
+  padding: clamp(11px, 1.6vh, 15px) clamp(12px, 3vw, 17px);
+  border-radius: clamp(12px, 1.8vw, 16px);
   background-color: var(--bp-dark-grey);
   color: var(--bp-white);
 }
 
 .bp-drawer-desk-eyebrow {
-  font-size: 0.66rem;
+  font-size: clamp(0.7rem, 0.08vw + 0.67rem, 0.73rem);
   font-weight: var(--bp-weight-semibold);
-  letter-spacing: 0.14em;
+  letter-spacing: clamp(0.08em, 0.06vw + 0.06em, 0.13em);
   text-transform: uppercase;
   color: var(--bp-sage);
 }
 
 .bp-drawer-desk-link {
-  font-size: 0.85rem;
+  font-size: clamp(0.78rem, 0.2vw + 0.72rem, 0.9rem);
   font-weight: var(--bp-weight-medium);
   color: var(--bp-white);
   line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
 .bp-drawer-desk-link:hover {
@@ -3020,8 +3182,22 @@ body.bp-nav-open .bp-mobile-drawer {
 }
 
 .bp-drawer-desk-meta {
-  font-size: 0.7rem;
+  font-size: clamp(0.7rem, 0.08vw + 0.67rem, 0.74rem);
   line-height: 1.45;
   color: var(--bp-light-grey);
   margin-top: 2px;
+}
+
+@media (max-width: 359px) {
+  .bp-mobile-drawer {
+    width: 94vw;
+  }
+
+  .bp-drawer-status {
+    font-size: 0.7rem;
+  }
+
+  .bp-drawer-sub {
+    display: none;
+  }
 }

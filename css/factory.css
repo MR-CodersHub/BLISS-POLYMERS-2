@@ -34,7 +34,7 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: clamp(2.15rem, 3.7vw, 3.55rem);
+  font-size: clamp(1.85rem, 3.6vw, 3.35rem);
   line-height: 1.06;
   letter-spacing: -0.025em;
   color: var(--bp-white);
@@ -80,7 +80,7 @@
 }
 
 .factory-tri-loc {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: var(--bp-weight-medium);
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -109,12 +109,12 @@
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: clamp(12px, 0.8vw + 8px, 18px);
   width: min(215px, 100%);
-  padding: 12px 18px;
+  padding: clamp(10px, 0.35vw + 8.5px, 13px) clamp(14px, 0.5vw + 12px, 19px);
   background-color: var(--bp-sage);
   color: var(--bp-text);
-  font-size: var(--bp-text-xs);
+  font-size: clamp(0.72rem, 0.08vw + 0.69rem, 0.78rem);
   font-weight: var(--bp-weight-semibold);
   letter-spacing: 0.04em;
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
@@ -184,9 +184,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
-  font-size: 1.25rem;
+  width: clamp(42px, 0.8vw + 38px, 50px);
+  height: clamp(42px, 0.8vw + 38px, 50px);
+  font-size: clamp(1.1rem, 0.2vw + 1rem, 1.28rem);
   font-weight: var(--bp-weight-semibold);
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
@@ -391,7 +391,7 @@
   border: 1.5px solid var(--bp-dark-grey);
   background-color: var(--bp-white);
   color: var(--bp-text);
-  font-size: var(--bp-text-xs);
+  font-size: clamp(0.7rem, 0.08vw + 0.67rem, 0.76rem);
   font-weight: var(--bp-weight-semibold);
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -401,17 +401,17 @@
 .factory-bridge-cta-label {
   display: inline-flex;
   align-items: center;
-  padding: 12px 20px;
+  padding: clamp(10px, 0.35vw + 8.5px, 13px) clamp(14px, 0.7vw + 11px, 22px);
 }
 
 .factory-bridge-cta-box {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
+  width: clamp(38px, 0.7vw + 35px, 46px);
   background-color: var(--bp-dark-grey);
   color: var(--bp-sage);
-  font-size: 0.95rem;
+  font-size: clamp(0.88rem, 0.12vw + 0.82rem, 0.98rem);
   transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
 
@@ -505,7 +505,7 @@
 }
 
 .factory-bridge-notch-label {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: var(--bp-weight-semibold);
   letter-spacing: 0.09em;
   text-transform: uppercase;
