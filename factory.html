@@ -141,43 +141,50 @@
 
   <!-- MAIN CONTENT -->
   <main id="main-content">
-    <!-- Redesigned Hero: Dark Architectural Monograph Slab + Panoramic Window + 4-Gate Dock -->
+    <!-- Redesigned Hero: Grounded Architectural Split + Edge-to-Edge 4-Gate Bar -->
     <section class="factory-hero">
       <div class="bp-container">
-        <div class="factory-monograph">
-          <div class="factory-monograph-rail">
-            <span class="bp-eyebrow bp-eyebrow-dark">Factory &amp; Quality</span>
-            <span class="bp-micro bp-muted-on-dark">( Production Monograph · Silvassa, DNH )</span>
-          </div>
+        <div class="factory-hero-rail">
+          <span class="bp-eyebrow">Factory &amp; Quality</span>
+          <span class="bp-tag bp-tag-sage">Production Process · Silvassa, DNH</span>
+        </div>
 
-          <div class="factory-monograph-top">
-            <h1 class="factory-monograph-title">
+        <div class="factory-hero-grid">
+          <div class="factory-hero-copy">
+            <h1 class="bp-display">
               Built on discipline,
-              <span class="bp-muted-on-dark">checked by sight.</span>
+              <span class="bp-muted">checked by sight.</span>
             </h1>
 
-            <div class="factory-monograph-aside">
-              <p class="factory-monograph-lead">
-                An inside view of how every wholesale batch moves from dry material staging through tooling review, visual inspection, and dispatch packing.
-              </p>
-              <div class="bp-cluster">
-                <a class="bp-btn bp-btn-light" href="#explorer">
-                  <span>Inspect Workflow</span>
-                  <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </a>
-                <a class="bp-btn bp-btn-outline-light" href="#gallery">Photo Gallery</a>
-              </div>
+            <p class="bp-lead">
+              An inside look at how every wholesale batch moves from dry material staging through tooling review, visual inspection, and dispatch packing.
+            </p>
+
+            <div class="bp-cluster">
+              <a class="bp-btn bp-btn-primary" href="#explorer">
+                <span>Inspect Workflow</span>
+                <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="bp-btn bp-btn-secondary" href="#gallery">Photo Gallery</a>
             </div>
           </div>
 
-          <figure class="factory-panorama">
+          <figure class="factory-hero-media">
             <img src="assets/images/factory-hero.jpg" alt="Modern plastic manufacturing facility interior with light grey and charcoal equipment along a sunlit aisle" loading="eager">
+            <figcaption class="factory-hero-caption">
+              <span>Silvassa Facility</span>
+              <span class="bp-index">Process Floor</span>
+            </figcaption>
           </figure>
+        </div>
+      </div>
 
-          <nav class="factory-gate-dock" aria-label="Jump to quality review stage">
-            <a class="factory-gate-btn" href="#explorer" data-factory-jump-tab="0">
+      <div class="factory-gate-band">
+        <div class="bp-container">
+          <nav class="factory-gate-bar" aria-label="Jump to quality review stage">
+            <a class="factory-gate-cell" href="#explorer" data-factory-jump-tab="0">
               <span class="factory-gate-info">
                 <span class="factory-gate-num">GATE 01</span>
                 <span class="factory-gate-label">Input Care</span>
@@ -185,7 +192,7 @@
               <span class="factory-gate-arrow" aria-hidden="true">↗</span>
             </a>
 
-            <a class="factory-gate-btn" href="#explorer" data-factory-jump-tab="1">
+            <a class="factory-gate-cell" href="#explorer" data-factory-jump-tab="1">
               <span class="factory-gate-info">
                 <span class="factory-gate-num">GATE 02</span>
                 <span class="factory-gate-label">Tooling Setup</span>
@@ -193,7 +200,7 @@
               <span class="factory-gate-arrow" aria-hidden="true">↗</span>
             </a>
 
-            <a class="factory-gate-btn" href="#explorer" data-factory-jump-tab="2">
+            <a class="factory-gate-cell" href="#explorer" data-factory-jump-tab="2">
               <span class="factory-gate-info">
                 <span class="factory-gate-num">GATE 03</span>
                 <span class="factory-gate-label">Surface Finish</span>
@@ -201,7 +208,7 @@
               <span class="factory-gate-arrow" aria-hidden="true">↗</span>
             </a>
 
-            <a class="factory-gate-btn" href="#explorer" data-factory-jump-tab="3">
+            <a class="factory-gate-cell" href="#explorer" data-factory-jump-tab="3">
               <span class="factory-gate-info">
                 <span class="factory-gate-num">GATE 04</span>
                 <span class="factory-gate-label">Carton Count</span>
@@ -564,7 +571,7 @@
       </div>
     </section>
 
-    <!-- Packing & Load Readiness Band (Studio Grey Band) -->
+    <!-- Packing & Load Readiness — Staggered 4-Slice Continuous Photo Strip (Studio Grey Band) -->
     <section class="bp-section bp-ed-band-grey">
       <div class="bp-container">
         <div class="bp-section-head">
@@ -572,38 +579,62 @@
           <span class="bp-index">05</span>
         </div>
 
-        <div class="factory-packing-grid" data-bp-reveal>
-          <div class="factory-packing-photos">
-            <figure class="factory-packing-photo bp-ed-photo-wrap">
-              <img class="bp-ed-photo" src="assets/images/factory-machining.jpg" alt="Industrial machining workstation inside workshop" loading="lazy">
-            </figure>
-            <figure class="factory-packing-photo bp-ed-photo-wrap">
-              <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="Stacked bulk cartons packed neatly inside a transport van" loading="lazy">
-            </figure>
+        <div class="bp-ed-slice-section" data-bp-reveal>
+          <p class="bp-ed-slice-lead">
+            Prepared properly for road movement — balanced stacking, clean batch grouping, and protected cartons from floor to vehicle.
+          </p>
+
+          <div class="bp-ed-slice-grid bp-ed-slice-pos-low" role="group" aria-label="Wholesale bulk cartons loaded inside a dispatch vehicle">
+            <div class="bp-ed-slice-col bp-ed-slice-col-1">
+              <div class="bp-ed-slice-window">
+                <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="Stacked bulk cartons packed neatly inside a transport van" loading="lazy">
+              </div>
+              <div class="bp-ed-slice-note">
+                <h2 class="bp-ed-slice-title">Load Discipline</h2>
+                <p class="bp-ed-slice-text">
+                  Heavier items placed at the base to keep stacks balanced, with space planned carefully and basic edge protection to prevent crushing during transit.
+                </p>
+              </div>
+            </div>
+
+            <div class="bp-ed-slice-col bp-ed-slice-col-2">
+              <div class="bp-ed-slice-window" aria-hidden="true">
+                <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="" loading="lazy">
+              </div>
+            </div>
+
+            <div class="bp-ed-slice-col bp-ed-slice-col-3">
+              <div class="bp-ed-slice-window" aria-hidden="true">
+                <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="" loading="lazy">
+              </div>
+              <div class="bp-ed-slice-note">
+                <h2 class="bp-ed-slice-title">Dispatch Readiness</h2>
+                <p class="bp-ed-slice-text">
+                  Mixed orders grouped clearly so receiving checks stay fast, with pickup scheduling coordinated directly through our Silvassa enquiry desk.
+                </p>
+              </div>
+            </div>
+
+            <div class="bp-ed-slice-col bp-ed-slice-col-4">
+              <div class="bp-ed-slice-window" aria-hidden="true">
+                <img class="bp-ed-photo" src="assets/images/factory-dispatch.jpg" alt="" loading="lazy">
+              </div>
+            </div>
           </div>
 
-          <div class="bp-stack">
-            <h2 class="bp-h2">
-              Prepared properly
-              <span class="bp-muted">for road movement.</span>
-            </h2>
-            <p class="bp-body">
-              Wholesale plastic goods take up volume and travel through multiple loading hands. Thoughtful stacking, basic edge protection, and clean batch grouping help orders arrive looking the way they left the floor.
-            </p>
-            <ul class="factory-points">
-              <li>Heavier items placed at the base to keep stacks balanced</li>
-              <li>Mixed orders grouped clearly so receiving checks stay fast</li>
-              <li>Space planned carefully to prevent crushing during transit</li>
-              <li>Dispatch pickup coordinated directly through our enquiry desk</li>
-            </ul>
-            <div>
-              <a class="bp-btn bp-btn-outline" href="quote.html">
-                <span>Discuss Packing Preferences</span>
-                <svg class="bp-btn-arrow bp-btn-arrow-right" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
+          <div class="bp-ed-slice-foot">
+            <div class="bp-cluster">
+              <span class="bp-ed-chip">Balanced Stacks</span>
+              <span class="bp-ed-chip">Grouped Batches</span>
+              <span class="bp-ed-chip">Edge Protection</span>
+              <span class="bp-ed-chip">Direct Pickup Desk</span>
             </div>
+            <a class="bp-btn bp-btn-primary" href="quote.html">
+              <span>Discuss Packing Preferences</span>
+              <svg class="bp-btn-arrow bp-btn-arrow-right" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
           </div>
         </div>
       </div>
@@ -707,11 +738,12 @@
       </div>
     </section>
 
-    <!-- Quality Commitment CTA (Dark Charcoal Band) -->
+    <!-- Quality Commitment — Dual Arch Portal Panel (Dark Charcoal Band — flat matte, zero waves) -->
     <section class="bp-section bp-ed-band-dark">
       <div class="bp-container">
-        <div class="factory-commitment-box" data-bp-reveal>
-          <div class="factory-commitment-copy">
+        <div class="bp-ed-arch-panel bp-ed-arch-sage" data-bp-reveal>
+          <div class="bp-ed-arch-copy">
+            <span class="bp-ed-arch-rule" aria-hidden="true"></span>
             <span class="bp-eyebrow">Quality Commitment</span>
             <h2 class="bp-h2">
               Honest checks,
@@ -720,16 +752,25 @@
             <p class="bp-body bp-body-dark">
               Ready to enquire about wholesale quantities or discuss your required product finish? Send your requirement straight through our bulk quotation page.
             </p>
+            <div class="bp-cluster">
+              <a class="bp-btn bp-btn-primary bp-btn-lg" href="quote.html">
+                <span>Request a Quote</span>
+                <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="bp-btn bp-btn-secondary bp-btn-lg" href="products.html">View Products</a>
+            </div>
           </div>
 
-          <div class="bp-cluster">
-            <a class="bp-btn bp-btn-primary bp-btn-lg" href="quote.html">
-              <span>Request a Quote</span>
-              <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <a class="bp-btn bp-btn-secondary bp-btn-lg" href="products.html">View Products</a>
+          <div class="bp-ed-arch-stage">
+            <span class="bp-ed-arch-backdrop" aria-hidden="true"></span>
+            <figure class="bp-ed-arch-portal bp-ed-arch-portal-tall">
+              <img class="bp-ed-photo" src="assets/images/factory-tooling.jpg" alt="Close-up view of precision steel tooling head" loading="lazy">
+            </figure>
+            <figure class="bp-ed-arch-portal bp-ed-arch-portal-short">
+              <img class="bp-ed-photo" src="assets/images/factory-precision.jpg" alt="Precision machining detail in manufacturing" loading="lazy">
+            </figure>
           </div>
         </div>
       </div>

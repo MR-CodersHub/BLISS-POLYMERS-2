@@ -2,123 +2,129 @@
    FACTORY & QUALITY PAGE STYLES — UNIQUE PREFIX: factory-
    ========================================================================== */
 
-/* Redesigned Factory & Quality Hero — Dark Architectural Monograph Slab */
+/* Redesigned Factory & Quality Hero — Grounded Architectural Split + Edge-to-Edge 4-Gate Bar */
 .factory-hero {
-  padding-top: clamp(1.25rem, 3vw, 2.25rem);
-  padding-bottom: clamp(2.25rem, 4.5vw, 3.5rem);
+  padding-top: clamp(1.5rem, 2.8vw, 2.25rem);
+  padding-bottom: 0;
+  background-color: var(--bp-bg);
 }
 
-.factory-monograph {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(1.25rem, 2.2vw, 1.75rem);
-  padding: clamp(1.5rem, 2.6vw, 2.25rem) clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 2vw, 1.5rem);
-  border-radius: var(--bp-radius-xl);
-  background-color: var(--bp-dark-grey);
-  color: var(--bp-white);
-}
-
-.factory-monograph-rail {
+.factory-hero-rail {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--bp-space-3);
-  padding-bottom: var(--bp-space-4);
-  border-bottom: 1px solid var(--bp-border-on-dark);
+  padding-bottom: var(--bp-space-3);
+  border-bottom: 1px solid var(--bp-light-grey);
+  margin-bottom: clamp(1.35rem, 2.5vw, 1.9rem);
 }
 
-.factory-monograph-rail .bp-eyebrow-dark {
-  color: var(--bp-light-grey);
-}
-
-.factory-monograph-rail .bp-eyebrow-dark::before {
-  background-color: var(--bp-sage);
-}
-
-.factory-monograph-rail .bp-micro {
-  color: var(--bp-light-grey);
-}
-
-.factory-monograph-top {
+.factory-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  align-items: end;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1.06fr);
+  gap: clamp(1.5rem, 3.5vw, 3.25rem);
+  align-items: center;
+  padding-bottom: clamp(1.5rem, 2.6vw, 2.15rem);
 }
 
-.factory-monograph-title {
-  font-size: clamp(2.4rem, 5.2vw, 4.5rem);
-  font-weight: var(--bp-weight-medium);
-  line-height: 1.02;
-  letter-spacing: -0.04em;
-  color: var(--bp-white);
-  text-wrap: balance;
-}
-
-.factory-monograph-aside {
+.factory-hero-copy {
   display: flex;
   flex-direction: column;
-  gap: var(--bp-space-5);
   align-items: flex-start;
+  gap: clamp(0.95rem, 1.7vw, 1.25rem);
 }
 
-.factory-monograph-lead {
-  font-size: clamp(0.98rem, 1.3vw, 1.1rem);
-  line-height: 1.6;
-  color: var(--bp-light-grey);
+.factory-hero-copy .bp-display {
+  font-size: clamp(2.15rem, 3.85vw, 3.55rem);
+  line-height: 1.06;
+  max-width: none;
+}
+
+.factory-hero-copy .bp-display .bp-muted {
+  display: block;
+}
+
+.factory-hero-copy .bp-lead {
   max-width: 44ch;
+  color: var(--bp-dark-grey);
 }
 
-/* Panoramic Factory Photo Window inside the Monograph Slab */
-.factory-panorama {
+/* Framed Architectural Facility Photo */
+.factory-hero-media {
   position: relative;
   width: 100%;
-  height: clamp(240px, 28vw, 360px);
-  border-radius: var(--bp-radius-lg);
+  height: clamp(255px, 24.5vw, 350px);
+  border-radius: var(--bp-radius-xl);
   overflow: hidden;
-  background-color: var(--bp-text);
-  border: 1px solid var(--bp-border-on-dark);
+  background-color: var(--bp-ref-grey);
+  border: 1px solid var(--bp-light-grey);
 }
 
-.factory-panorama img {
+.factory-hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 52%;
+  object-position: center 54%;
+  display: block;
   transition: transform var(--bp-duration-slow) var(--bp-ease);
 }
 
-.factory-monograph:hover .factory-panorama img {
-  transform: scale(1.02);
+.factory-hero-media:hover img {
+  transform: scale(1.025);
 }
 
-/* Integrated Clickable 4-Gate Dock */
-.factory-gate-dock {
+.factory-hero-caption {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  max-width: calc(100% - 28px);
+  padding: 8px 14px;
+  border-radius: var(--bp-radius-pill);
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--bp-border-subtle);
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+}
+
+/* Flush Full-Bleed Dark 4-Gate Anchor Rail */
+.factory-gate-band {
+  width: 100%;
+  background-color: var(--bp-dark-grey);
+  border-top: 1px solid var(--bp-text);
+}
+
+.factory-gate-bar {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
 }
 
-.factory-gate-btn {
+.factory-gate-cell {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 13px 16px;
-  border-radius: var(--bp-radius-md);
-  border: 1px solid var(--bp-border-on-dark);
-  background-color: rgba(23, 23, 23, 0.45);
+  gap: 12px;
+  padding: 18px 20px;
   color: var(--bp-white);
+  border-right: 1px solid var(--bp-border-on-dark);
   transition:
     background-color var(--bp-duration-fast) var(--bp-ease),
-    border-color var(--bp-duration-fast) var(--bp-ease),
     color var(--bp-duration-fast) var(--bp-ease);
 }
 
-.factory-gate-btn:hover {
+.factory-gate-cell:first-child {
+  border-left: 1px solid var(--bp-border-on-dark);
+}
+
+.factory-gate-cell:hover,
+.factory-gate-cell:focus-visible {
   background-color: var(--bp-sage);
-  border-color: var(--bp-sage);
   color: var(--bp-text);
 }
 
@@ -126,6 +132,7 @@
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-width: 0;
 }
 
 .factory-gate-num {
@@ -137,18 +144,30 @@
   transition: color var(--bp-duration-fast) var(--bp-ease);
 }
 
-.factory-gate-btn:hover .factory-gate-num {
+.factory-gate-cell:hover .factory-gate-num,
+.factory-gate-cell:focus-visible .factory-gate-num {
   color: var(--bp-dark-grey);
 }
 
 .factory-gate-label {
   font-size: var(--bp-text-sm);
   font-weight: var(--bp-weight-medium);
+  white-space: nowrap;
 }
 
 .factory-gate-arrow {
   font-size: var(--bp-text-sm);
-  opacity: 0.75;
+  color: var(--bp-light-grey);
+  flex-shrink: 0;
+  transition:
+    color var(--bp-duration-fast) var(--bp-ease),
+    transform var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-gate-cell:hover .factory-gate-arrow,
+.factory-gate-cell:focus-visible .factory-gate-arrow {
+  color: var(--bp-text);
+  transform: translate(2px, -2px);
 }
 
 /* Interactive Stage Explorer Panel */
@@ -213,18 +232,21 @@
 
 .factory-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: clamp(1rem, 2vw, 1.5rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.15rem, 2.1vw, 1.75rem);
+  align-items: start;
+  padding-top: 8px;
 }
 
 .factory-gallery-item {
   position: relative;
   display: block;
   width: 100%;
+  height: clamp(320px, 30vw, 410px);
   overflow: hidden;
-  border-radius: var(--bp-radius-xl);
+  border-radius: 28px;
   background-color: var(--bp-dark-grey);
-  border: 1px solid var(--bp-border-subtle);
+  border: 1px solid var(--bp-border-on-dark);
   text-align: left;
   cursor: pointer;
 }
@@ -233,30 +255,33 @@
   display: none;
 }
 
-.factory-gallery-lead {
-  grid-column: span 12;
-  height: clamp(320px, 38vw, 490px);
+/* Staggered 3-Column Elevated Showcase: side columns step down, center column rises higher */
+.factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(3n+1),
+.factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(3n+3) {
+  margin-top: clamp(2.5rem, 4.5vw, 3.75rem);
 }
 
-.factory-gallery-half {
-  grid-column: span 6;
-  height: clamp(270px, 26vw, 370px);
-}
-
-.factory-gallery-third {
-  grid-column: span 4;
-  height: clamp(240px, 22vw, 310px);
+.factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(5) {
+  margin-top: clamp(-3.75rem, -4.5vw, -2.5rem);
+  height: clamp(380px, 36vw, 470px);
 }
 
 /* Balanced span when filtered to smaller subset */
+.factory-gallery-grid.is-filtered {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .factory-gallery-grid.is-filtered .factory-gallery-item {
-  grid-column: span 6;
-  height: clamp(270px, 27vw, 380px);
+  margin-top: 0;
+  height: clamp(290px, 28vw, 390px);
+}
+
+.factory-gallery-grid.is-filtered.is-single {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .factory-gallery-grid.is-filtered.is-single .factory-gallery-item {
-  grid-column: span 12;
-  height: clamp(320px, 36vw, 460px);
+  height: clamp(340px, 36vw, 460px);
 }
 
 .factory-gallery-img {
@@ -557,46 +582,88 @@
 }
 
 @media (max-width: 960px) {
-  .factory-monograph-top,
+  .factory-hero-grid,
   .factory-explorer-panel,
   .factory-packing-grid,
   .factory-faq-layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .factory-hero-copy .bp-display {
+    max-width: none;
+  }
+
+  .factory-hero-media {
+    height: clamp(235px, 46vw, 330px);
+  }
+
   .factory-faq-aside {
     position: static;
   }
 
-  .factory-gate-dock {
+  .factory-gate-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .factory-gallery-third {
-    grid-column: span 6;
+  .factory-gate-cell {
+    border-right: 1px solid var(--bp-border-on-dark);
+    border-bottom: 1px solid var(--bp-border-on-dark);
   }
 
-  .factory-gallery-item:last-child.factory-gallery-third {
-    grid-column: span 12;
+  .factory-gate-cell:nth-child(odd) {
+    border-left: 1px solid var(--bp-border-on-dark);
+  }
+
+  .factory-gate-cell:nth-child(n + 3) {
+    border-bottom: 0;
+  }
+
+  .factory-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(3n+1),
+  .factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(3n+3),
+  .factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(5) {
+    margin-top: 0;
+    height: clamp(260px, 36vw, 340px);
   }
 }
 
 @media (max-width: 680px) {
-  .factory-gate-dock {
+  .factory-hero-media {
+    height: 220px;
+  }
+
+  .factory-hero-caption {
+    max-width: calc(100% - 24px);
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 8px 12px;
+  }
+
+  .factory-gate-cell {
+    padding: 14px 12px;
+    gap: 8px;
+  }
+
+  .factory-gate-label {
+    font-size: 0.85rem;
+    white-space: normal;
+  }
+
+  .factory-gallery-grid,
+  .factory-gallery-grid.is-filtered,
+  .factory-gallery-grid.is-filtered.is-single {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .factory-panorama {
-    height: 230px;
-  }
-
-  .factory-gallery-lead,
-  .factory-gallery-half,
-  .factory-gallery-third,
+  .factory-gallery-item,
   .factory-gallery-grid.is-filtered .factory-gallery-item,
-  .factory-gallery-grid.is-filtered.is-single .factory-gallery-item {
-    grid-column: span 12;
-    height: 250px;
+  .factory-gallery-grid.is-filtered.is-single .factory-gallery-item,
+  .factory-gallery-grid:not(.is-filtered) .factory-gallery-item:nth-child(5) {
+    height: 270px;
   }
 
   .factory-packing-photos {

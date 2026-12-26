@@ -2,25 +2,255 @@
    CONTACT PAGE STYLES — UNIQUE PREFIX: contact-
    ========================================================================== */
 
+/* Redesigned Contact Hero — Editorial Top Bar + 3-Panel Contact Deck */
 .contact-hero {
-  padding-top: clamp(2rem, 5vw, 4rem);
-  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  padding-top: clamp(1.75rem, 3.8vw, 3rem);
+  padding-bottom: clamp(2.25rem, 4.5vw, 3.5rem);
 }
 
-.contact-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: clamp(1.75rem, 4vw, 3.5rem);
+.contact-hero-rail {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
+  gap: var(--bp-space-3);
+  padding-bottom: var(--bp-space-4);
+  border-bottom: 1px solid var(--bp-light-grey);
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
 }
 
-.contact-support-img {
+.contact-hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: end;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.contact-hero-aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+  align-items: flex-start;
+}
+
+.contact-hero-deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.2fr) minmax(0, 0.95fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: stretch;
+}
+
+/* Panel 1: Clean Unobstructed Portrait Frame */
+.contact-portrait-card {
+  position: relative;
+  min-height: 330px;
+  border-radius: var(--bp-radius-xl);
+  overflow: hidden;
+  background-color: var(--bp-ref-grey);
+  border: 1px solid var(--bp-border-subtle);
+}
+
+.contact-portrait-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   object-position: center 12%;
+  display: block;
 }
 
-.contact-hero-float {
-  padding: 16px 20px;
+.contact-portrait-badge {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--bp-radius-pill);
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--bp-border-subtle);
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+}
+
+/* Panel 2: Dark Charcoal Instant Connect Console */
+.contact-console {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  padding: clamp(1.4rem, 2.4vw, 1.9rem);
+  border-radius: var(--bp-radius-xl);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.contact-console-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-console-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--bp-light-grey);
+}
+
+.contact-console-eyebrow::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+}
+
+.contact-console-title {
+  font-size: 1.25rem;
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: -0.02em;
+  color: var(--bp-white);
+}
+
+.contact-console-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-console-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: var(--bp-radius-md);
+  border: 1px solid var(--bp-border-on-dark);
+  background-color: rgba(23, 23, 23, 0.45);
+  color: var(--bp-white);
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    border-color var(--bp-duration-fast) var(--bp-ease),
+    color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-console-row:hover {
+  background-color: var(--bp-sage);
+  border-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.contact-console-row-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.contact-console-label {
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-sage);
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-console-val {
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-white);
+  overflow-wrap: anywhere;
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-console-row:hover .contact-console-label {
+  color: var(--bp-dark-grey);
+}
+
+.contact-console-row:hover .contact-console-val {
+  color: var(--bp-text);
+}
+
+.contact-console-arrow {
+  font-size: var(--bp-text-sm);
+  color: var(--bp-light-grey);
+  flex-shrink: 0;
+  transition:
+    color var(--bp-duration-fast) var(--bp-ease),
+    transform var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-console-row:hover .contact-console-arrow {
+  color: var(--bp-text);
+  transform: translate(2px, -2px);
+}
+
+/* Panel 3: Studio Location Card */
+.contact-location-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  padding: clamp(1.4rem, 2.4vw, 1.9rem);
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+.contact-location-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-location-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.contact-location-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.contact-location-city {
+  font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: -0.02em;
+  color: var(--bp-text);
+  line-height: 1.2;
+}
+
+.contact-location-address {
+  font-size: var(--bp-text-sm);
+  line-height: 1.55;
+  color: var(--bp-dark-grey);
+}
+
+.contact-location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--bp-border-subtle);
 }
 
 /* Contact Channel Bento Cards */
@@ -69,10 +299,166 @@
   color: var(--bp-white);
 }
 
-/* Enquiry Routing Cards */
-.contact-route-card {
+/* Overlapping Vertical Pill-Card Trio (Max once per page, no waves) */
+.contact-pill-trio {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2.25rem);
+  align-items: center;
+}
+
+.contact-pill-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 26px 26px 14px;
+}
+
+.contact-pill-back-dark {
+  position: absolute;
+  left: 28px;
+  top: 6px;
+  width: min(224px, 72%);
+  height: clamp(275px, 26vw, 335px);
+  border-radius: 999px;
+  background-color: var(--bp-dark-grey);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contact-pill-back-sage {
+  position: absolute;
+  right: 26px;
+  bottom: 4px;
+  width: 138px;
+  height: 138px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contact-pill-photo {
+  position: relative;
+  z-index: 1;
+  width: min(232px, 76%);
+  height: clamp(340px, 32vw, 420px);
+  border-radius: var(--bp-radius-pill);
+  overflow: hidden;
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-ref-grey);
+}
+
+.contact-pill-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 16%;
+  display: block;
+}
+
+.contact-pill-card {
+  display: flex;
+  flex-direction: column;
   justify-content: space-between;
-  min-height: 230px;
+  gap: var(--bp-space-5);
+  min-height: 390px;
+  padding: clamp(2.1rem, 3.2vw, 2.75rem) clamp(1.65rem, 2.5vw, 2.25rem);
+  border-radius: 56px;
+}
+
+.contact-pill-card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contact-pill-rule {
+  display: block;
+  width: 36px;
+  height: 2px;
+  border-radius: var(--bp-radius-pill);
+}
+
+.contact-pill-card-dark {
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.contact-pill-card-dark .contact-pill-rule {
+  background-color: var(--bp-sage);
+}
+
+.contact-pill-card-dark .bp-micro {
+  color: var(--bp-sage);
+}
+
+.contact-pill-card-dark .bp-h3 {
+  color: var(--bp-white);
+}
+
+.contact-pill-card-dark .bp-body {
+  color: var(--bp-light-grey);
+}
+
+.contact-pill-card-light {
+  background-color: var(--bp-white);
+  border: 1px solid var(--bp-light-grey);
+  color: var(--bp-text);
+}
+
+.contact-pill-card-light .contact-pill-rule {
+  background-color: var(--bp-text);
+}
+
+.contact-pill-card-light .bp-micro,
+.contact-pill-card-light .bp-body {
+  color: var(--bp-dark-grey);
+}
+
+.contact-pill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-pill-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--bp-text-xs);
+  line-height: 1.45;
+}
+
+.contact-pill-card-dark .contact-pill-item strong {
+  color: var(--bp-white);
+  font-weight: var(--bp-weight-semibold);
+}
+
+.contact-pill-card-dark .contact-pill-item span {
+  color: var(--bp-light-grey);
+}
+
+.contact-pill-card-light .contact-pill-item strong {
+  color: var(--bp-text);
+  font-weight: var(--bp-weight-semibold);
+}
+
+.contact-pill-card-light .contact-pill-item span {
+  color: var(--bp-dark-grey);
+}
+
+.contact-pill-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-pill-actions .bp-btn {
+  width: 100%;
+  justify-content: center;
 }
 
 /* Enquiry & Map Split */
@@ -203,7 +589,16 @@
   background-color: var(--bp-bg);
 }
 
-/* Bottom Direct CTA */
+/* Bottom Direct CTA Chamfer Media */
+.contact-chamfer-media {
+  aspect-ratio: 4 / 3.2;
+}
+
+.contact-chamfer-media img {
+  object-position: center center;
+}
+
+/* Bottom Direct CTA (Legacy fallback removed from markup) */
 .contact-cta-strip {
   display: flex;
   flex-wrap: wrap;
@@ -219,14 +614,47 @@
 .contact-cta-strip .bp-h2 { color: var(--bp-white); }
 .contact-cta-strip .bp-body { color: var(--bp-light-grey); }
 
+@media (max-width: 1080px) {
+  .contact-hero-deck {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-location-card {
+    grid-column: span 2;
+  }
+}
+
 @media (max-width: 960px) {
-  .contact-hero-grid,
-  .contact-main-grid {
+  .contact-hero-top,
+  .contact-main-grid,
+  .contact-pill-trio {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-pill-card {
+    min-height: auto;
+    border-radius: 40px;
+  }
+
+  .contact-pill-visual {
+    max-width: 340px;
+    margin-inline: auto;
   }
 }
 
 @media (max-width: 680px) {
+  .contact-hero-deck {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-location-card {
+    grid-column: span 1;
+  }
+
+  .contact-portrait-card {
+    min-height: 290px;
+  }
+
   .contact-detail-card,
   .contact-route-card,
   .contact-map-card {
