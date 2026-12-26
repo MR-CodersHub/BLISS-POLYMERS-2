@@ -14,7 +14,7 @@
   display: grid;
   grid-template-columns: minmax(0, 0.35fr) minmax(0, 0.32fr) minmax(0, 0.33fr);
   min-height: clamp(465px, 41vw, 535px);
-  border-radius: 26px;
+  border-radius: var(--bp-radius-xl);
   overflow: hidden;
   border: 1px solid var(--bp-light-grey);
   background-color: var(--bp-dark-grey);
@@ -353,7 +353,7 @@
 .factory-bridge-card {
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-  border-radius: 28px;
+  border-radius: var(--bp-radius-xl);
   overflow: hidden;
   border: 1px solid var(--bp-light-grey);
   background-color: var(--bp-white);
@@ -568,7 +568,7 @@
   width: 100%;
   height: clamp(320px, 30vw, 410px);
   overflow: hidden;
-  border-radius: 28px;
+  border-radius: var(--bp-radius-xl);
   background-color: var(--bp-dark-grey);
   border: 1px solid var(--bp-border-on-dark);
   text-align: left;
@@ -940,7 +940,7 @@
     margin: 1.5rem auto;
     width: min(280px, 78%);
     order: 3;
-    border-width: 6px;
+    border-width: 4px;
     box-shadow: none;
   }
 
