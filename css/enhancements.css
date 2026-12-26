@@ -487,6 +487,187 @@
   color: var(--bp-white);
 }
 
+/* Enhanced Footer Directory Grid (replaces plain 4-col text row) */
+.bp-ed-fgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.85fr) minmax(0, 0.9fr) minmax(0, 1.28fr);
+  gap: clamp(1rem, 2.2vw, 1.5rem);
+  padding-block: clamp(2rem, 4vw, 3.25rem);
+  align-items: stretch;
+}
+
+.bp-ed-fbrand {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-5);
+  padding: clamp(1.4rem, 2.4vw, 1.9rem);
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-border-subtle);
+}
+
+.bp-ed-fbrand-top {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.bp-ed-fbrand-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bp-ed-fcol {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.1rem, 2vw, 1.5rem) clamp(0.75rem, 1.4vw, 1.25rem);
+}
+
+.bp-ed-fhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--bp-light-grey);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+}
+
+.bp-ed-flist {
+  display: flex;
+  flex-direction: column;
+}
+
+.bp-ed-flink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-block: 11px;
+  border-bottom: 1px solid var(--bp-border-subtle);
+  font-size: var(--bp-text-sm);
+  color: var(--bp-text-secondary);
+  transition:
+    color var(--bp-duration-fast) var(--bp-ease),
+    padding-left var(--bp-duration-fast) var(--bp-ease);
+}
+
+.bp-ed-flink-arrow {
+  font-size: 0.8rem;
+  color: var(--bp-light-grey);
+  transition:
+    color var(--bp-duration-fast) var(--bp-ease),
+    transform var(--bp-duration-fast) var(--bp-ease);
+}
+
+.bp-ed-flink:hover {
+  color: var(--bp-text);
+  padding-left: 4px;
+}
+
+.bp-ed-flink:hover .bp-ed-flink-arrow {
+  color: var(--bp-text);
+  transform: translate(2px, -2px);
+}
+
+/* Matte Sage Contact Panel */
+.bp-ed-fcontact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  padding: clamp(1.4rem, 2.4vw, 1.9rem);
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-sage);
+}
+
+.bp-ed-fcontact-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.14);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+}
+
+.bp-ed-fcrow {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.bp-ed-fcicon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-white);
+  color: var(--bp-text);
+  flex-shrink: 0;
+}
+
+.bp-ed-fcicon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.bp-ed-fctext {
+  font-size: var(--bp-text-sm);
+  line-height: 1.45;
+  color: var(--bp-text);
+  overflow-wrap: anywhere;
+}
+
+.bp-ed-fclink {
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-medium);
+  line-height: 1.45;
+  color: var(--bp-text);
+  overflow-wrap: anywhere;
+  transition: opacity var(--bp-duration-fast) var(--bp-ease);
+}
+
+.bp-ed-fclink:hover {
+  opacity: 0.72;
+}
+
+.bp-ed-fcfoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(23, 23, 23, 0.14);
+}
+
+.bp-ed-fcmap {
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.04em;
+  color: var(--bp-text);
+  white-space: nowrap;
+}
+
+.bp-ed-fcmap:hover {
+  text-decoration: underline;
+}
+
 /* Responsive Handling */
 @media (max-width: 1080px) {
   .bp-ed-capsule-pair {
@@ -494,6 +675,10 @@
   }
 
   .bp-ed-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bp-ed-fgrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -555,7 +740,12 @@
   }
 
   .bp-ed-steps,
-  .bp-ed-steps-3 {
+  .bp-ed-steps-3,
+  .bp-ed-fgrid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bp-ed-fcol {
+    padding-inline: 0;
   }
 }

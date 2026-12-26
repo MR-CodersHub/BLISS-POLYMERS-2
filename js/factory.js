@@ -54,6 +54,42 @@
     });
   }
 
+  function initGalleryFilters() {
+    const grid = document.getElementById("factory-gallery-grid");
+    const countLabel = document.getElementById("factory-gallery-count");
+    const buttons = Array.from(document.querySelectorAll("[data-gallery-filter]"));
+    const items = Array.from(document.querySelectorAll("[data-gallery-category]"));
+
+    if (!grid || buttons.length === 0 || items.length === 0) return;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.getAttribute("data-gallery-filter") || "all";
+        let visibleCount = 0;
+
+        buttons.forEach((other) => {
+          const active = other === btn;
+          other.classList.toggle("is-active", active);
+          other.setAttribute("aria-pressed", String(active));
+        });
+
+        items.forEach((item) => {
+          const category = item.getAttribute("data-gallery-category");
+          const show = filter === "all" || category === filter;
+          item.hidden = !show;
+          if (show) visibleCount += 1;
+        });
+
+        grid.classList.toggle("is-filtered", filter !== "all");
+        grid.classList.toggle("is-single", visibleCount === 1);
+
+        if (countLabel) {
+          countLabel.textContent = `Showing 0${visibleCount} of 0${items.length} frames`;
+        }
+      });
+    });
+  }
+
   function initLightbox() {
     const lightbox = document.getElementById("factory-lightbox");
     const imgEl = document.getElementById("factory-lightbox-img");
@@ -62,27 +98,33 @@
     const prevBtn = document.getElementById("factory-lightbox-prev");
     const nextBtn = document.getElementById("factory-lightbox-next");
     const closeBtn = document.getElementById("factory-lightbox-close");
-    const triggers = Array.from(document.querySelectorAll("[data-factory-lightbox]"));
+    const allTriggers = Array.from(document.querySelectorAll("[data-factory-lightbox]"));
 
-    if (!lightbox || !imgEl || !captionEl || !closeBtn || triggers.length === 0) return;
+    if (!lightbox || !imgEl || !captionEl || !closeBtn || allTriggers.length === 0) return;
 
+    let activeList = allTriggers;
     let currentIndex = 0;
     let lastFocused = null;
 
+    const getVisibleTriggers = () => allTriggers.filter((el) => !el.hidden);
+
     const showAt = (index) => {
-      currentIndex = (index + triggers.length) % triggers.length;
-      const trigger = triggers[currentIndex];
+      if (activeList.length === 0) return;
+      currentIndex = (index + activeList.length) % activeList.length;
+      const trigger = activeList[currentIndex];
       imgEl.src = trigger.getAttribute("data-src") || "";
       imgEl.alt = trigger.getAttribute("data-alt") || "Factory visual";
       captionEl.textContent = trigger.getAttribute("data-caption") || imgEl.alt;
       if (countEl) {
-        countEl.textContent = `${currentIndex + 1} / ${triggers.length}`;
+        countEl.textContent = `${currentIndex + 1} / ${activeList.length}`;
       }
     };
 
-    const openLightbox = (index, trigger) => {
+    const openLightbox = (trigger) => {
+      activeList = getVisibleTriggers();
+      const idx = activeList.indexOf(trigger);
       lastFocused = trigger;
-      showAt(index);
+      showAt(idx >= 0 ? idx : 0);
       lightbox.hidden = false;
       document.body.classList.add("bp-nav-open");
       closeBtn.focus();
@@ -97,8 +139,8 @@
       }
     };
 
-    triggers.forEach((btn, idx) => {
-      btn.addEventListener("click", () => openLightbox(idx, btn));
+    allTriggers.forEach((btn) => {
+      btn.addEventListener("click", () => openLightbox(btn));
     });
 
     if (prevBtn) prevBtn.addEventListener("click", () => showAt(currentIndex - 1));
@@ -119,6 +161,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initStageTabs();
+    initGalleryFilters();
     initLightbox();
   });
 })();
