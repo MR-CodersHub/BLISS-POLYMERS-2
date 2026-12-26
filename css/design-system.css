@@ -1,0 +1,364 @@
+/* ==========================================================================
+   DESIGN SYSTEM SHOWCASE — PAGE-SPECIFIC STYLES (ds- prefix ONLY)
+   ==========================================================================
+   Uses shared tokens from css/style.css without duplicating or overriding them.
+   ========================================================================== */
+
+.ds-hero {
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.ds-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: end;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.ds-hero-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-5);
+  min-height: 240px;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem);
+  border-radius: var(--bp-radius-xl);
+  background-color: var(--bp-ref-grey);
+}
+
+.ds-hero-panel-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--bp-text-sm);
+  color: var(--bp-dark-grey);
+}
+
+/* Quick Jump Pills */
+.ds-jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: var(--bp-space-5);
+}
+
+.ds-jump-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 16px;
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bp-text-secondary);
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    color var(--bp-duration-fast) var(--bp-ease),
+    border-color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.ds-jump-link:hover {
+  background-color: var(--bp-text);
+  border-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+/* Color Swatches */
+.ds-swatch {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--bp-radius-lg);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+.ds-swatch-chip {
+  height: 120px;
+  width: 100%;
+  border-bottom: 1px solid var(--bp-border-subtle);
+}
+
+.ds-swatch-bg {
+  background-color: var(--bp-bg);
+}
+
+.ds-swatch-white {
+  background-color: var(--bp-white);
+}
+
+.ds-swatch-text {
+  background-color: var(--bp-text);
+}
+
+.ds-swatch-secondary {
+  background-color: var(--bp-text-secondary);
+}
+
+.ds-swatch-sage {
+  background-color: var(--bp-sage);
+}
+
+.ds-swatch-light-grey {
+  background-color: var(--bp-light-grey);
+}
+
+.ds-swatch-dark-grey {
+  background-color: var(--bp-dark-grey);
+}
+
+.ds-swatch-ref-grey {
+  background-color: var(--bp-ref-grey);
+}
+
+.ds-swatch-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px 18px;
+}
+
+.ds-swatch-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ds-swatch-name {
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-semibold);
+  color: var(--bp-text);
+}
+
+.ds-copy-btn {
+  padding: 4px 10px;
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-bg);
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-medium);
+  font-variant-numeric: tabular-nums;
+  color: var(--bp-text);
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.ds-copy-btn:hover,
+.ds-copy-btn.is-copied {
+  background-color: var(--bp-text);
+  border-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+.ds-token-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--bp-text-secondary);
+}
+
+.ds-swatch-role {
+  font-size: var(--bp-text-xs);
+  color: var(--bp-text-secondary);
+  line-height: 1.45;
+}
+
+/* Typography Specimens */
+.ds-type-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.35fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: baseline;
+  padding-block: clamp(1.5rem, 3vw, 2.25rem);
+  border-bottom: 1px solid var(--bp-light-grey);
+}
+
+.ds-type-row:first-child {
+  border-top: 1px solid var(--bp-light-grey);
+}
+
+.ds-type-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Button Matrix */
+.ds-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--bp-radius-lg);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+.ds-btn-group-dark {
+  background-color: var(--bp-dark-grey);
+  border-color: transparent;
+  color: var(--bp-white);
+}
+
+/* Spacing & Layout Demo */
+.ds-layout-demo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 76px;
+  padding: 16px;
+  border-radius: var(--bp-radius-md);
+  background-color: var(--bp-ref-grey);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+  text-align: center;
+}
+
+.ds-layout-demo-sage {
+  background-color: var(--bp-sage);
+}
+
+/* Rule Checklist Card */
+.ds-rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ds-rules-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: var(--bp-text-sm);
+  color: var(--bp-text-secondary);
+  line-height: 1.55;
+}
+
+.ds-rule-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-light-grey);
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  color: var(--bp-text);
+  flex-shrink: 0;
+}
+
+/* Form Demo Preview */
+.ds-form-card {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+/* Placeholder Product Visual Frame */
+.ds-specimen-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.ds-specimen-shape {
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  background-color: var(--bp-white);
+  border: 1px solid var(--bp-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-specimen-shape svg {
+  width: 38px;
+  height: 38px;
+  color: var(--bp-text);
+}
+
+/* Status Note */
+.ds-form-status {
+  font-size: var(--bp-text-sm);
+  color: var(--bp-dark-grey);
+  padding: 12px 16px;
+  border-radius: var(--bp-radius-md);
+  background-color: var(--bp-sage);
+}
+
+.ds-form-status[hidden] {
+  display: none;
+}
+
+/* Brand Identity Preview Cards */
+.ds-brand-showcase {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-5);
+  min-height: 210px;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-bg);
+}
+
+.ds-brand-showcase-dark {
+  background-color: var(--bp-dark-grey);
+  border-color: transparent;
+  color: var(--bp-white);
+}
+
+.ds-brand-showcase-mark {
+  width: 68px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.ds-brand-showcase-lockup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--bp-space-5);
+}
+
+.ds-brand-showcase-lg {
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  gap: 14px;
+}
+
+.ds-brand-showcase-lg .bp-brand-mark {
+  width: 44px;
+  height: 52px;
+}
+
+@media (max-width: 960px) {
+  .ds-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .ds-type-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
