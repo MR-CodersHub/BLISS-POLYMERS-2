@@ -80,7 +80,7 @@
 
   <div class="bp-mobile-backdrop" data-bp-mobile-backdrop aria-hidden="true"></div>
   <aside id="bp-mobile-drawer" class="bp-mobile-drawer" aria-label="Mobile navigation" aria-hidden="true" data-bp-mobile-drawer>
-    <div>
+    <div class="bp-drawer-top">
       <div class="bp-mobile-drawer-head">
         <span class="bp-brand" aria-label="Bliss Polymers">
           <svg class="bp-brand-mark" viewBox="10 3 80 94" fill="none" aria-hidden="true">
@@ -119,23 +119,87 @@
         </button>
       </div>
 
+      <div class="bp-drawer-status">
+        <span class="bp-drawer-status-label">
+          <span class="bp-drawer-status-dot" aria-hidden="true"></span>
+          <span>Wholesale Menu</span>
+        </span>
+        <span>Silvassa, DNH</span>
+      </div>
+
       <nav class="bp-mobile-nav" aria-label="Mobile primary navigation">
-        <a class="bp-mobile-nav-link" href="index.html"><span>Home</span><span aria-hidden="true">↗</span></a>
-        <a class="bp-mobile-nav-link" href="about.html"><span>About</span><span aria-hidden="true">↗</span></a>
-        <a class="bp-mobile-nav-link" href="products.html"><span>Products</span><span aria-hidden="true">↗</span></a>
-        <a class="bp-mobile-nav-link" href="factory.html"><span>Factory &amp; Quality</span><span aria-hidden="true">↗</span></a>
-        <a class="bp-mobile-nav-link" href="contact.html"><span>Contact</span><span aria-hidden="true">↗</span></a>
+        <a class="bp-mobile-nav-link" href="index.html">
+          <span class="bp-drawer-num">01</span>
+          <span class="bp-drawer-copy">
+            <span class="bp-drawer-title">Home</span>
+            <span class="bp-drawer-sub">Wholesale supply overview</span>
+          </span>
+          <span class="bp-drawer-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="bp-mobile-nav-link" href="about.html">
+          <span class="bp-drawer-num">02</span>
+          <span class="bp-drawer-copy">
+            <span class="bp-drawer-title">About</span>
+            <span class="bp-drawer-sub">Company, buyers &amp; values</span>
+          </span>
+          <span class="bp-drawer-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="bp-mobile-nav-link" href="products.html">
+          <span class="bp-drawer-num">03</span>
+          <span class="bp-drawer-copy">
+            <span class="bp-drawer-title">Products</span>
+            <span class="bp-drawer-sub">Bulk plastic product range</span>
+          </span>
+          <span class="bp-drawer-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="bp-mobile-nav-link" href="factory.html">
+          <span class="bp-drawer-num">04</span>
+          <span class="bp-drawer-copy">
+            <span class="bp-drawer-title">Factory &amp; Quality</span>
+            <span class="bp-drawer-sub">Stages, gallery &amp; checks</span>
+          </span>
+          <span class="bp-drawer-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="bp-mobile-nav-link" href="contact.html">
+          <span class="bp-drawer-num">05</span>
+          <span class="bp-drawer-copy">
+            <span class="bp-drawer-title">Contact</span>
+            <span class="bp-drawer-sub">Silvassa plant, map &amp; desk</span>
+          </span>
+          <span class="bp-drawer-arrow" aria-hidden="true">↗</span>
+        </a>
       </nav>
     </div>
 
     <div class="bp-mobile-drawer-foot">
-      <a class="bp-btn bp-btn-primary" href="quote.html" aria-current="page">
-        <span>Get a Quote</span>
+      <a class="bp-btn bp-btn-primary bp-drawer-cta" href="quote.html" aria-current="page">
+        <span>Get a Bulk Quote</span>
         <svg class="bp-btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
-      <p class="bp-micro">Wholesale manufacturing · Bulk supply</p>
+
+      <div class="bp-drawer-quick-row">
+        <a class="bp-drawer-quick-btn bp-drawer-quick-sage" href="https://wa.me/919824066368?text=Hello%20Bliss%20Polymers%2C%20I%20would%20like%20to%20enquire%20about%20bulk%20plastic%20products." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+        <a class="bp-drawer-quick-btn" href="tel:+919824066368">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L9 10.7a16 16 0 0 0 4.3 4.3l1.3-1.3a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2Z"/>
+          </svg>
+          <span>Call Desk</span>
+        </a>
+      </div>
+
+      <div class="bp-drawer-desk">
+        <span class="bp-drawer-desk-eyebrow">Direct Supply Desk</span>
+        <a class="bp-drawer-desk-link" href="tel:+919824066368">+91 98240 66368</a>
+        <a class="bp-drawer-desk-link" href="mailto:blisspolymers@yahoo.co.in">blisspolymers@yahoo.co.in</a>
+        <p class="bp-drawer-desk-meta">Mon–Sat · 09:30 AM – 06:30 PM IST<br>Deep Industrial Estate, Silvassa – 396230</p>
+      </div>
     </div>
   </aside>
 
