@@ -1,0 +1,183 @@
+/* ==========================================================================
+   CONTACT PAGE STYLES — UNIQUE PREFIX: contact-
+   ========================================================================== */
+
+.contact-hero {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.contact-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: end;
+}
+
+.contact-detail-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-5);
+  min-height: 210px;
+}
+
+.contact-detail-value {
+  font-size: clamp(0.98rem, 1.2vw, 1.125rem);
+  font-weight: var(--bp-weight-medium);
+  line-height: 1.4;
+  color: var(--bp-text);
+  overflow-wrap: anywhere;
+}
+
+.contact-placeholder-note {
+  font-size: var(--bp-text-xs);
+  line-height: 1.5;
+  color: var(--bp-text-secondary);
+}
+
+/* Enquiry & Map Grid */
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: stretch;
+}
+
+.contact-enquiry-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-6);
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-radius: var(--bp-radius-xl);
+  background-color: var(--bp-sage);
+}
+
+.contact-enquiry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-enquiry-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: var(--bp-text-sm);
+  color: var(--bp-dark-grey);
+  line-height: 1.5;
+}
+
+.contact-enquiry-list li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-text);
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+/* Embedded Google Map Card */
+.contact-map-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 390px;
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+.contact-map-frame {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 330px;
+  width: 100%;
+  background-color: var(--bp-ref-grey);
+}
+
+.contact-map-iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  border: 0;
+  filter: grayscale(100%) contrast(0.95);
+  transition: filter var(--bp-duration) var(--bp-ease);
+}
+
+.contact-map-card:hover .contact-map-iframe,
+.contact-map-iframe:focus {
+  filter: grayscale(0%);
+}
+
+.contact-map-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bp-space-3);
+  padding: 14px 20px;
+  border-top: 1px solid var(--bp-border-subtle);
+  background-color: var(--bp-bg);
+}
+
+.contact-map-caption {
+  font-size: var(--bp-text-xs);
+  line-height: 1.5;
+  color: var(--bp-text-secondary);
+}
+
+.contact-map-link {
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-text);
+  white-space: nowrap;
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-map-link:hover {
+  color: var(--bp-text-secondary);
+}
+
+/* Bottom Direct CTA */
+.contact-cta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(2.25rem, 4.5vw, 3.75rem);
+  border-radius: var(--bp-radius-xl);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.contact-cta-strip .bp-h2 {
+  color: var(--bp-white);
+}
+
+.contact-cta-strip .bp-body {
+  color: var(--bp-light-grey);
+}
+
+@media (max-width: 960px) {
+  .contact-hero-grid,
+  .contact-main-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .contact-detail-card,
+  .contact-map-card {
+    min-height: auto;
+  }
+
+  .contact-map-frame,
+  .contact-map-iframe {
+    min-height: 280px;
+  }
+}

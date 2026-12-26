@@ -1,0 +1,196 @@
+/* ==========================================================================
+   BULK ORDER QUOTE PAGE STYLES — UNIQUE PREFIX: quote-
+   ========================================================================== */
+
+.quote-hero {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.quote-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: start;
+}
+
+.quote-card {
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-radius: var(--bp-radius-xl);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+.quote-card [hidden] {
+  display: none;
+}
+
+.quote-prefill-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--bp-space-5);
+  padding: 12px 16px;
+  border-radius: var(--bp-radius-md);
+  background-color: var(--bp-sage);
+  font-size: var(--bp-text-sm);
+  color: var(--bp-text);
+}
+
+.quote-prefill-note[hidden] {
+  display: none;
+}
+
+.quote-required-mark {
+  color: var(--bp-text);
+  font-weight: var(--bp-weight-semibold);
+}
+
+.quote-error {
+  min-height: 1.1em;
+  font-size: var(--bp-text-xs);
+  color: var(--bp-text);
+  font-weight: var(--bp-weight-medium);
+  display: none;
+}
+
+.quote-field-invalid .bp-input,
+.quote-field-invalid .bp-textarea,
+.quote-field-invalid .bp-select {
+  border-color: var(--bp-text);
+  background-color: var(--bp-bg);
+}
+
+.quote-field-invalid .quote-error {
+  display: block;
+}
+
+.quote-form-notice {
+  padding: 14px 16px;
+  border-radius: var(--bp-radius-md);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-bg);
+  font-size: var(--bp-text-xs);
+  line-height: 1.55;
+  color: var(--bp-text-secondary);
+}
+
+.quote-form-notice strong {
+  color: var(--bp-text);
+  font-weight: var(--bp-weight-semibold);
+}
+
+.quote-form-summary-error {
+  padding: 12px 16px;
+  border-radius: var(--bp-radius-md);
+  border: 1px solid var(--bp-text);
+  background-color: var(--bp-bg);
+  font-size: var(--bp-text-sm);
+  color: var(--bp-text);
+  font-weight: var(--bp-weight-medium);
+}
+
+.quote-form-summary-error[hidden] {
+  display: none;
+}
+
+/* Success & Dispatch Panel */
+.quote-success-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-5);
+}
+
+.quote-success-panel[hidden] {
+  display: none;
+}
+
+.quote-success-head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-sage);
+}
+
+.quote-summary-box {
+  padding: 18px 20px;
+  border-radius: var(--bp-radius-lg);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-bg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  color: var(--bp-text);
+  word-break: break-word;
+}
+
+.quote-copy-status {
+  font-size: var(--bp-text-xs);
+  color: var(--bp-text-secondary);
+}
+
+/* Sidebar */
+.quote-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.quote-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+  border-radius: var(--bp-radius-lg);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+}
+
+.quote-info-dark {
+  background-color: var(--bp-dark-grey);
+  border-color: transparent;
+  color: var(--bp-white);
+}
+
+.quote-info-dark .bp-body,
+.quote-info-dark .bp-micro {
+  color: var(--bp-light-grey);
+}
+
+.quote-info-dark .bp-h4 {
+  color: var(--bp-white);
+}
+
+.quote-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quote-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: var(--bp-text-sm);
+  color: var(--bp-text-secondary);
+  line-height: 1.5;
+}
+
+.quote-checklist li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-text);
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .quote-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

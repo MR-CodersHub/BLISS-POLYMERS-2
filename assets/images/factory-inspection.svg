@@ -1,0 +1,46 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative diagram of product inspection and quality review stage">
+  <rect width="800" height="600" fill="#F5F5F2"/>
+  <g stroke="#CFCFCF" stroke-opacity="0.6" stroke-width="1">
+    <path d="M0 150H800M0 300H800M0 450H800"/>
+    <path d="M200 0V600M400 0V600M600 0V600"/>
+  </g>
+  <!-- Inspection surface slab -->
+  <rect x="96" y="424" width="608" height="24" rx="12" fill="#CCCCCC"/>
+  <!-- Moulded crate / container profile being inspected -->
+  <rect x="234" y="214" width="286" height="210" rx="18" fill="#FFFFFF" stroke="#171717" stroke-width="2.5"/>
+  <rect x="260" y="242" width="234" height="30" rx="8" fill="#D0D3C3"/>
+  <rect x="260" y="294" width="106" height="104" rx="10" fill="#F5F5F2" stroke="#CFCFCF" stroke-width="1.5"/>
+  <rect x="388" y="294" width="106" height="104" rx="10" fill="#F5F5F2" stroke="#CFCFCF" stroke-width="1.5"/>
+  <!-- Caliper silhouette above container -->
+  <g>
+    <rect x="172" y="138" width="440" height="26" rx="6" fill="#303030"/>
+    <path d="M234 164H256V228H234V164Z" fill="#303030"/>
+    <path d="M500 164H522V228H500V164Z" fill="#303030"/>
+    <!-- Caliper ticks -->
+    <g stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.65">
+      <path d="M280 138V150M310 138V146M340 138V150M370 138V146M400 138V150M430 138V146M460 138V150M490 138V146"/>
+    </g>
+    <!-- Alignment guide lines -->
+    <path d="M234 188H520" stroke="#777777" stroke-width="1.5" stroke-dasharray="6 6"/>
+  </g>
+  <!-- Clean visual review checklist badges -->
+  <g>
+    <rect x="560" y="244" width="144" height="44" rx="22" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="1.5"/>
+    <circle cx="586" cy="266" r="10" fill="#D0D3C3"/>
+    <path d="M582 266L585 269L591 263" stroke="#171717" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="606" y="262" width="76" height="8" rx="4" fill="#303030"/>
+
+    <rect x="560" y="302" width="144" height="44" rx="22" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="1.5"/>
+    <circle cx="586" cy="324" r="10" fill="#D0D3C3"/>
+    <path d="M582 324L585 327L591 321" stroke="#171717" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="606" y="320" width="64" height="8" rx="4" fill="#777777"/>
+
+    <rect x="560" y="360" width="144" height="44" rx="22" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="1.5"/>
+    <circle cx="586" cy="382" r="10" fill="#D0D3C3"/>
+    <path d="M582 382L585 385L591 379" stroke="#171717" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="606" y="378" width="72" height="8" rx="4" fill="#303030"/>
+  </g>
+  <rect x="64" y="44" width="194" height="34" rx="17" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="1"/>
+  <circle cx="86" cy="61" r="4" fill="#171717"/>
+  <text x="100" y="65" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#171717">PRODUCT INSPECTION</text>
+</svg>

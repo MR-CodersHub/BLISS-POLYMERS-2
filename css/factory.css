@@ -1,0 +1,226 @@
+/* ==========================================================================
+   FACTORY & QUALITY PAGE STYLES — UNIQUE PREFIX: factory-
+   ========================================================================== */
+
+.factory-hero {
+  padding-top: clamp(2.5rem, 6vw, 4.75rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.factory-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: end;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.factory-hero-aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-5);
+  align-items: flex-start;
+}
+
+.factory-hero-media {
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--bp-radius-xl);
+}
+
+/* Editorial Stage Feature Rows (Raw Material, Production, Inspection, Dispatch) */
+.factory-stage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.factory-stage-reverse .factory-stage-media {
+  order: 2;
+}
+
+.factory-stage-reverse .factory-stage-copy {
+  order: 1;
+}
+
+.factory-stage-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.factory-stage-points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: var(--bp-space-2);
+}
+
+.factory-stage-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: var(--bp-text-sm);
+  color: var(--bp-text-secondary);
+  line-height: 1.55;
+}
+
+.factory-stage-points li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-dark-grey);
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+/* 4-Step Horizontal Process Strip */
+.factory-process-card {
+  gap: var(--bp-space-4);
+  justify-content: space-between;
+  min-height: 215px;
+}
+
+.factory-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  color: var(--bp-text);
+}
+
+/* Interactive Factory Gallery Grid */
+.factory-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.2vw, 1.75rem);
+}
+
+.factory-gallery-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-3);
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+}
+
+.factory-gallery-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-ref-grey);
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--bp-border-subtle);
+}
+
+.factory-gallery-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--bp-duration-slow) var(--bp-ease);
+}
+
+.factory-gallery-item:hover .factory-gallery-frame img,
+.factory-gallery-item:focus-visible .factory-gallery-frame img {
+  transform: scale(1.03);
+}
+
+.factory-gallery-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bp-space-3);
+}
+
+.factory-gallery-caption {
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-text);
+}
+
+/* Lightbox Modal */
+.factory-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 250;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: rgba(23, 23, 23, 0.86);
+}
+
+.factory-lightbox[hidden] {
+  display: none;
+}
+
+.factory-lightbox-dialog {
+  width: min(980px, 94vw);
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.factory-lightbox-img {
+  width: 100%;
+  max-height: 74vh;
+  object-fit: contain;
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-dark-grey);
+}
+
+.factory-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  color: var(--bp-white);
+}
+
+/* Quality Commitment Band */
+.factory-commitment-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(2.25rem, 4.5vw, 4rem);
+  border-radius: var(--bp-radius-xl);
+  background-color: var(--bp-sage);
+}
+
+.factory-commitment-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+  max-width: 620px;
+}
+
+@media (max-width: 960px) {
+  .factory-hero-grid,
+  .factory-stage-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .factory-stage-reverse .factory-stage-media,
+  .factory-stage-reverse .factory-stage-copy {
+    order: initial;
+  }
+}
+
+@media (max-width: 680px) {
+  .factory-gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .factory-process-card {
+    min-height: auto;
+  }
+}

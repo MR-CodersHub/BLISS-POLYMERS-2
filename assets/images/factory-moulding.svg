@@ -1,0 +1,47 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative diagram of plastic moulding and tooling stage">
+  <rect width="800" height="600" fill="#CCCCCC"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1">
+    <path d="M0 150H800M0 300H800M0 450H800"/>
+    <path d="M200 0V600M400 0V600M600 0V600"/>
+  </g>
+  <!-- Soft stage shadow -->
+  <ellipse cx="400" cy="492" rx="220" ry="22" fill="#303030" fill-opacity="0.14"/>
+  <!-- Upper mould half -->
+  <rect x="190" y="108" width="420" height="122" rx="18" fill="#303030"/>
+  <rect x="220" y="132" width="360" height="74" rx="10" fill="#171717"/>
+  <!-- Mould cavity recess (top) -->
+  <path d="M298 230C298 186 330 162 400 162C470 162 502 186 502 230H298Z" fill="#777777"/>
+  <!-- Guide pins -->
+  <rect x="234" y="230" width="20" height="118" rx="4" fill="#F5F5F2"/>
+  <rect x="546" y="230" width="20" height="118" rx="4" fill="#F5F5F2"/>
+  <!-- Sprue channel -->
+  <rect x="389" y="80" width="22" height="82" rx="6" fill="#F5F5F2"/>
+  <rect x="372" y="72" width="56" height="16" rx="8" fill="#171717"/>
+  <!-- Moulded polymer part emerging (Sage #D0D3C3) -->
+  <g>
+    <rect x="294" y="252" width="212" height="76" rx="16" fill="#D0D3C3" stroke="#171717" stroke-width="2.5"/>
+    <rect x="320" y="274" width="160" height="32" rx="8" fill="#F5F5F2" stroke="#777777" stroke-width="1.5"/>
+    <circle cx="350" cy="290" r="6" fill="#303030"/>
+    <circle cx="450" cy="290" r="6" fill="#303030"/>
+  </g>
+  <!-- Lower mould half -->
+  <rect x="190" y="348" width="420" height="122" rx="18" fill="#F5F5F2" stroke="#171717" stroke-width="2"/>
+  <rect x="220" y="374" width="360" height="70" rx="10" fill="#FFFFFF" stroke="#CFCFCF" stroke-width="1.5"/>
+  <!-- Lower cavity support ribs -->
+  <g fill="#CCCCCC">
+    <rect x="308" y="348" width="16" height="26" rx="3"/>
+    <rect x="392" y="348" width="16" height="26" rx="3"/>
+    <rect x="476" y="348" width="16" height="26" rx="3"/>
+  </g>
+  <!-- Minimal architectural indicator lines -->
+  <g stroke="#171717" stroke-width="1.5" stroke-linecap="round">
+    <path d="M132 108V470"/>
+    <path d="M122 108H142M122 470H142"/>
+    <path d="M668 252V328"/>
+    <path d="M658 252H678M658 328H678"/>
+  </g>
+  <rect x="64" y="44" width="178" height="34" rx="17" fill="#FFFFFF"/>
+  <circle cx="86" cy="61" r="4" fill="#171717"/>
+  <text x="100" y="65" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#171717">MOULDING STAGE</text>
+</svg>
