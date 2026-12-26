@@ -11,7 +11,7 @@
 .about-banner-card {
   position: relative;
   overflow: hidden;
-  border-radius: 32px;
+  border-radius: var(--bp-radius-xl);
   background-color: var(--bp-sage);
   border: 1px solid var(--bp-light-grey);
 }
@@ -99,7 +99,7 @@
 .about-banner-main {
   width: 100%;
   height: clamp(300px, 28vw, 390px);
-  border-radius: 26px;
+  border-radius: var(--bp-radius-lg);
   overflow: hidden;
   border: 6px solid var(--bp-white);
   background-color: var(--bp-ref-grey);
@@ -357,7 +357,7 @@
 /* Band A: Ruled Expandable List (#F5F5F2) */
 .about-why-band-list {
   background-color: var(--bp-bg);
-  padding-block: clamp(3.5rem, 6.2vw, 5.25rem);
+  padding-block: clamp(2.5rem, 5.8vw, 5.25rem);
 }
 
 .about-why-head {
@@ -469,7 +469,7 @@
 /* Band C: 4 Square Framed Photos with Vertical Drop-Stems (#D0D3C3 sage) */
 .about-why-band-grid {
   background-color: var(--bp-sage);
-  padding-block: clamp(3.5rem, 6.2vw, 5.25rem);
+  padding-block: clamp(2.5rem, 5.8vw, 5.25rem);
 }
 
 .about-why-grid-wrap {

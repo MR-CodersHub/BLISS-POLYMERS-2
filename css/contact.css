@@ -12,7 +12,7 @@
 .contact-split-card {
   display: grid;
   grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr);
-  border-radius: 26px;
+  border-radius: var(--bp-radius-xl);
   overflow: hidden;
   border: 1px solid var(--bp-light-grey);
   background-color: var(--bp-white);
@@ -299,7 +299,7 @@
 .contact-split-photo {
   width: min(360px, 92%);
   height: clamp(265px, 26vw, 340px);
-  border-radius: 24px;
+  border-radius: var(--bp-radius-lg);
   overflow: hidden;
   border: 5px solid var(--bp-white);
   background-color: var(--bp-bg);
@@ -700,7 +700,7 @@
 .contact-mono-card {
   display: grid;
   grid-template-columns: minmax(220px, 0.28fr) minmax(0, 0.72fr);
-  border-radius: 24px;
+  border-radius: var(--bp-radius-xl);
   overflow: hidden;
   background-color: var(--bp-white);
   border: 1px solid var(--bp-border-on-dark);
