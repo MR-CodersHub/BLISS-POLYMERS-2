@@ -2,28 +2,209 @@
    ABOUT PAGE STYLES — UNIQUE PREFIX: about-
    ========================================================================== */
 
+/* Redesigned About Hero — Asymmetric Magazine Split + Sculptural Collage */
 .about-hero {
-  padding-top: clamp(2rem, 5vw, 4rem);
+  padding-top: clamp(2rem, 4.5vw, 3.5rem);
   padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
-.about-hero-top {
+.about-hero-split {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  align-items: end;
-  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: center;
 }
 
-.about-hero-aside {
+.about-hero-copy {
   display: flex;
   flex-direction: column;
-  gap: var(--bp-space-5);
-  align-items: flex-start;
+  justify-content: space-between;
+  gap: clamp(1.5rem, 3vw, 2.25rem);
 }
 
-.about-hero-wrap {
-  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+.about-hero-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-hero-headline {
+  font-size: clamp(2.65rem, 5.4vw, 4.65rem);
+  font-weight: var(--bp-weight-medium);
+  line-height: 1.01;
+  letter-spacing: -0.042em;
+  color: var(--bp-text);
+}
+
+.about-hero-headline span {
+  display: block;
+}
+
+.about-hero-lead {
+  max-width: 48ch;
+}
+
+.about-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  padding-top: var(--bp-space-5);
+  border-top: 1px solid var(--bp-light-grey);
+}
+
+.about-hero-audience {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-hero-scroll {
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+  white-space: nowrap;
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.about-hero-scroll:hover {
+  color: var(--bp-text-secondary);
+}
+
+/* Right Column Multi-Layered Collage */
+.about-collage {
+  position: relative;
+  padding: 26px 22px 34px 28px;
+}
+
+.about-collage-backdrop {
+  position: absolute;
+  top: 44px;
+  right: 0;
+  bottom: 12px;
+  width: 56%;
+  border-radius: var(--bp-radius-xl);
+  background-color: var(--bp-sage);
+  z-index: 0;
+}
+
+.about-collage-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 4 / 4.25;
+  max-height: 540px;
+  border-radius: var(--bp-radius-xl);
+  overflow: hidden;
+  background-color: var(--bp-ref-grey);
+  border: 1px solid var(--bp-border-subtle);
+}
+
+.about-collage-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% center;
+  transition: transform var(--bp-duration-slow) var(--bp-ease);
+}
+
+.about-collage:hover .about-collage-main img {
+  transform: scale(1.025);
+}
+
+/* Top-Right Circular Polymer Resin Inset Disc (Ref Image 1 motif) */
+.about-collage-disc {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  z-index: 2;
+  width: clamp(104px, 11vw, 152px);
+  aspect-ratio: 1 / 1;
+  border-radius: var(--bp-radius-pill);
+  overflow: hidden;
+  background-color: var(--bp-white);
+  border: 6px solid var(--bp-bg);
+  box-shadow: 0 14px 32px rgba(23, 23, 23, 0.14);
+}
+
+.about-collage-disc img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bottom-Left Matte Charcoal Editorial Badge Card */
+.about-collage-card {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 2;
+  width: min(290px, 84%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px;
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+  box-shadow: 0 16px 36px rgba(23, 23, 23, 0.18);
+}
+
+.about-collage-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.about-collage-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-sage);
+}
+
+.about-collage-dot::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+}
+
+.about-collage-card-title {
+  font-size: 0.96rem;
+  font-weight: var(--bp-weight-medium);
+  line-height: 1.35;
+  color: var(--bp-white);
+}
+
+.about-collage-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 4px;
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-light-grey);
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.about-collage-card-link:hover {
+  color: var(--bp-white);
+}
+
+.about-hero-ribbon {
+  margin-top: clamp(2rem, 4vw, 3rem);
 }
 
 /* Company Narrative Split */
@@ -126,22 +307,170 @@
   color: var(--bp-text);
 }
 
-/* Why Choose Bento Tiles */
-.about-bento-photo {
-  padding: 0;
-  overflow: hidden;
-  min-height: 300px;
+/* Redesigned Why Choose Bliss Polymers — Sticky Lead + Editorial Row Deck */
+.about-why-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
 }
 
-.about-bento-photo img {
+.about-why-lead {
+  position: sticky;
+  top: calc(var(--bp-header-height) + 28px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-5);
+}
+
+.about-why-media {
+  position: relative;
+  border-radius: var(--bp-radius-xl);
+  overflow: hidden;
+  aspect-ratio: 4 / 3.1;
+  background-color: var(--bp-ref-grey);
+  border: 1px solid var(--bp-border-subtle);
+}
+
+.about-why-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
 }
 
-.about-bento-copy {
+.about-why-caption {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
   justify-content: space-between;
-  min-height: 240px;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--bp-radius-pill);
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--bp-border-subtle);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+}
+
+.about-why-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.about-why-row {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: start;
+  padding: clamp(1.35rem, 2.4vw, 1.9rem);
+  border-radius: var(--bp-radius-lg);
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-white);
+  transition:
+    border-color var(--bp-duration) var(--bp-ease),
+    background-color var(--bp-duration) var(--bp-ease),
+    transform var(--bp-duration) var(--bp-ease);
+}
+
+.about-why-row:hover {
+  border-color: var(--bp-text);
+  transform: translateY(-2px);
+}
+
+.about-why-row-sage {
+  background-color: var(--bp-sage);
+  border-color: transparent;
+}
+
+.about-why-row-sage:hover {
+  border-color: var(--bp-dark-grey);
+}
+
+.about-why-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-border-subtle);
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  color: var(--bp-text);
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.about-why-row-sage .about-why-num {
+  background-color: var(--bp-white);
+  border-color: transparent;
+}
+
+.about-why-row:hover .about-why-num {
+  background-color: var(--bp-text);
+  border-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+.about-why-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about-why-tag {
+  align-self: start;
+  padding: 6px 12px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-bg);
+  border: 1px solid var(--bp-border-subtle);
+  font-size: 0.72rem;
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-dark-grey);
+  white-space: nowrap;
+}
+
+.about-why-row-sage .about-why-tag {
+  background-color: var(--bp-white);
+  border-color: transparent;
+}
+
+.about-why-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  margin-top: 6px;
+  padding: clamp(1.35rem, 2.5vw, 1.85rem) clamp(1.5rem, 2.8vw, 2.2rem);
+  border-radius: var(--bp-radius-lg);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.about-why-bar-title {
+  font-size: 1.0625rem;
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-white);
+}
+
+.about-why-bar-meta {
+  font-size: var(--bp-text-xs);
+  color: var(--bp-light-grey);
+  margin-top: 4px;
 }
 
 /* Business Values Typographic Index */
@@ -184,20 +513,72 @@
 .about-cta-copy .bp-body { color: var(--bp-light-grey); }
 
 @media (max-width: 960px) {
-  .about-hero-top,
+  .about-hero-split,
   .about-story-grid,
-  .about-buyer-grid {
+  .about-buyer-grid,
+  .about-why-layout {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-why-lead {
+    position: static;
+  }
+
+  .about-collage {
+    padding: 20px 14px 32px 16px;
+    max-width: 600px;
   }
 }
 
 @media (max-width: 680px) {
+  .about-why-row {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 12px 14px;
+  }
+
+  .about-why-num {
+    width: 42px;
+    height: 42px;
+    font-size: var(--bp-text-xs);
+  }
+
+  .about-why-tag {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .about-collage {
+    padding: 14px 8px 0 0;
+  }
+
+  .about-collage-backdrop {
+    top: 26px;
+    bottom: 62px;
+    width: 64%;
+  }
+
+  .about-collage-main {
+    aspect-ratio: 4 / 3.4;
+  }
+
+  .about-collage-disc {
+    width: 88px;
+    right: 0;
+    border-width: 4px;
+  }
+
+  .about-collage-card {
+    position: static;
+    width: 100%;
+    margin-top: 14px;
+    box-shadow: none;
+  }
+
   .about-values-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .about-mv-card,
-  .about-bento-copy,
   .about-resin-card {
     min-height: auto;
   }
