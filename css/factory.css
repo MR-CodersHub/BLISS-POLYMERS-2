@@ -2,197 +2,462 @@
    FACTORY & QUALITY PAGE STYLES — UNIQUE PREFIX: factory-
    ========================================================================== */
 
-/* Redesigned Factory & Quality Hero — Grounded Architectural Split + Edge-to-Edge 4-Gate Bar */
+/* Scattered-Letter Editorial Factory Hero (White Outer Frame + Warm Inner Stage) */
 .factory-hero {
-  padding-top: clamp(1.5rem, 2.8vw, 2.25rem);
+  background-color: var(--bp-white);
+  padding-top: clamp(0.75rem, 1.5vw, 1.25rem);
   padding-bottom: 0;
-  background-color: var(--bp-bg);
 }
 
-.factory-hero-rail {
+.factory-poster-stage {
+  position: relative;
+  overflow: hidden;
+  max-width: 1440px;
+  width: 94%;
+  margin-inline: auto;
+  background-color: var(--bp-bg);
+  padding: clamp(1.5rem, 2.8vw, 2.25rem) clamp(1.5rem, 3.2vw, 3rem) clamp(1.75rem, 3vw, 2.5rem);
+}
+
+/* Top-Right Solid Dark Quarter-Circle Gallery Action Tab */
+.factory-poster-corner {
+  position: absolute;
+  top: -78px;
+  right: -72px;
+  z-index: 3;
+  width: 170px;
+  height: 170px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
   display: flex;
-  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 0 0 42px 46px;
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-poster-corner svg {
+  width: 20px;
+  height: 20px;
+}
+
+.factory-poster-corner:hover {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+/* Left-Edge Flat Matte Sage Half-Circle */
+.factory-poster-disc {
+  position: absolute;
+  left: -82px;
+  bottom: clamp(12px, 5vw, 48px);
+  width: clamp(160px, 16vw, 220px);
+  height: clamp(160px, 16vw, 220px);
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Minimal Polka-Dot Geometry Accents */
+.factory-poster-dot {
+  position: absolute;
+  border-radius: var(--bp-radius-pill);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.factory-poster-dot-1 {
+  width: 10px;
+  height: 10px;
+  top: 24%;
+  left: 34%;
+  background-color: var(--bp-dark-grey);
+}
+
+.factory-poster-dot-2 {
+  width: 12px;
+  height: 12px;
+  bottom: 18%;
+  left: 39%;
+  background-color: var(--bp-sage);
+}
+
+.factory-poster-dot-3 {
+  width: 9px;
+  height: 9px;
+  top: 16%;
+  right: 26%;
+  background-color: var(--bp-light-grey);
+}
+
+.factory-poster-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 2vw, 1.6rem);
+}
+
+/* Staggered Scattered Display Letters Across Top ("F A C T O R Y") */
+.factory-poster-letters {
+  display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--bp-space-3);
-  padding-bottom: var(--bp-space-3);
-  border-bottom: 1px solid var(--bp-light-grey);
-  margin-bottom: clamp(1.35rem, 2.5vw, 1.9rem);
+  padding-right: clamp(2.5rem, 6vw, 6.5rem);
+  padding-left: clamp(0.5rem, 2vw, 1.5rem);
+  user-select: none;
 }
 
-.factory-hero-grid {
+.factory-letter {
+  font-size: clamp(2.1rem, 4.6vw, 4.1rem);
+  font-weight: var(--bp-weight-bold);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--bp-text);
+}
+
+.factory-letter-1 { transform: translateY(10px); }
+.factory-letter-2 { transform: translateY(30px); color: var(--bp-dark-grey); }
+.factory-letter-3 { transform: translateY(-4px); }
+.factory-letter-4 { transform: translateY(20px); color: var(--bp-dark-grey); }
+.factory-letter-5 { transform: translateY(4px); }
+.factory-letter-6 { transform: translateY(28px); color: var(--bp-dark-grey); }
+.factory-letter-7 { transform: translateY(-6px); }
+
+/* Main Asymmetric Hero Row: Copy + Factory Photo + Right Index Rail */
+.factory-poster-main {
   display: grid;
-  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1.06fr);
-  gap: clamp(1.5rem, 3.5vw, 3.25rem);
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.14fr) auto;
+  gap: clamp(1.5rem, 3vw, 2.75rem);
   align-items: center;
-  padding-bottom: clamp(1.5rem, 2.6vw, 2.15rem);
+  padding-top: clamp(0.75rem, 1.6vw, 1.25rem);
 }
 
-.factory-hero-copy {
+.factory-poster-copy {
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: clamp(0.95rem, 1.7vw, 1.25rem);
+  gap: 12px;
+  padding-left: clamp(0.5rem, 2.2vw, 2rem);
 }
 
-.factory-hero-copy .bp-display {
-  font-size: clamp(2.15rem, 3.85vw, 3.55rem);
-  line-height: 1.06;
-  max-width: none;
+.factory-poster-title {
+  font-size: clamp(1.85rem, 2.9vw, 2.65rem);
+  font-weight: var(--bp-weight-semibold);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--bp-text);
 }
 
-.factory-hero-copy .bp-display .bp-muted {
+.factory-poster-title span {
   display: block;
-}
-
-.factory-hero-copy .bp-lead {
-  max-width: 44ch;
   color: var(--bp-dark-grey);
 }
 
-/* Framed Architectural Facility Photo */
-.factory-hero-media {
+.factory-poster-lead {
+  font-size: var(--bp-text-sm);
+  line-height: 1.6;
+  color: var(--bp-dark-grey);
+  max-width: 38ch;
+  margin-bottom: 4px;
+}
+
+.factory-poster-media {
   position: relative;
   width: 100%;
-  height: clamp(255px, 24.5vw, 350px);
-  border-radius: var(--bp-radius-xl);
+  height: clamp(235px, 24vw, 330px);
+  border-radius: 26px;
   overflow: hidden;
   background-color: var(--bp-ref-grey);
   border: 1px solid var(--bp-light-grey);
+  box-shadow: 0 22px 46px rgba(23, 23, 23, 0.14);
 }
 
-.factory-hero-media img {
+.factory-poster-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 54%;
   display: block;
-  transition: transform var(--bp-duration-slow) var(--bp-ease);
 }
 
-.factory-hero-media:hover img {
-  transform: scale(1.025);
-}
-
-.factory-hero-caption {
-  position: absolute;
-  left: 14px;
-  bottom: 14px;
-  display: inline-flex;
+/* Right Vertical Index Rail (01 / 02 / 03 / 04) */
+.factory-poster-index {
+  display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 14px;
-  max-width: calc(100% - 28px);
-  padding: 8px 14px;
-  border-radius: var(--bp-radius-pill);
-  background-color: rgba(255, 255, 255, 0.94);
-  border: 1px solid var(--bp-border-subtle);
+  padding-left: 8px;
+}
+
+.factory-poster-index a {
+  position: relative;
   font-size: 0.72rem;
   font-weight: var(--bp-weight-semibold);
+  font-variant-numeric: tabular-nums;
   letter-spacing: 0.06em;
+  color: var(--bp-dark-grey);
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-poster-index a:hover,
+.factory-poster-index a.is-active {
+  color: var(--bp-text);
+}
+
+.factory-poster-index a.is-active::after {
+  content: "";
+  position: absolute;
+  left: calc(100% + 6px);
+  top: 50%;
+  width: 10px;
+  height: 1.5px;
+  background-color: var(--bp-text);
+  transform: translateY(-50%);
+}
+
+/* Bottom Clean White Hairline Bar (Flush onto Sage Band Below) */
+.factory-poster-foot {
+  background-color: var(--bp-white);
+  padding-block: 16px;
+}
+
+.factory-poster-foot-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.factory-poster-gates {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 24px;
+}
+
+.factory-poster-gates a {
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-dark-grey);
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-poster-gates a strong {
+  color: var(--bp-text);
+  font-variant-numeric: tabular-nums;
+  margin-right: 4px;
+}
+
+.factory-poster-gates a:hover {
+  color: var(--bp-text);
+  text-decoration: underline;
+}
+
+.factory-poster-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--bp-text);
 }
 
-/* Flush Full-Bleed Dark 4-Gate Anchor Rail */
-.factory-gate-band {
-  width: 100%;
-  background-color: var(--bp-dark-grey);
-  border-top: 1px solid var(--bp-text);
+.factory-poster-mouse {
+  position: relative;
+  width: 16px;
+  height: 24px;
+  border-radius: var(--bp-radius-pill);
+  border: 1.5px solid var(--bp-text);
 }
 
-.factory-gate-bar {
+.factory-poster-mouse::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  width: 2.5px;
+  height: 5px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-text);
+  transform: translateX(-50%);
+}
+
+/* Asymmetric White/Dark Seam-Bridge Stage Explorer (Max once per page) */
+.factory-bridge-card {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.factory-gate-cell {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 18px 20px;
-  color: var(--bp-white);
-  border-right: 1px solid var(--bp-border-on-dark);
-  transition:
-    background-color var(--bp-duration-fast) var(--bp-ease),
-    color var(--bp-duration-fast) var(--bp-ease);
-}
-
-.factory-gate-cell:first-child {
-  border-left: 1px solid var(--bp-border-on-dark);
-}
-
-.factory-gate-cell:hover,
-.factory-gate-cell:focus-visible {
-  background-color: var(--bp-sage);
-  color: var(--bp-text);
-}
-
-.factory-gate-info {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
-.factory-gate-num {
-  font-size: 0.7rem;
-  font-weight: var(--bp-weight-semibold);
-  letter-spacing: 0.08em;
-  font-variant-numeric: tabular-nums;
-  color: var(--bp-sage);
-  transition: color var(--bp-duration-fast) var(--bp-ease);
-}
-
-.factory-gate-cell:hover .factory-gate-num,
-.factory-gate-cell:focus-visible .factory-gate-num {
-  color: var(--bp-dark-grey);
-}
-
-.factory-gate-label {
-  font-size: var(--bp-text-sm);
-  font-weight: var(--bp-weight-medium);
-  white-space: nowrap;
-}
-
-.factory-gate-arrow {
-  font-size: var(--bp-text-sm);
-  color: var(--bp-light-grey);
-  flex-shrink: 0;
-  transition:
-    color var(--bp-duration-fast) var(--bp-ease),
-    transform var(--bp-duration-fast) var(--bp-ease);
-}
-
-.factory-gate-cell:hover .factory-gate-arrow,
-.factory-gate-cell:focus-visible .factory-gate-arrow {
-  color: var(--bp-text);
-  transform: translate(2px, -2px);
-}
-
-/* Interactive Stage Explorer Panel */
-.factory-explorer-panel {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: clamp(1.75rem, 4vw, 3.5rem);
-  align-items: center;
-  padding: clamp(1.5rem, 3vw, 2.5rem);
-  border-radius: var(--bp-radius-xl);
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  border-radius: 28px;
+  overflow: hidden;
   border: 1px solid var(--bp-light-grey);
   background-color: var(--bp-white);
 }
 
-.factory-explorer-media {
-  border-radius: var(--bp-radius-lg);
-  overflow: hidden;
-  aspect-ratio: 4 / 3;
-  background-color: var(--bp-ref-grey);
+.factory-bridge-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-5);
+  padding: clamp(2rem, 3.6vw, 3.1rem) clamp(2rem, 5.5vw, 5.5rem) clamp(2rem, 3.2vw, 2.75rem) clamp(1.75rem, 3.5vw, 3.25rem);
+  background-color: var(--bp-white);
 }
 
-.factory-explorer-media img {
+.factory-bridge-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--bp-space-4);
+}
+
+.factory-bridge-body .bp-h3 {
+  color: var(--bp-text);
+}
+
+.factory-bridge-body .bp-body {
+  color: var(--bp-dark-grey);
+  max-width: 48ch;
+}
+
+/* Split Dual-Block Rectangular Action Button */
+.factory-bridge-cta {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1.5px solid var(--bp-dark-grey);
+  background-color: var(--bp-white);
+  color: var(--bp-text);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  transition: border-color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-bridge-cta-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.factory-bridge-cta-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-sage);
+  font-size: 0.95rem;
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-bridge-cta:hover .factory-bridge-cta-box {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.factory-bridge-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-dark-grey);
+}
+
+.factory-bridge-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Dark Charcoal Right Panel + Seam-Bridging Photo + Right Pill Notch */
+.factory-bridge-right {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--bp-space-4);
+  padding: clamp(1.5rem, 2.6vw, 2.25rem) 0 clamp(1.5rem, 2.6vw, 2.25rem) clamp(1.5rem, 2.6vw, 2.25rem);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.factory-bridge-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-right: clamp(1.5rem, 2.6vw, 2.25rem);
+}
+
+.factory-bridge-stage {
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  color: var(--bp-sage);
+}
+
+.factory-bridge-sub {
+  font-size: var(--bp-text-xs);
+  color: var(--bp-light-grey);
+}
+
+/* Floating Photo Card Crossing the White / Dark Vertical Seam */
+.factory-bridge-media {
+  position: relative;
+  z-index: 2;
+  width: calc(100% + clamp(28px, 4.5vw, 56px));
+  height: clamp(235px, 23vw, 310px);
+  margin-left: calc(-1 * clamp(28px, 4.5vw, 56px));
+  margin-right: clamp(1.5rem, 2.6vw, 2.25rem);
+  align-self: flex-end;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 6px solid var(--bp-white);
+  background-color: var(--bp-ref-grey);
+  box-shadow: 0 22px 46px rgba(23, 23, 23, 0.28);
+}
+
+.factory-bridge-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+
+/* Signature Right-Anchored Curved Notch Pill Strip */
+.factory-bridge-notch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  align-self: flex-end;
+  width: min(92%, 380px);
+  padding: 12px 22px;
+  border-radius: var(--bp-radius-pill) 0 0 var(--bp-radius-pill);
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.factory-bridge-notch-label {
+  font-size: 0.68rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--bp-dark-grey);
+}
+
+.factory-bridge-notch-val {
+  font-size: var(--bp-text-sm);
+  font-weight: var(--bp-weight-semibold);
+  color: var(--bp-text);
+  text-align: right;
 }
 
 .factory-points {
@@ -582,40 +847,37 @@
 }
 
 @media (max-width: 960px) {
-  .factory-hero-grid,
-  .factory-explorer-panel,
+  .factory-poster-main,
   .factory-packing-grid,
   .factory-faq-layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .factory-hero-copy .bp-display {
-    max-width: none;
+  .factory-poster-copy {
+    padding-left: 0;
   }
 
-  .factory-hero-media {
-    height: clamp(235px, 46vw, 330px);
+  .factory-poster-index {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-left: 0;
+  }
+
+  .factory-poster-index a.is-active::after {
+    display: none;
+  }
+
+  .factory-poster-media {
+    height: clamp(225px, 46vw, 310px);
+    box-shadow: none;
+  }
+
+  .factory-poster-letters {
+    padding-right: 2.5rem;
   }
 
   .factory-faq-aside {
     position: static;
-  }
-
-  .factory-gate-bar {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .factory-gate-cell {
-    border-right: 1px solid var(--bp-border-on-dark);
-    border-bottom: 1px solid var(--bp-border-on-dark);
-  }
-
-  .factory-gate-cell:nth-child(odd) {
-    border-left: 1px solid var(--bp-border-on-dark);
-  }
-
-  .factory-gate-cell:nth-child(n + 3) {
-    border-bottom: 0;
   }
 
   .factory-gallery-grid {
@@ -628,29 +890,72 @@
     margin-top: 0;
     height: clamp(260px, 36vw, 340px);
   }
+
+  .factory-bridge-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .factory-bridge-left {
+    padding: clamp(1.5rem, 4vw, 2.25rem);
+  }
+
+  .factory-bridge-right {
+    padding: 1.5rem 0 1.5rem 1.5rem;
+  }
+
+  .factory-bridge-media {
+    width: calc(100% - 1.5rem);
+    margin-left: 0;
+    margin-right: 1.5rem;
+    height: clamp(210px, 46vw, 280px);
+    border-width: 4px;
+    box-shadow: none;
+  }
 }
 
 @media (max-width: 680px) {
-  .factory-hero-media {
-    height: 220px;
+  .factory-poster-stage {
+    width: 100%;
+    padding: 1.5rem 1.25rem;
   }
 
-  .factory-hero-caption {
-    max-width: calc(100% - 24px);
-    left: 12px;
-    right: 12px;
-    bottom: 12px;
-    padding: 8px 12px;
+  .factory-poster-corner {
+    width: 112px;
+    height: 112px;
+    top: -54px;
+    right: -50px;
+    padding: 0 0 26px 28px;
   }
 
-  .factory-gate-cell {
-    padding: 14px 12px;
-    gap: 8px;
+  .factory-poster-disc {
+    width: 120px;
+    height: 120px;
+    left: -78px;
+    bottom: 24px;
   }
 
-  .factory-gate-label {
-    font-size: 0.85rem;
-    white-space: normal;
+  .factory-poster-dot {
+    display: none;
+  }
+
+  .factory-poster-letters {
+    padding: 0 3.75rem 0 0;
+  }
+
+  .factory-letter {
+    font-size: 1.65rem;
+  }
+
+  .factory-letter-2,
+  .factory-letter-6 { transform: translateY(14px); }
+  .factory-letter-4 { transform: translateY(10px); }
+
+  .factory-poster-media {
+    height: 215px;
+  }
+
+  .factory-poster-scroll {
+    display: none;
   }
 
   .factory-gallery-grid,

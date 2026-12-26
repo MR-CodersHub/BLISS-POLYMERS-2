@@ -52,14 +52,32 @@
         .map((t) => document.getElementById(t.getAttribute("aria-controls")))
         .filter(Boolean);
 
+      let current = Math.max(
+        0,
+        tabs.findIndex((tab) => tab.getAttribute("aria-selected") === "true")
+      );
+      const dots = Array.from(group.querySelectorAll("[data-prep-dot]"));
+      const prevBtn = group.querySelector("[data-prep-prev]");
+      const nextBtn = group.querySelector("[data-prep-next]");
+
       const activate = (index) => {
+        current = (index + tabs.length) % tabs.length;
         tabs.forEach((tab, idx) => {
-          const selected = idx === index;
+          const selected = idx === current;
           tab.setAttribute("aria-selected", String(selected));
           tab.tabIndex = selected ? 0 : -1;
           if (panels[idx]) panels[idx].hidden = !selected;
         });
+        dots.forEach((dot, idx) => {
+          dot.classList.toggle("is-active", idx === current);
+        });
       };
+
+      if (prevBtn) prevBtn.addEventListener("click", () => activate(current - 1));
+      if (nextBtn) nextBtn.addEventListener("click", () => activate(current + 1));
+      dots.forEach((dot, idx) => {
+        dot.addEventListener("click", () => activate(idx));
+      });
 
       tabs.forEach((tab, idx) => {
         tab.addEventListener("click", () => activate(idx));
