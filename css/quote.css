@@ -283,6 +283,235 @@
   margin-top: clamp(1.5rem, 3vw, 2.25rem);
 }
 
+/* Redesigned Quote FAQs — Sticky Sage Assist Card + Dark Rounded Card Deck */
+.quote-faq-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bp-space-3);
+  margin-bottom: clamp(2rem, 3.8vw, 3rem);
+  text-align: center;
+}
+
+.quote-faq-header .bp-ed-bracket-wrap {
+  margin-bottom: 0;
+}
+
+.quote-faq-lead {
+  max-width: 56ch;
+  font-size: var(--bp-text-body);
+  line-height: 1.6;
+  color: var(--bp-light-grey);
+}
+
+.quote-faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.quote-faq-assist {
+  position: sticky;
+  top: 96px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-5);
+  padding: clamp(1.6rem, 2.8vw, 2.25rem);
+  border-radius: 30px;
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.quote-faq-assist-top {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quote-faq-assist-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--bp-dark-grey);
+}
+
+.quote-faq-assist-eyebrow::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-text);
+}
+
+.quote-faq-assist .bp-h3 {
+  color: var(--bp-text);
+}
+
+.quote-faq-assist .bp-body {
+  color: var(--bp-dark-grey);
+}
+
+.quote-faq-meta {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(23, 23, 23, 0.16);
+}
+
+.quote-faq-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 11px;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.16);
+  font-size: var(--bp-text-xs);
+}
+
+.quote-faq-meta-row dt {
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bp-dark-grey);
+}
+
+.quote-faq-meta-row dd {
+  font-weight: var(--bp-weight-medium);
+  color: var(--bp-text);
+  text-align: right;
+}
+
+.quote-faq-meta-row dd a:hover {
+  text-decoration: underline;
+}
+
+.quote-faq-assist-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quote-faq-assist-actions .bp-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.quote-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quote-faq-card {
+  border-radius: 24px;
+  background-color: var(--bp-text);
+  border: 1px solid var(--bp-border-on-dark);
+  overflow: hidden;
+  transition: border-color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.quote-faq-card:hover {
+  border-color: var(--bp-sage);
+}
+
+.quote-faq-card .bp-accordion-trigger {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 36px;
+  align-items: center;
+  gap: clamp(0.75rem, 1.6vw, 1.15rem);
+  padding: clamp(1.15rem, 2vw, 1.45rem) clamp(1.2rem, 2.2vw, 1.6rem);
+  color: var(--bp-white);
+  text-align: left;
+}
+
+.quote-faq-card .bp-accordion-trigger:hover {
+  color: var(--bp-sage);
+}
+
+.quote-faq-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--bp-radius-pill);
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-sage);
+  font-size: var(--bp-text-xs);
+  font-weight: var(--bp-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.quote-faq-card .bp-accordion-trigger[aria-expanded="true"] .quote-faq-num {
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.quote-faq-q {
+  font-size: clamp(0.98rem, 1.25vw, 1.1rem);
+  font-weight: var(--bp-weight-medium);
+  line-height: 1.35;
+}
+
+.quote-faq-disc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid var(--bp-border-on-dark);
+  transition:
+    background-color var(--bp-duration-fast) var(--bp-ease),
+    border-color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.quote-faq-card .bp-accordion-trigger[aria-expanded="true"] .quote-faq-disc {
+  background-color: var(--bp-sage);
+  border-color: var(--bp-sage);
+}
+
+.bp-ed-band-dark .quote-faq-card .bp-accordion-trigger[aria-expanded="true"] .quote-faq-disc .bp-accordion-icon::before,
+.bp-ed-band-dark .quote-faq-card .bp-accordion-trigger[aria-expanded="true"] .quote-faq-disc .bp-accordion-icon::after {
+  background-color: var(--bp-text);
+}
+
+.quote-faq-card .bp-accordion-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.quote-faq-card .bp-accordion-panel {
+  max-width: none;
+  margin-inline: clamp(1.2rem, 2.2vw, 1.6rem);
+  padding: 14px 0 clamp(1.25rem, 2vw, 1.5rem) calc(42px + clamp(0.75rem, 1.6vw, 1.15rem));
+  border-top: 1px solid var(--bp-border-on-dark);
+  font-size: var(--bp-text-sm);
+  line-height: 1.65;
+  color: var(--bp-light-grey);
+}
+
+.quote-faq-card .bp-accordion-panel strong {
+  color: var(--bp-white);
+}
+
+.quote-faq-card .bp-accordion-panel code {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-sage);
+  font-size: 0.82em;
+}
+
 /* Demo Quick-Link Strip */
 .quote-demo-strip {
   display: flex;
@@ -300,11 +529,13 @@
 @media (max-width: 960px) {
   .quote-hero-grid,
   .quote-layout,
-  .quote-factors-grid {
+  .quote-factors-grid,
+  .quote-faq-layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .quote-sidebar {
+  .quote-sidebar,
+  .quote-faq-assist {
     position: static;
   }
 }
@@ -312,5 +543,9 @@
 @media (max-width: 680px) {
   .quote-capsule-back {
     right: 14px;
+  }
+
+  .quote-faq-card .bp-accordion-panel {
+    padding-left: 0;
   }
 }
