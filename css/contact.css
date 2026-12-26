@@ -1004,6 +1004,120 @@
   }
 }
 
+/* Contact FAQs — 3-Column Arched Editorial Cards */
+.contact-faq-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto clamp(2.25rem, 4.4vw, 3.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-faq-kicker {
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bp-dark-grey);
+}
+
+.contact-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3.6vw, 3rem);
+  max-width: 1120px;
+  margin-inline: auto;
+  align-items: stretch;
+}
+
+.contact-faq-arch {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform var(--bp-duration) var(--bp-ease);
+}
+
+.contact-faq-arch:hover {
+  transform: translateY(-4px);
+}
+
+.contact-faq-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.92;
+  border-radius: var(--bp-radius-pill) var(--bp-radius-pill) 0 0;
+  border: 1px solid var(--bp-dark-grey);
+  border-bottom: 0;
+  background-color: var(--bp-ref-grey);
+  overflow: hidden;
+}
+
+.contact-faq-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.contact-faq-img-mid {
+  object-position: center 42%;
+}
+
+.contact-faq-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: clamp(1.6rem, 2.6vw, 2.2rem) clamp(1.25rem, 2.2vw, 1.85rem) clamp(1.75rem, 2.8vw, 2.25rem);
+  background-color: var(--bp-sage);
+  border-top: 1px solid var(--bp-dark-grey);
+}
+
+.contact-faq-num {
+  font-size: 0.68rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bp-dark-grey);
+}
+
+.contact-faq-title {
+  font-size: clamp(1.08rem, 1.45vw, 1.28rem);
+  font-weight: var(--bp-weight-medium);
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--bp-text);
+  max-width: 24ch;
+}
+
+.contact-faq-text {
+  font-size: var(--bp-text-xs);
+  line-height: 1.72;
+  color: var(--bp-dark-grey);
+  max-width: 34ch;
+}
+
+.contact-faq-link {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bp-text);
+  border-bottom: 1px solid var(--bp-text);
+  padding-bottom: 3px;
+  transition: opacity var(--bp-duration-fast) var(--bp-ease);
+}
+
+.contact-faq-link:hover {
+  opacity: 0.65;
+}
+
 /* Bottom Direct CTA Chamfer Media */
 .contact-chamfer-media {
   aspect-ratio: 4 / 3.2;
@@ -1070,6 +1184,12 @@
   .contact-main-grid,
   .contact-pill-trio {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 400px;
+    gap: 2.25rem;
   }
 
   .contact-pill-card {

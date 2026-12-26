@@ -2,292 +2,351 @@
    FACTORY & QUALITY PAGE STYLES — UNIQUE PREFIX: factory-
    ========================================================================== */
 
-/* Scattered-Letter Editorial Factory Hero (White Outer Frame + Warm Inner Stage) */
+/* 3-Band Colour-Blocked Factory Hero with Circular Seam Portal */
 .factory-hero {
-  background-color: var(--bp-white);
-  padding-top: clamp(0.75rem, 1.5vw, 1.25rem);
-  padding-bottom: 0;
-}
-
-.factory-poster-stage {
-  position: relative;
-  overflow: hidden;
-  max-width: 1440px;
-  width: 94%;
-  margin-inline: auto;
   background-color: var(--bp-bg);
-  padding: clamp(1.5rem, 2.8vw, 2.25rem) clamp(1.5rem, 3.2vw, 3rem) clamp(1.75rem, 3vw, 2.5rem);
+  padding-top: clamp(1.25rem, 2.4vw, 1.9rem);
+  padding-bottom: clamp(1.75rem, 3.2vw, 2.5rem);
 }
 
-/* Top-Right Solid Dark Quarter-Circle Gallery Action Tab */
-.factory-poster-corner {
+.factory-tri-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.35fr) minmax(0, 0.32fr) minmax(0, 0.33fr);
+  min-height: clamp(465px, 41vw, 535px);
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid var(--bp-light-grey);
+  background-color: var(--bp-dark-grey);
+}
+
+/* Spanning Mixed-Weight Display Headline Across Band 1 & Band 2 */
+.factory-tri-headline-wrap {
   position: absolute;
-  top: -78px;
-  right: -72px;
+  top: clamp(4.5rem, 6.8vw, 5.9rem);
+  left: clamp(1.75rem, 3.2vw, 2.75rem);
   z-index: 3;
-  width: 170px;
-  height: 170px;
-  border-radius: var(--bp-radius-pill);
-  background-color: var(--bp-dark-grey);
-  color: var(--bp-white);
+  max-width: 60%;
+  pointer-events: none;
+}
+
+.factory-tri-headline {
   display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
-  padding: 0 0 42px 46px;
-  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+  flex-direction: column;
+  gap: 6px;
+  font-size: clamp(2.15rem, 3.7vw, 3.55rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--bp-white);
 }
 
-.factory-poster-corner svg {
-  width: 20px;
-  height: 20px;
+.factory-tri-headline strong {
+  font-weight: var(--bp-weight-bold);
 }
 
-.factory-poster-corner:hover {
-  background-color: var(--bp-sage);
-  color: var(--bp-text);
+.factory-tri-headline em {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--bp-light-grey);
 }
 
-/* Left-Edge Flat Matte Sage Half-Circle */
-.factory-poster-disc {
-  position: absolute;
-  left: -82px;
-  bottom: clamp(12px, 5vw, 48px);
-  width: clamp(160px, 16vw, 220px);
-  height: clamp(160px, 16vw, 220px);
-  border-radius: var(--bp-radius-pill);
-  background-color: var(--bp-sage);
-  pointer-events: none;
-  z-index: 0;
+.factory-tri-indent {
+  padding-left: clamp(1.75rem, 4.4vw, 4.5rem);
 }
 
-/* Minimal Polka-Dot Geometry Accents */
-.factory-poster-dot {
-  position: absolute;
-  border-radius: var(--bp-radius-pill);
-  pointer-events: none;
-  z-index: 0;
-}
-
-.factory-poster-dot-1 {
-  width: 10px;
-  height: 10px;
-  top: 24%;
-  left: 34%;
-  background-color: var(--bp-dark-grey);
-}
-
-.factory-poster-dot-2 {
-  width: 12px;
-  height: 12px;
-  bottom: 18%;
-  left: 39%;
-  background-color: var(--bp-sage);
-}
-
-.factory-poster-dot-3 {
-  width: 9px;
-  height: 9px;
-  top: 16%;
-  right: 26%;
-  background-color: var(--bp-light-grey);
-}
-
-.factory-poster-inner {
+/* Band 1: Left Charcoal (#303030) + Flush Bottom White Copy Block */
+.factory-tri-col1 {
   position: relative;
   z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: clamp(1rem, 2vw, 1.6rem);
+  justify-content: space-between;
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
 }
 
-/* Staggered Scattered Display Letters Across Top ("F A C T O R Y") */
-.factory-poster-letters {
+.factory-tri-brand {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding-right: clamp(2.5rem, 6vw, 6.5rem);
-  padding-left: clamp(0.5rem, 2vw, 1.5rem);
-  user-select: none;
+  gap: 12px;
+  padding: clamp(1.5rem, 2.4vw, 2rem) clamp(1.5rem, 2.4vw, 2rem) 0;
 }
 
-.factory-letter {
-  font-size: clamp(2.1rem, 4.6vw, 4.1rem);
+.factory-tri-mark {
+  font-size: 0.95rem;
   font-weight: var(--bp-weight-bold);
-  line-height: 1;
-  letter-spacing: -0.02em;
-  color: var(--bp-text);
+  letter-spacing: -0.01em;
+  color: var(--bp-sage);
 }
 
-.factory-letter-1 { transform: translateY(10px); }
-.factory-letter-2 { transform: translateY(30px); color: var(--bp-dark-grey); }
-.factory-letter-3 { transform: translateY(-4px); }
-.factory-letter-4 { transform: translateY(20px); color: var(--bp-dark-grey); }
-.factory-letter-5 { transform: translateY(4px); }
-.factory-letter-6 { transform: translateY(28px); color: var(--bp-dark-grey); }
-.factory-letter-7 { transform: translateY(-6px); }
-
-/* Main Asymmetric Hero Row: Copy + Factory Photo + Right Index Rail */
-.factory-poster-main {
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.14fr) auto;
-  gap: clamp(1.5rem, 3vw, 2.75rem);
-  align-items: center;
-  padding-top: clamp(0.75rem, 1.6vw, 1.25rem);
+.factory-tri-loc {
+  font-size: 0.68rem;
+  font-weight: var(--bp-weight-medium);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bp-light-grey);
 }
 
-.factory-poster-copy {
-  position: relative;
-  z-index: 2;
+.factory-tri-whitebox {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 12px;
-  padding-left: clamp(0.5rem, 2.2vw, 2rem);
-}
-
-.factory-poster-title {
-  font-size: clamp(1.85rem, 2.9vw, 2.65rem);
-  font-weight: var(--bp-weight-semibold);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  color: var(--bp-text);
-}
-
-.factory-poster-title span {
-  display: block;
-  color: var(--bp-dark-grey);
-}
-
-.factory-poster-lead {
-  font-size: var(--bp-text-sm);
-  line-height: 1.6;
-  color: var(--bp-dark-grey);
-  max-width: 38ch;
-  margin-bottom: 4px;
-}
-
-.factory-poster-media {
-  position: relative;
-  width: 100%;
-  height: clamp(235px, 24vw, 330px);
-  border-radius: 26px;
-  overflow: hidden;
-  background-color: var(--bp-ref-grey);
-  border: 1px solid var(--bp-light-grey);
-  box-shadow: 0 22px 46px rgba(23, 23, 23, 0.14);
-}
-
-.factory-poster-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 54%;
-  display: block;
-}
-
-/* Right Vertical Index Rail (01 / 02 / 03 / 04) */
-.factory-poster-index {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-  padding-left: 8px;
-}
-
-.factory-poster-index a {
-  position: relative;
-  font-size: 0.72rem;
-  font-weight: var(--bp-weight-semibold);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.06em;
-  color: var(--bp-dark-grey);
-  transition: color var(--bp-duration-fast) var(--bp-ease);
-}
-
-.factory-poster-index a:hover,
-.factory-poster-index a.is-active {
-  color: var(--bp-text);
-}
-
-.factory-poster-index a.is-active::after {
-  content: "";
-  position: absolute;
-  left: calc(100% + 6px);
-  top: 50%;
-  width: 10px;
-  height: 1.5px;
-  background-color: var(--bp-text);
-  transform: translateY(-50%);
-}
-
-/* Bottom Clean White Hairline Bar (Flush onto Sage Band Below) */
-.factory-poster-foot {
+  gap: 16px;
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+  margin-bottom: 18px;
   background-color: var(--bp-white);
-  padding-block: 16px;
+  color: var(--bp-text);
 }
 
-.factory-poster-foot-inner {
-  display: flex;
-  flex-wrap: wrap;
+.factory-tri-lead {
+  font-size: var(--bp-text-xs);
+  line-height: 1.65;
+  color: var(--bp-dark-grey);
+  max-width: 34ch;
+}
+
+.factory-tri-cta {
+  display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px 24px;
-}
-
-.factory-poster-gates {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 24px;
-}
-
-.factory-poster-gates a {
+  gap: 18px;
+  width: min(215px, 100%);
+  padding: 12px 18px;
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
   font-size: var(--bp-text-xs);
-  font-weight: var(--bp-weight-medium);
-  color: var(--bp-dark-grey);
-  transition: color var(--bp-duration-fast) var(--bp-ease);
+  font-weight: var(--bp-weight-semibold);
+  letter-spacing: 0.04em;
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
 }
 
-.factory-poster-gates a strong {
+.factory-tri-cta:hover {
+  background-color: var(--bp-text);
+  color: var(--bp-white);
+}
+
+/* Band 2: Center Deep Charcoal (#171717) + Concentric Rings + Split Arrows */
+.factory-tri-col2 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: clamp(3.5rem, 6vw, 5.25rem);
+  padding: clamp(1.5rem, 2.4vw, 2rem) clamp(1.25rem, 2vw, 1.75rem);
+  background-color: var(--bp-text);
+  overflow: hidden;
+}
+
+.factory-tri-rings {
+  position: absolute;
+  top: 50%;
+  left: 105%;
+  width: 420px;
+  height: 420px;
+  transform: translate(-50%, -50%);
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.factory-tri-rings::before,
+.factory-tri-rings::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: var(--bp-radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.factory-tri-rings::before {
+  width: 560px;
+  height: 560px;
+}
+
+.factory-tri-rings::after {
+  width: 710px;
+  height: 710px;
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.factory-tri-arrows {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-self: flex-start;
+  margin-left: clamp(-1.75rem, -2vw, -1.25rem);
+}
+
+.factory-tri-sq {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  font-size: 1.25rem;
+  font-weight: var(--bp-weight-semibold);
+  transition: background-color var(--bp-duration-fast) var(--bp-ease), color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-tri-sq-sage {
+  background-color: var(--bp-sage);
   color: var(--bp-text);
-  font-variant-numeric: tabular-nums;
-  margin-right: 4px;
 }
 
-.factory-poster-gates a:hover {
+.factory-tri-sq-dark {
+  background-color: var(--bp-dark-grey);
+  color: var(--bp-white);
+}
+
+.factory-tri-sq:hover {
+  background-color: var(--bp-white);
   color: var(--bp-text);
-  text-decoration: underline;
 }
 
-.factory-poster-scroll {
+.factory-tri-counter {
+  position: relative;
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.factory-tri-counter .is-now {
+  font-size: 1.05rem;
+  font-weight: var(--bp-weight-semibold);
+  color: var(--bp-white);
+}
+
+.factory-tri-line {
+  width: 62px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+.factory-tri-counter .is-total {
+  font-size: 0.72rem;
+  color: var(--bp-light-grey);
+}
+
+/* Band 3: Right Matte Sage (#D0D3C3) + Vertical Rail + Inset Thumb */
+.factory-tri-col3 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: clamp(1.5rem, 2.4vw, 2rem) 0 0 clamp(1.25rem, 2vw, 1.75rem);
+  background-color: var(--bp-sage);
+  color: var(--bp-text);
+}
+
+.factory-tri-topjump {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: clamp(1.5rem, 2.4vw, 2rem);
+  font-size: 0.72rem;
   font-weight: var(--bp-weight-semibold);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--bp-text);
 }
 
-.factory-poster-mouse {
-  position: relative;
-  width: 16px;
-  height: 24px;
-  border-radius: var(--bp-radius-pill);
-  border: 1.5px solid var(--bp-text);
+.factory-tri-topjump svg {
+  width: 18px;
+  height: 18px;
 }
 
-.factory-poster-mouse::before {
-  content: "";
+.factory-tri-topjump:hover {
+  text-decoration: underline;
+}
+
+.factory-tri-rail {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 10px;
+  background-color: var(--bp-white);
+}
+
+.factory-tri-rail a {
+  font-size: 0.7rem;
+  font-weight: var(--bp-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  color: var(--bp-dark-grey);
+  padding: 2px 4px;
+  transition: color var(--bp-duration-fast) var(--bp-ease);
+}
+
+.factory-tri-rail a:hover {
+  color: var(--bp-text);
+  text-decoration: underline;
+}
+
+.factory-tri-thumb {
+  position: relative;
+  z-index: 3;
+  width: clamp(128px, 11.5vw, 160px);
+  height: clamp(92px, 8.2vw, 112px);
+  overflow: hidden;
+  background-color: var(--bp-dark-grey);
+  display: block;
+}
+
+.factory-tri-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.factory-tri-play {
   position: absolute;
-  top: 5px;
+  top: 50%;
   left: 50%;
-  width: 2.5px;
-  height: 5px;
+  transform: translate(-50%, -50%);
+  width: 34px;
+  height: 34px;
   border-radius: var(--bp-radius-pill);
-  background-color: var(--bp-text);
-  transform: translateX(-50%);
+  background-color: var(--bp-white);
+  color: var(--bp-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: var(--bp-weight-semibold);
+  box-shadow: 0 8px 20px rgba(23, 23, 23, 0.25);
+}
+
+/* Focal Circular Photo Portal Straddling Band 2 / Band 3 Seam */
+.factory-tri-portal {
+  position: absolute;
+  top: 50%;
+  left: 67%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: clamp(248px, 24vw, 345px);
+  aspect-ratio: 1 / 1;
+  border-radius: var(--bp-radius-pill);
+  overflow: hidden;
+  border: 8px solid var(--bp-white);
+  background-color: var(--bp-ref-grey);
+  box-shadow: 0 26px 56px rgba(23, 23, 23, 0.3);
+}
+
+.factory-tri-portal img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  display: block;
 }
 
 /* Asymmetric White/Dark Seam-Bridge Stage Explorer (Max once per page) */
@@ -847,33 +906,87 @@
 }
 
 @media (max-width: 960px) {
-  .factory-poster-main,
-  .factory-packing-grid,
-  .factory-faq-layout {
+  .factory-tri-card {
     grid-template-columns: minmax(0, 1fr);
+    min-height: auto;
   }
 
-  .factory-poster-copy {
-    padding-left: 0;
+  .factory-tri-headline-wrap {
+    position: static;
+    max-width: none;
+    padding: 1.5rem 1.5rem 0;
+    background-color: var(--bp-dark-grey);
+    order: 1;
   }
 
-  .factory-poster-index {
-    flex-direction: row;
-    justify-content: flex-start;
-    padding-left: 0;
+  .factory-tri-col1 {
+    order: 2;
   }
 
-  .factory-poster-index a.is-active::after {
-    display: none;
+  .factory-tri-brand {
+    padding-top: 0.75rem;
+    padding-bottom: 1.25rem;
   }
 
-  .factory-poster-media {
-    height: clamp(225px, 46vw, 310px);
+  .factory-tri-whitebox {
+    margin-bottom: 0;
+  }
+
+  .factory-tri-portal {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 1.5rem auto;
+    width: min(280px, 78%);
+    order: 3;
+    border-width: 6px;
     box-shadow: none;
   }
 
-  .factory-poster-letters {
-    padding-right: 2.5rem;
+  .factory-tri-col2 {
+    order: 4;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 1rem 1.5rem;
+  }
+
+  .factory-tri-rings {
+    display: none;
+  }
+
+  .factory-tri-arrows {
+    margin-left: 0;
+  }
+
+  .factory-tri-col3 {
+    order: 5;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    gap: 12px;
+  }
+
+  .factory-tri-topjump {
+    padding-right: 0;
+  }
+
+  .factory-tri-rail {
+    flex-direction: row;
+    padding: 8px 12px;
+    border-radius: var(--bp-radius-pill);
+  }
+
+  .factory-tri-thumb {
+    display: none;
+  }
+
+  .factory-packing-grid,
+  .factory-faq-layout {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .factory-faq-aside {
@@ -914,48 +1027,12 @@
 }
 
 @media (max-width: 680px) {
-  .factory-poster-stage {
-    width: 100%;
-    padding: 1.5rem 1.25rem;
+  .factory-tri-indent {
+    padding-left: 0;
   }
 
-  .factory-poster-corner {
-    width: 112px;
-    height: 112px;
-    top: -54px;
-    right: -50px;
-    padding: 0 0 26px 28px;
-  }
-
-  .factory-poster-disc {
-    width: 120px;
-    height: 120px;
-    left: -78px;
-    bottom: 24px;
-  }
-
-  .factory-poster-dot {
-    display: none;
-  }
-
-  .factory-poster-letters {
-    padding: 0 3.75rem 0 0;
-  }
-
-  .factory-letter {
-    font-size: 1.65rem;
-  }
-
-  .factory-letter-2,
-  .factory-letter-6 { transform: translateY(14px); }
-  .factory-letter-4 { transform: translateY(10px); }
-
-  .factory-poster-media {
-    height: 215px;
-  }
-
-  .factory-poster-scroll {
-    display: none;
+  .factory-tri-col3 {
+    flex-wrap: wrap;
   }
 
   .factory-gallery-grid,
